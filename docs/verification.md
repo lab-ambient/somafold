@@ -1,6 +1,6 @@
 # Release verification
 
-Verification uses synthetic browser fixtures and isolated public Sleep-EDF expert annotations. Commands were run locally for the 0.2.0 source; GitHub-hosted workflows cannot run until the owner publishes a remote.
+Verification uses synthetic browser fixtures and isolated public Sleep-EDF expert annotations. Commands were run locally for the 0.2.0 source; GitHub-hosted verification runs are available in the public repository Actions tab.
 
 | Check | Result |
 | --- | --- |
@@ -35,7 +35,7 @@ The website and workspace now use Manrope, porcelain/graphite/slate colors and a
 - Public and Personal Docker images rebuilt; readiness, demo, workspace and bundled public-data routes return 200 on ports 8765 and 8766. Public wheel/source distribution built.
 - Independent design review scored its three requested fixes resolved. Static design detector ran with incomplete color resolution for root-relative stylesheet URLs; this is not a full accessibility audit.
 
-The service still uses deterministic evidence-backed explanations. No model training, clinical validation, longitudinal personal trial, signed mobile host application, or predictive superiority benchmark has been completed. Public release and remote hosted workflows await repository publication by the owner.
+The service still uses deterministic evidence-backed explanations. No model training, clinical validation, longitudinal personal trial, signed mobile host application, or predictive superiority benchmark has been completed. The public source is published at https://github.com/lab-ambient/somafold. Repository publication does not deploy the health API or establish real-device acceptance.
 
 ## Brand and visualization refinement
 
