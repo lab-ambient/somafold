@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      SOMAFOLD_TOKEN: ${SOMAFOLD_TOKEN:?Run uv run somafold init first}
+      SOMAFOLD_DB: /data/health.db
+    volumes:
+      - health-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/readyz')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  worker:
+    build: .
+    command: ["somafold", "worker"]
+    environment:
+      SOMAFOLD_DB: /data/health.db
+    volumes:
+      - health-data:/data
+    restart: unless-stopped
+volumes:
+  health-data:
+    name: ${SOMAFOLD_DATA_VOLUME:-somafold-data}

@@ -1,0 +1,44 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: '3.12'
+      - run: uv sync --frozen --extra dev
+      - run: uv run python -m ruff check .
+      - run: uv run python -m ruff format --check src tests examples scripts
+      - run: uv run python -m pytest
+      - run: python3 scripts/export_site.py
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: uv run python tests/run_browser_smoke.py
+      - run: node tests/static_site_smoke.mjs
+  healthkit:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: >-
+          xcrun --sdk iphonesimulator swiftc -parse-as-library -emit-module
+          -module-name SomafoldHealthKit -target arm64-apple-ios16.0-simulator
+          -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)"
+          native/healthkit/Sources/SomafoldHealthKit/HealthKitBridge.swift
+          -emit-module-path /tmp/SomafoldHealthKit.swiftmodule
+  health-connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10'
+      - run: gradle -p native/health-connect assembleDebug

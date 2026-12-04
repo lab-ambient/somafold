@@ -1,0 +1,8 @@
+Somafold
+Copyright 2026 Somafold contributors
+
+Original service implementation distributed under Apache License 2.0.
+No third-party health datasets, pretrained model weights or user health records are included.
+
+Instrument Serif and Manrope are bundled under the SIL Open Font License.
+Their copyright and license texts are in src/somafold/web/fonts/.

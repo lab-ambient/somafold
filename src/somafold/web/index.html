@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Workspace — Somafold</title>
+    <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body class="app-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="file-warning" hidden>
+      Open the running service at
+      <a href="http://127.0.0.1:8765/workspace">localhost:8765/workspace</a>.
+      This workspace needs its API.
+    </div>
+    <section id="login" class="login-shell">
+      <a class="wordmark" href="/"
+        ><img
+          src="/assets/mark.svg"
+          alt=""
+          width="32"
+          height="32"
+        />somafold<span class="wordmark-dot">.</span></a
+      >
+      <div class="login-copy">
+        <h1>Your records.<br />Your point of view.</h1>
+        <p>
+          A private place to understand your health over time. Sign in to the
+          service you control.
+        </p>
+      </div>
+      <form id="login-form">
+        <label for="token">Service access token</label
+        ><input
+          id="token"
+          type="password"
+          autocomplete="off"
+          required
+          minlength="32"
+          placeholder="Paste your service token"
+        /><button class="primary">
+          Open your workspace <span aria-hidden="true">→</span>
+        </button>
+        <p class="help">
+          Find <code>SOMAFOLD_TOKEN</code> in your local <code>.env</code>. Your
+          token stays in this tab's session.
+        </p>
+        <a href="/guide">First time here? Set up your service.</a>
+      </form>
+      <div class="login-footer">
+        Independent by design. Connected by choice.
+      </div>
+    </section>
+    <div id="workspace" class="app-shell" hidden>
+      <aside class="sidebar">
+        <a class="wordmark" href="/"
+          ><img
+            src="/assets/mark.svg"
+            alt=""
+            width="30"
+            height="30"
+          />somafold<span class="wordmark-dot">.</span></a
+        >
+        <p class="workspace-caption">Your personal workspace</p>
+        <nav id="app-nav" aria-label="Workspace">
+          <a href="#overview" aria-current="page"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 12h4l3-7 4 14 3-7h4" /></svg
+            >Overview</a
+          ><a href="#connections"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 8l8 8M7 3v4H3m18 10h-4v4M8 14l-3 3m14-12-3 3" />
+              <circle cx="7" cy="7" r="3" />
+              <circle cx="17" cy="17" r="3" /></svg
+            >Connections</a
+          ><a href="#timeline"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 4h14M7 12h14M7 20h14M3 4h.01M3 12h.01M3 20h.01"
+              /></svg
+            >Records</a
+          ><a href="#insights"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5" /></svg
+            >Reflections & actions</a
+          ><a href="#settings"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 17h16M9 4v6M15 14v6" /></svg
+            >Settings</a
+          >
+        </nav>
+        <div class="sidebar-bottom">
+          <span class="local-indicator">Local service</span
+          ><a href="/guide">Documentation</a
+          ><button id="logout" class="quiet">Sign out</button
+          ><span class="version">Somafold 0.2</span>
+        </div>
+      </aside>
+      <main id="main" class="workspace-main">
+        <header class="workspace-header">
+          <div>
+            <p id="today-label" class="muted"></p>
+            <h1 id="page-title">The bigger picture.</h1>
+          </div>
+          <button id="refresh" class="secondary">Refresh records</button>
+        </header>
+        <section id="overview" class="page-section">
+          <div id="product-slot"></div>
+          <div class="section-heading">
+            <div>
+              <h2>Your recent patterns</h2>
+              <p id="state-label" class="muted">Loading your records…</p>
+            </div>
+            <span class="tag">Personal baseline</span>
+          </div>
+          <div id="metrics" class="metrics"></div>
+          <p id="warnings" class="data-warning"></p>
+          <section id="trend-panel" class="surface" hidden>
+            <div class="section-heading">
+              <h2 id="trend-title">Recent records</h2>
+              <span class="muted small">Recorded days only</span>
+            </div>
+            <div id="trend-chart"></div>
+          </section>
+          <div id="notifications" aria-live="polite"></div>
+          <div class="overview-bottom">
+            <div>
+              <h3>Nothing here is a health score.</h3>
+              <p>
+                Comparisons show how your records changed relative to your own
+                history. Missing data stays missing.
+              </p>
+            </div>
+            <a href="#connections" class="text-link" data-nav
+              >Add a source <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </section>
+        <section id="connections" class="page-section" hidden>
+          <div class="section-heading">
+            <div>
+              <h2>Bring your records together.</h2>
+              <p class="muted">
+                Your own device, a file, or an optional platform adapter.
+              </p>
+            </div>
+            <a href="/guide#compatibility" class="text-link"
+              >Adapter guide ↗</a
+            >
+          </div>
+          <div class="two-columns">
+            <section class="surface">
+              <h3>Your sources</h3>
+              <form id="source-form">
+                <label for="source-name">Source name</label
+                ><input
+                  id="source-name"
+                  name="name"
+                  placeholder="e.g. My wearable"
+                  required
+                  maxlength="100"
+                />
+                <div class="form-row">
+                  <label
+                    >Source type<select name="kind">
+                      <option value="device">My device</option>
+                      <option value="manual">Manual records</option>
+                      <option value="compatible">Platform adapter</option>
+                      <option value="synthetic">Synthetic example</option>
+                    </select></label
+                  ><button class="primary">Create source</button>
+                </div>
+              </form>
+              <div id="sources"></div>
+              <pre id="source-secret" hidden></pre>
+            </section>
+            <section class="surface">
+              <h3>Import records</h3>
+              <label for="import-source">Destination source</label
+              ><select id="import-source"></select
+              ><label for="adapter">File format</label
+              ><select id="adapter">
+                <option value="canonical-json">Standard JSON</option>
+                <option value="canonical-csv">Standard CSV</option>
+                <option value="apple-health-xml">
+                  Apple Health XML export
+                </option>
+                <option value="healthkit-json">HealthKit JSON records</option>
+                <option value="health-connect-json">
+                  Health Connect JSON records
+                </option></select
+              ><label class="file-drop" for="import-file"
+                ><span>Choose a JSON, CSV or XML file</span
+                ><input type="file" id="import-file" accept=".json,.csv,.xml"
+              /></label>
+              <details>
+                <summary>Paste records instead</summary>
+                <label for="import-data">File contents</label
+                ><textarea
+                  id="import-data"
+                  rows="7"
+                  placeholder="Paste your observations here"
+                ></textarea>
+              </details>
+              <div class="button-row">
+                <button id="preview" class="primary">Preview import</button
+                ><button id="demo" class="quiet">Use an example</button
+                ><button id="commit" class="primary" hidden>
+                  Confirm import
+                </button>
+              </div>
+              <div id="import-feedback" role="status"></div>
+              <details id="import-details" hidden>
+                <summary>Inspect import details</summary>
+                <pre id="import-result"></pre>
+              </details>
+              <p class="help">
+                Imports are validated before you confirm. Files stay on your own
+                service.
+              </p>
+            </section>
+          </div>
+        </section>
+        <section id="timeline" class="page-section" hidden>
+          <div class="section-heading">
+            <div>
+              <h2>A record you can correct.</h2>
+              <p class="muted">
+                Inspect the source, make a correction, and see the evidence
+                update.
+              </p>
+            </div>
+            <span id="record-count" class="small muted"></span>
+          </div>
+          <div class="surface table-surface">
+            <div class="record-filters">
+              <label
+                >Metric<select id="record-filter">
+                  <option value="">All metrics</option>
+                  <option value="sleep.interval">Sleep</option>
+                  <option value="activity.steps">Steps</option>
+                  <option value="heart.resting_rate">Resting heart rate</option>
+                  <option value="heart.hrv_sdnn">HRV · SDNN</option>
+                  <option value="heart.hrv_rmssd">HRV · RMSSD</option>
+                  <option value="diary.energy">Energy</option>
+                  <option value="diary.note">Journal</option>
+                </select></label
+              >
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Recorded at</th>
+                    <th>Metric</th>
+                    <th>Value</th>
+                    <th>Origin</th>
+                    <th>Revision</th>
+                    <th><span class="sr-only">Actions</span></th>
+                  </tr>
+                </thead>
+                <tbody id="records"></tbody>
+              </table>
+            </div>
+            <p id="records-empty" class="empty-note" hidden>
+              No records yet. Add a source and preview an import to get started.
+            </p>
+            <div class="pagination">
+              <button id="previous">Previous</button
+              ><button id="next">Next</button>
+            </div>
+          </div>
+        </section>
+        <section id="insights" class="page-section" hidden>
+          <div class="section-heading">
+            <div>
+              <h2>Notice. Reflect. Choose.</h2>
+              <p class="muted">
+                Keep the evidence close to the decisions you make.
+              </p>
+            </div>
+          </div>
+          <div class="two-columns">
+            <section class="surface">
+              <h3>Evidence summaries</h3>
+              <p class="muted">
+                A grounded view of your recent records. No diagnosis, no
+                invented certainty.
+              </p>
+              <div class="button-row">
+                <button id="summary" class="primary">
+                  Summarize my records</button
+                ><button id="weekly">Weekly reflection</button>
+              </div>
+              <div id="answer" class="answer" aria-live="polite">
+                Your summary will appear here, with links to the records behind
+                it.
+              </div>
+              <div id="answer-evidence"></div>
+            </section>
+            <section class="surface">
+              <h3>One action, chosen by you.</h3>
+              <form id="action-form">
+                <label
+                  >Action<input
+                    name="title"
+                    required
+                    maxlength="200"
+                    placeholder="What would you like to try?" /></label
+                ><label
+                  >Remind me at<input name="due" type="datetime-local" required
+                /></label>
+                <p class="help">
+                  Uses your browser's local time zone. Confirm an action to
+                  enable its in-app reminder.
+                </p>
+                <button class="primary">Create action</button>
+              </form>
+              <div id="actions"></div>
+              <p class="help">
+                In-app reminders only, from 08:00–21:00. Unsent reminders expire
+                after one hour.
+              </p>
+            </section>
+          </div>
+        </section>
+        <section id="settings" class="page-section" hidden>
+          <h2>Keep control of your data.</h2>
+          <div class="settings-row">
+            <div>
+              <h3>Time zone</h3>
+              <p class="muted">Choose how records are grouped into days.</p>
+            </div>
+            <form id="timezone-form" class="form-row">
+              <label class="sr-only" for="timezone">Analysis time zone</label
+              ><input
+                id="timezone"
+                required
+                placeholder="America/Chicago"
+              /><button>Save time zone</button>
+            </form>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3>Export your records</h3>
+              <p class="muted">
+                Download your observations, corrections, actions and metadata.
+              </p>
+            </div>
+            <button id="export">Download export</button>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3>Delete records</h3>
+              <p class="muted">
+                Remove active data and derived results. Historical backups are
+                managed separately by the service operator.
+              </p>
+            </div>
+            <div>
+              <label class="sr-only" for="delete-scope">Deletion scope</label
+              ><select id="delete-scope">
+                <option value="">All health records</option></select
+              ><button class="danger" id="delete">
+                Delete selected records
+              </button>
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3>Processing</h3>
+              <p class="muted">
+                Summaries are computed locally. No external model is connected.
+              </p>
+            </div>
+            <a href="/docs" class="text-link">API reference ↗</a>
+          </div>
+          <details class="surface">
+            <summary>Background jobs</summary>
+            <pre id="jobs"></pre>
+          </details>
+        </section>
+      </main>
+    </div>
+    <div id="message" role="status" aria-live="polite" hidden></div>
+    <dialog id="editor">
+      <form id="edit-form">
+        <h2>Correct a record</h2>
+        <p class="muted">
+          Your correction stays separate from the original device observation.
+        </p>
+        <label for="edit-data">Observation JSON</label
+        ><textarea id="edit-data" rows="15" required></textarea
+        ><label for="edit-reason">Reason for this correction</label
+        ><input id="edit-reason" required maxlength="500" />
+        <div class="button-row">
+          <button class="primary">Save correction</button
+          ><button type="button" id="restore">Remove correction</button
+          ><button type="button" id="close-editor">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="evidence-dialog">
+      <h2>Behind this comparison</h2>
+      <p class="muted">
+        The source, calculation window and observation revisions used.
+      </p>
+      <pre id="evidence-data"></pre>
+      <button id="close-evidence">Close evidence</button>
+    </dialog>
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>

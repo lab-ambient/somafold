@@ -1,0 +1,30 @@
+# Somafold
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+web
+
+## Users
+The owner using a personal health product, and developers building independent health applications. These audiences and the open-source/private-product split are confirmed by the project brief.
+
+## Product Purpose
+Turn health observations into traceable comparisons, explanations and user-controlled actions. Keep records correctable, exportable and removable.
+
+## Capabilities and Constraints
+An independent Python service, worker, web app and optional private product. Standard observations form the core contract. HealthKit and other health platforms are optional adapters, not required infrastructure. Statistical summaries are implemented; clinical outcomes and proprietary model superiority are not established.
+
+## Brand Commitments
+The owner requested a new name, an English-only public presence, a better web UI, a website and a GitHub-ready repository. Somafold is the selected working name. No domain or public repository has been registered. The owner will create the GitHub repository.
+
+## Evidence on Hand
+Existing running code, synthetic-data browser captures and automated tests. No customer testimonials, production user counts or clinical results. Native device permission flows require separate on-device acceptance.
+
+## Product Principles
+- Device compatibility must not become platform dependence.
+- Evidence and uncertainty must remain visible.
+- The open core is useful without the private product.
+- Public claims must distinguish fixtures, compilation and real-device validation.
+
+## Open Decisions
+Public domain and GitHub account, future model provider, and native application distribution.

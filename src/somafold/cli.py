@@ -1,0 +1,153 @@
+import argparse
+import json
+import os
+import secrets
+import signal
+import threading
+from pathlib import Path
+
+from .adapters.sqlite import SQLiteRepository
+from .core.analysis import BaselineAnalyst, TemplateExplainer
+from .core.domain import SystemClock
+from .core.service import HealthService
+
+
+def load_env():
+    path = Path(".env")
+    if path.exists():
+        for line in path.read_text().splitlines():
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ.setdefault(key.strip(), value.strip())
+
+
+def build_service(path=None):
+    return HealthService(
+        SQLiteRepository(path or os.environ.get("SOMAFOLD_DB", "data/health.db")),
+        BaselineAnalyst(),
+        TemplateExplainer(),
+        SystemClock(),
+    )
+
+
+def worker_loop(service, stopped):
+    while not stopped.is_set():
+        try:
+            worked = service.work_once()
+        except Exception:
+            # Deliberately no payload/exception repr: adapters may contain health data.
+            print("Worker iteration failed; retrying", flush=True)
+            worked = False
+        if not worked:
+            stopped.wait(1)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Somafold independent service")
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("init", help="Create a private local .env with a random admin token")
+    serve = commands.add_parser("serve")
+    serve.add_argument("--host", default="127.0.0.1")
+    serve.add_argument("--port", type=int, default=8765)
+    serve.add_argument("--with-worker", action="store_true")
+    commands.add_parser("worker")
+    backup = commands.add_parser("backup")
+    backup.add_argument("destination")
+    restore = commands.add_parser("restore")
+    restore.add_argument("backup")
+    restore.add_argument(
+        "--ledger-from", required=True, help="Current live DB; required to prevent deleted data resurrection"
+    )
+    restore.add_argument("--destination", required=True, help="New destination; never overwrites the live DB")
+    commands.add_parser("openapi")
+    args = parser.parse_args()
+    if args.command == "init":
+        path = Path(".env")
+        fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "w") as stream:
+            stream.write(f"SOMAFOLD_TOKEN={secrets.token_urlsafe(32)}\nSOMAFOLD_DB=data/health.db\n")
+        print("Created .env (0600). Use its SOMAFOLD_TOKEN to sign into the local UI.")
+        return
+    load_env()
+    if args.command == "restore":
+        destination = Path(args.destination).resolve()
+        if destination.exists():
+            parser.error("Restore destination must not already exist")
+        if not Path(args.backup).is_file() or not Path(args.ledger_from).is_file():
+            parser.error("Both backup and current deletion ledger database must exist")
+        original, current = SQLiteRepository(args.backup), SQLiteRepository(args.ledger_from)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        original.backup(destination)
+        restored = build_service(destination)
+        for subject in current.subjects():
+            with current.transaction(subject) as source_tx:
+                tombstones = source_tx.list("tombstones")
+                requests = source_tx.list("deletion_requests")
+                sources = source_tx.list("sources")
+            with restored.repository.transaction(subject) as tx:
+                restored.purge_derived(tx)
+                for record in tx.list("observations"):
+                    if any(
+                        (r["source_id"] is None or r["source_id"] == record["data"]["source_id"])
+                        and record["received_at"] <= r["created_at"]
+                        for r in requests
+                    ):
+                        tx.delete("observations", record["id"])
+                for tombstone in tombstones:
+                    tx.delete("observations", tombstone["id"])
+                    tx.put("tombstones", tombstone["id"], tombstone)
+                for request in requests:
+                    tx.put("deletion_requests", request["id"], request)
+                # Never restore bridge credentials; reconnect explicitly after recovery.
+                tx.clear("tokens")
+                tx.clear("sync_batches")
+                for old in tx.list("sources"):
+                    latest = next((s for s in sources if s["id"] == old["id"]), None)
+                    old["status"] = "disconnected" if latest is None else latest["status"]
+                    old["cursor"] = None
+                    tx.put("sources", old["id"], old)
+                restored.invalidate(tx)
+        print("Restored to a NEW database, applied current deletion ledger; adapter tokens removed.")
+        return
+    service = build_service()
+    if args.command == "backup":
+        target = Path(args.destination)
+        if target.exists():
+            parser.error("Backup destination already exists")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        service.repository.backup(target)
+        os.chmod(target, 0o600)
+        print("Backup created. It contains private data; retention/deletion is operator-managed.")
+        return
+    if args.command == "worker":
+        stopped = threading.Event()
+        for sig in (signal.SIGINT, signal.SIGTERM):
+            signal.signal(sig, lambda *_: stopped.set())
+        worker_loop(service, stopped)
+        return
+    from .api import create_app
+
+    token = os.environ.get("SOMAFOLD_TOKEN", "")
+    if len(token) < 32:
+        parser.error("Run 'somafold init' or configure SOMAFOLD_TOKEN (32+ random characters)")
+    app = create_app(service, {token: "owner"})
+    if args.command == "openapi":
+        print(json.dumps(app.openapi(), indent=2, ensure_ascii=False))
+        return
+    import uvicorn
+
+    stopped = threading.Event()
+    thread = None
+    if args.with_worker:
+        thread = threading.Thread(target=worker_loop, args=(service, stopped), daemon=True)
+        thread.start()
+    try:
+        uvicorn.run(app, host=args.host, port=args.port, access_log=False)
+    finally:
+        stopped.set()
+        if thread:
+            thread.join(timeout=10)
+
+
+if __name__ == "__main__":
+    main()

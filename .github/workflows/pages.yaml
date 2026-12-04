@@ -1,0 +1,35 @@
+name: Publish public website
+on:
+  workflow_dispatch:
+    inputs:
+      app_url:
+        description: 'Your deployed workspace URL (localhost for self-hosting documentation)'
+        default: 'http://127.0.0.1:8765/workspace'
+        required: true
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/export_site.py --app-url "$SITE_APP_URL"
+        env:
+          SITE_APP_URL: ${{ inputs.app_url }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
+      - id: deployment
+        uses: actions/deploy-pages@v4

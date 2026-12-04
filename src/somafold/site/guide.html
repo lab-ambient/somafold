@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Get started · Somafold</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link rel="stylesheet" href="/site-assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="/"
+        ><img
+          src="/assets/mark.svg"
+          width="32"
+          height="32"
+          alt=""
+        />somafold.</a
+      >
+      <nav aria-label="Main">
+        <a href="/">Home</a><a href="/workspace">Open workspace →</a>
+      </nav>
+    </header>
+    <main class="guide">
+      <h1>A service you control.</h1>
+      <p>
+        Start locally, bring a few records, and inspect the evidence before
+        making it part of your routine.
+      </p>
+      <h2>1. Start your service</h2>
+      <pre><code>uv sync --extra dev
+uv run python -m somafold.cli init
+uv run python -m somafold.cli serve --with-worker</code></pre>
+      <p>
+        Open localhost:8765/workspace. Sign in with SOMAFOLD_TOKEN from the
+        local .env file. Keep that file private. Docker Compose is also
+        included: run <code>docker compose up --build -d</code> after
+        initialization.
+      </p>
+      <h2>2. Bring your first records</h2>
+      <p>
+        In Connections, create a source. Select a format, choose a file, preview
+        the conversion, and confirm. To explore without personal data, create a
+        Synthetic example source and choose Use an example.
+      </p>
+      <h2 id="evidence">3. Follow the evidence</h2>
+      <p>
+        Overview compares recorded days with your own history. Records lets you
+        inspect and correct observations. Reflections & actions keeps summaries
+        and your chosen actions together. Settings provides export and deletion.
+      </p>
+      <h2 id="compatibility">Connected by choice.</h2>
+      <p>
+        Standard JSON and CSV, Apple Health XML, HealthKit JSON and Health
+        Connect JSON are supported. Imports are bounded to 1,000 supported
+        observations and 1.5 MB of file content; split large exports into valid
+        batches. Unsupported record types are reported.
+      </p>
+      <p>
+        The optional Swift package provides anchored HealthKit synchronization
+        from your host app. The Kotlin library provides paginated Health Connect
+        exports. Native apps must request platform consent; Android continuous
+        sync is not included. The core runs without either platform.
+      </p>
+      <h2 id="privacy">Deployment and privacy</h2>
+      <p>
+        This release is a single-user service bound to localhost. For remote
+        use, configure HTTPS, controlled access and backups. No external model
+        is connected. Export and deletion act on the active service; historical
+        backups remain your responsibility.
+      </p>
+      <h2 id="publishing">Publish your own repository.</h2>
+      <p>
+        The repository includes Apache-2.0 licensing, contribution and security
+        guidance, issue templates, CI and an optional static website workflow.
+        Create an empty GitHub repository named <strong>somafold</strong>, add
+        its URL as your remote, then push your reviewed source. Keep the
+        separately licensed Personal directory private.
+      </p>
+      <p>
+        Set repository_url in <code>src/somafold/site/config.json</code> to your
+        actual GitHub URL. The website deliberately has no invented repository
+        link. Use <code>python3 scripts/export_site.py</code> to produce the
+        static site; GitHub Pages publishing is a manual workflow. Configure
+        your deployed workspace URL separately—Pages hosts the public site, not
+        the private API.
+      </p>
+      <h2 id="architecture">Independent components</h2>
+      <p>
+        The domain uses storage, analysis and explanation interfaces. API and
+        worker run separately. Optional native packages translate platform
+        records. The Personal product calls HTTP and never shares the core
+        database.
+      </p>
+      <h2 id="license">License</h2>
+      <p>
+        The public Somafold core, website and workspace use Apache-2.0. Bundled
+        fonts retain their SIL Open Font Licenses. The separate Personal product
+        is privately licensed.
+      </p>
+      <h2>Know what this version does.</h2>
+      <p>
+        Summaries use deterministic statistics and explicit evidence. There is
+        no trained health model, diagnosis, consumer mobile app, or validated
+        claim of outperforming another wearable. Native builds and synthetic
+        tests still require real-device acceptance.
+      </p>
+      <a class="button primary" href="/workspace">Open your workspace →</a>
+    </main>
+    <footer class="site-footer">
+      <span>Somafold · Independent by design.</span
+      ><a href="/">Back to the website</a>
+    </footer>
+  </body>
+</html>

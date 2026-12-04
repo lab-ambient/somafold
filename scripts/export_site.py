@@ -1,0 +1,40 @@
+"""Export the public site only; never copy workspace data, credentials or private code."""
+
+import argparse
+import shutil
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser()
+parser.add_argument("--output", type=Path, default=ROOT / "dist/site")
+parser.add_argument("--app-url", default="http://127.0.0.1:8765/workspace")
+args = parser.parse_args()
+if urlparse(args.app_url).scheme not in {"http", "https"} or any(c in args.app_url for c in '"<>'):
+    parser.error("app-url must be an HTTP(S) URL")
+out = args.output
+out.mkdir(parents=True, exist_ok=True)
+site = ROOT / "src/somafold/site"
+web = ROOT / "src/somafold/web"
+(out / "assets").mkdir(exist_ok=True)
+shutil.copytree(web / "fonts", out / "assets/fonts", dirs_exist_ok=True)
+shutil.copyfile(web / "mark.svg", out / "assets/mark.svg")
+(out / "assets/style.css").write_text((web / "style.css").read_text().replace("/assets/", "./"))
+(out / "site-assets").mkdir(exist_ok=True)
+for name in ("site.css", "site.js", "config.json"):
+    content = (
+        (site / name).read_text().replace("/assets/", "../assets/").replace("/site-assets/", "./site-assets/")
+    )
+    (out / "site-assets" / name).write_text(content)
+for name in ("index.html", "guide.html"):
+    content = (
+        (site / name).read_text().replace("/assets/", "./assets/").replace("/site-assets/", "./site-assets/")
+    )
+    content = (
+        content.replace('href="/workspace"', f'href="{args.app_url}"')
+        .replace('href="/guide', 'href="./guide.html')
+        .replace('href="/"', 'href="./index.html"')
+    )
+    (out / name).write_text(content)
+(out / ".nojekyll").touch()
+print(f"Public site exported to {out}; workspace target: {args.app_url}")
