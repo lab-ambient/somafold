@@ -89,6 +89,6 @@ The dedicated `/validation` page includes selectable metrics, reference-versus-s
 
 ### Public pages
 
-The overview (`/`) leads with compatible inputs and a concise evidence summary. `/validation` contains the full multi-metric evaluation and synthetic correction example; `/compatibility` contains platform support and the independent-service architecture. `/demo` is the public research walkthrough and `/guide` contains setup documentation. All five pages share navigation, current-page state and the same footer.
+The overview (`/`) leads with compatible inputs and concise product benefits. `/validation` contains the full multi-metric evaluation and synthetic correction example; `/compatibility` contains platform support and the independent-service architecture. `/demo` is the public research walkthrough and `/guide` contains setup documentation. All five pages share navigation, current-page state and the same footer.
 
 To edit shared navigation or the footer, change `src/somafold/site/partials/`, run `uv run python scripts/sync_site_chrome.py`, then format the HTML. The static exporter preserves all five pages and links under a repository subpath.
