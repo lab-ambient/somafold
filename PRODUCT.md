@@ -12,7 +12,7 @@ The owner using a personal health product, and developers building independent h
 Turn health observations into traceable comparisons, explanations and user-controlled actions. Keep records correctable, exportable and removable.
 
 ## Capabilities and Constraints
-An independent Python service, worker, web app and optional private product. Standard observations form the core contract. HealthKit and other health platforms are optional adapters, not required infrastructure. Statistical summaries are implemented; clinical outcomes and proprietary model superiority are not established.
+An independent Python service, worker, web app and optional private product. Standard observations form the core contract. HealthKit and other health platforms are optional adapters, not required infrastructure. A linked daily health journey provides a compact home preview and full Demo/Workspace inspection, with independent metric scales and two adjacent seven-day medians. Changes require seven recorded days in both weeks. Public journey examples are deterministic synthetic fixtures, separate from Sleep-EDF research; Workspace uses its own daily aggregates. Statistical summaries are implemented; clinical outcomes and proprietary model superiority are not established.
 
 ## Brand Commitments
 The current visual direction follows the owner’s requested Kerneloom family: porcelain, graphite, slate, Manrope and fine line geometry. Somafold has its own folded-S mark.

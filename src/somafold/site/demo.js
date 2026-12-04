@@ -1,3 +1,5 @@
+import { createJourney } from "/assets/journey.js";
+import { demoJourney } from "/assets/journey-model.js";
 const $ = (id) => document.getElementById(id),
   sleepStages = new Set([
     "Sleep stage 1",
@@ -240,3 +242,7 @@ window.addEventListener("resize", () => {
   if (dataset)
     renderSleepProfile(dataset.recordings[recordingIndex].annotations);
 });
+
+createJourney(document.getElementById("health-journey"), {
+  synthetic: true,
+}).update(demoJourney());

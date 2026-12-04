@@ -1,3 +1,4 @@
+import { checkJourney } from "./journey_smoke.mjs";
 import { checkValidation } from "./validation_smoke.mjs";
 // Optional browser acceptance test. Run only against a disposable test database.
 import { createRequire } from "node:module";
@@ -21,6 +22,9 @@ try {
   const output = process.env.SOMAFOLD_TEST_SCREENSHOT_DIR || "docs/screenshots";
   await mkdir(output, { recursive: true });
   await page.goto(base);
+  await checkJourney(page, "#home-journey", {
+    screenshotPrefix: `${output}/journey-home`,
+  });
   await checkValidation(page, output);
   await page.goto(base);
   await page.locator('[data-alignment="separate"]').click();
@@ -128,6 +132,9 @@ try {
   await page.goto(base + "/guide");
   await page.getByRole("heading", { name: "A service you control." }).waitFor();
   await page.goto(base + "/demo");
+  await checkJourney(page, "#health-journey", {
+    screenshotPrefix: `${output}/journey-demo`,
+  });
   await page.locator("#demo-content").waitFor({ state: "visible" });
   await page
     .locator("#sleep-profile line")
@@ -169,6 +176,7 @@ try {
   if (new URL(page.url()).hash.includes("access="))
     throw new Error("Access code remains in history");
   await page.locator("#onboarding").waitFor({ state: "visible" });
+  await checkJourney(page, "#workspace-journey", { empty: true });
   await page.screenshot({ path: `${output}/onboarding-desktop.png` });
   await page.setViewportSize({ width: 390, height: 740 });
   await page.locator("#onboarding").scrollIntoViewIfNeeded();
@@ -273,6 +281,9 @@ try {
   }
   await page.locator('#app-nav a[href="#overview"]').click();
   await page.locator("#message").waitFor({ state: "hidden" });
+  await checkJourney(page, "#workspace-journey", {
+    screenshotPrefix: `${output}/journey-workspace`,
+  });
   await page.screenshot({ path: `${output}/desktop.png`, fullPage: true });
   await page.setViewportSize({ width: 390, height: 740 });
   await page.evaluate(
@@ -299,6 +310,8 @@ try {
   await page.waitForFunction(
     () => document.querySelector("#records").children.length === 0,
   );
+  await page.locator('#app-nav a[href="#overview"]').click();
+  await checkJourney(page, "#workspace-journey", { empty: true });
   if (errors.length) throw new Error(errors.join("\n"));
   console.log(
     "Browser PASS: login, source, preview, import, summary, correction, weekly report, action confirmation/completion, export, deletion, desktop/mobile.",

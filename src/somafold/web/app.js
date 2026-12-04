@@ -1,5 +1,7 @@
+import { createJourney } from "/assets/journey.js";
 import { evidenceChart } from "/assets/charts.js";
 const $ = (id) => document.getElementById(id);
+const healthJourney = createJourney($("workspace-journey"));
 let token = sessionStorage.getItem("somafold-token") || "",
   sources = [],
   records = [],
@@ -163,6 +165,7 @@ async function refresh() {
   $("state-label").textContent =
     `${statuses[state.status] || state.status} · ${profile.timezone}`;
   renderMetrics(state);
+  healthJourney.update(state);
   sources = list;
   renderOnboarding(profile, state, list, data.total);
   renderSources();

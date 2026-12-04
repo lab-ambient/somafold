@@ -5,6 +5,7 @@
 ## Start here
 
 - [Quick start](../README.md#quick-start)
+- [Health journey: timeline, comparisons and data boundaries](health-journey.md)
 - [Frequently asked questions](faq.md)
 - [Supported inputs and native bridges](adapters.md)
 - [Current implementation and research gates](implementation-status.md)

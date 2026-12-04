@@ -1,0 +1,201 @@
+.health-journey {
+  --journey-ink: #222a30;
+  --journey-muted: #616b73;
+  margin: 36px 0;
+  color: var(--journey-ink);
+  min-width: 0;
+}
+.health-journey [hidden] {
+  display: none !important;
+}
+.journey-heading h2 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  margin: 0 0 12px;
+}
+.journey-heading p,
+.journey-note,
+.journey-status,
+.journey-legend {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--journey-muted);
+}
+.journey-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+  margin: 24px 0 18px;
+}
+.journey-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+.journey-controls input {
+  width: 160px;
+  min-height: 42px;
+}
+.health-journey button {
+  font-size: 12px;
+  min-height: 42px;
+  padding: 9px 13px;
+}
+.health-journey button[aria-pressed="true"] {
+  background: #43596b;
+  color: #fff;
+  border-color: #43596b;
+}
+.journey-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.journey-frame {
+  overflow-x: auto;
+  background: #edf0f2;
+  border-block: 1px solid #d8dde0;
+  padding: 14px 0;
+}
+.journey-plot {
+  display: block;
+  width: 100%;
+
+  cursor: crosshair;
+}
+.journey-plot path {
+  transition: stroke-width 0.18s ease;
+}
+.journey-scrubber {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 20px 0;
+}
+.journey-scrubber label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  font-size: 13px;
+}
+.journey-scrubber input {
+  flex: 1;
+  min-width: 80px;
+  width: 100%;
+  accent-color: #43596b;
+  padding: 0;
+}
+.journey-scrubber output {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.journey-inspector {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 18px;
+}
+.journey-inspector > div {
+  border-top: 2px solid #d8dde0;
+  padding: 14px 0;
+}
+.journey-inspector > .is-focused {
+  border-color: #43596b;
+}
+.journey-inspector span,
+.journey-week-values span {
+  display: block;
+  font-size: 12px;
+  color: var(--journey-muted);
+}
+.journey-inspector strong,
+.journey-week-values strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 8px 0;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.journey-inspector small,
+.journey-week-values small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--journey-muted);
+}
+.journey-comparison {
+  border-top: 1px solid #d8dde0;
+  margin-top: 18px;
+  padding-top: 20px;
+}
+.journey-comparison h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+.journey-week-values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.journey-comparison p {
+  font-size: 12px;
+  color: var(--journey-muted);
+}
+.journey-empty {
+  padding: 24px;
+  background: #edf0f2;
+  font-size: 14px;
+}
+.journey-preview {
+  padding: 12px 0 40px;
+  border-bottom: 1px solid #d8dde0;
+}
+.journey-compact .journey-comparison,
+.journey-compact .journey-note {
+  display: none;
+}
+.journey-compact .journey-heading h2 {
+  font-size: 28px;
+}
+.journey-compact .journey-controls label,
+.journey-compact .journey-controls > button:first-child,
+.journey-compact .journey-controls > button:nth-child(3) {
+  display: none;
+}
+.health-journey button:focus-visible,
+.journey-frame:focus-visible,
+.health-journey input:focus-visible {
+  outline: 3px solid #a3483d;
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .journey-scrubber {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .journey-inspector {
+    grid-template-columns: 1fr 1fr;
+  }
+  .journey-controls {
+    align-items: center;
+  }
+  .journey-controls input {
+    max-width: 140px;
+  }
+  .journey-inspector strong {
+    font-size: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey-plot path {
+    transition: none;
+  }
+}

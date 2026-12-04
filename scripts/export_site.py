@@ -22,6 +22,8 @@ web = ROOT / "src/somafold/web"
 shutil.copytree(web / "fonts", out / "assets/fonts", dirs_exist_ok=True)
 shutil.copyfile(web / "mark.svg", out / "assets/mark.svg")
 shutil.copyfile(web / "charts.js", out / "assets/charts.js")
+for asset in ("journey.js", "journey-model.js", "journey.css"):
+    shutil.copyfile(web / asset, out / "assets" / asset)
 (out / "assets/style.css").write_text((web / "style.css").read_text().replace("/assets/", "./"))
 (out / "site-assets").mkdir(exist_ok=True)
 for name in (
@@ -52,7 +54,7 @@ for name in ("index.html", "guide.html", "demo.html", "validation.html", "compat
         .replace('href="/guide', 'href="./guide.html')
         .replace('href="/validation', 'href="./validation.html')
         .replace('href="/compatibility', 'href="./compatibility.html')
-        .replace('href="/demo"', 'href="./demo.html"')
+        .replace('href="/demo', 'href="./demo.html')
         .replace('href="/"', 'href="./index.html"')
     )
     if args.app_url == "./guide.html":

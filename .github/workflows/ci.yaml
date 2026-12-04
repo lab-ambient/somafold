@@ -18,6 +18,7 @@ jobs:
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: uv run python tests/run_browser_smoke.py
+      - run: node tests/journey_model.mjs
       - run: node tests/static_site_smoke.mjs
   healthkit:
     runs-on: macos-latest

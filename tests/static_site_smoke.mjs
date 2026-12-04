@@ -1,3 +1,4 @@
+import { checkJourney } from "./journey_smoke.mjs";
 import { checkValidation } from "./validation_smoke.mjs";
 // Verify exported site under a repository subpath, including same-origin links.
 import { createRequire } from "node:module";
@@ -32,6 +33,13 @@ try {
   });
   page.on("pageerror", (e) => failures.push(e.message));
   await page.goto("http://127.0.0.1:18767/site/");
+  await checkJourney(page, "#home-journey");
+  await page
+    .getByRole("link", { name: "Open the full interactive experience" })
+    .click();
+  if (!page.url().endsWith("/site/demo.html#health-journey"))
+    throw new Error("Home preview must open the exported full demo");
+  await page.locator("#health-journey .journey-heading").waitFor();
   await checkValidation(page);
   await page.goto("http://127.0.0.1:18767/site/validation.html");
   await page.locator("[data-mode=missing]").click();
@@ -55,6 +63,7 @@ try {
   await page.goto("http://127.0.0.1:18767/site/guide.html");
   await page.getByRole("heading", { name: "A service you control." }).waitFor();
   await page.goto("http://127.0.0.1:18767/site/demo.html");
+  await checkJourney(page, "#health-journey");
   await page.locator("#demo-content").waitFor({ state: "visible" });
   await page.locator("#demo-correct").click();
   await page.waitForFunction(() =>

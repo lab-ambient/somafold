@@ -1,3 +1,5 @@
+import { createJourney } from "/assets/journey.js";
+import { demoJourney } from "/assets/journey-model.js";
 import "./validation.js";
 import { evidenceChart } from "/assets/charts.js";
 const values = [7, 7.5, 7.3, 7.8, 7.1, 7.6, 7.4],
@@ -164,3 +166,9 @@ if (document.querySelector(".proof-overview")) {
   const destination = oldRoutes[location.hash];
   if (destination) location.replace(destination);
 }
+
+const preview = document.getElementById("home-journey");
+if (preview)
+  createJourney(preview, { compact: true, synthetic: true }).update(
+    demoJourney(),
+  );

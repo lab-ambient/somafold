@@ -45,6 +45,7 @@ You can also [try the public research demo](https://lab-ambient.github.io/somafo
 ## Why Somafold?
 
 - **One connected picture.** Bring sleep, activity, heart metrics and self-reported records into a shared observation model.
+- **Explore your days together.** Inspect linked daily metrics and compare two seven-day windows with explicit coverage. [Try the health journey](https://lab-ambient.github.io/somafold/demo.html#health-journey) · [How it works](docs/health-journey.md).
 - **Built around you.** Compare changes with your own recorded history; missing data stays missing.
 - **A record you can correct.** Preserve the original observation, apply your correction and recalculate related results.
 - **Always in your control.** Run the service yourself, export your records or delete them when you choose.
