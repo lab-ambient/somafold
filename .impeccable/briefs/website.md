@@ -1,11 +1,14 @@
-# Website direction
+# Somafold visual redesign
 
-Mode: Persuade. Build path: code-led for this implementation, under the owner's delegation to redesign and ship; no standing workflow preference is claimed.
+Mode: Persuade for the website; Operate for the workspace; Read for the guide.
+User-pinned reference: the live Kerneloom website at https://lab-ambient.github.io/kerneloom/, inspected with a browser, and its local DESIGN.md. Code-led replacement; the existing serif/cobalt identity is superseded.
 
-Grounded worlds considered: personal field journal, independent science quarterly, Swiss data atlas, open-source handbook, folded correspondence, natural-history catalog, athletic training log. Selected: natural-history catalog (candidate 6; seed:def4f5203ff176ba). Its useful grammar is clear specimen labeling, generous editorial typography and inspectable observations, not decorative botanical imagery.
+## Direction contract
+THESIS: Make independent health evidence feel like a precise, approachable tool in the same family as Kerneloom.
+OWN-WORLD: Porcelain #f8f8f5, graphite #222a30, slate #43596b, Manrope throughout, fine rules, small control radii, and unboxed line geometry. Somafold owns an S-shaped folded-line mark rather than Kerneloom's woven grid.
+STORY: Understand the product, explore how separate sources enter a shared observation format, inspect a labeled synthetic evidence example, then open the workspace.
+FIRST VIEWPORT: Quiet 96px header; two-column hero with a 64–70px sans headline and actions on the left, interactive source-alignment linework on the right. No invented health measurements in the hero.
+FORM: User-pinned Kerneloom visual family. No random direction seed is used for this redesign.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
-The catalog challengers (teletext, arcade CRT, treasure-map parchment, noir poster) lose product clarity for a calm longitudinal-health service. Retain their discipline of meaningful states, precise visual vocabulary, provenance and a controlled palette; do not borrow their costumes.
-
-Direction: warm paper, midnight ink and a restrained cobalt signal. Instrument Serif for editorial statements, Manrope for operation. The website opens with a concise proposition and a full-width interactive evidence example; the working app uses a compact sidebar and task-focused pages. No fabricated outcomes, customers, wearable endorsement or clinical claims. The source ledger is functional, not decoration.
-
-Primary path: inspect the example, read compatibility, start the local service. GitHub is configured only after the owner creates the repository. All authored copy is English.
+Preserve all English content, functional evidence example, routes, auth and data behavior. Respect reduced motion. Validate phone and desktop layouts and the separate Personal product.

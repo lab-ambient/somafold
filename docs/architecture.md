@@ -19,7 +19,7 @@ flowchart LR
   Device[Own device] --> API[Canonical HTTP API]
   Files[Files] --> Mapping[Compatibility mappers]
   Apple[Optional HealthKit host] --> API
-  Android[Optional Health Connect export] --> Mapping
+  Android[Optional Health Connect sync] --> Mapping
   Mapping --> API
   API --> Core[Domain and use cases]
   Core --> Ports[Storage and analysis ports]

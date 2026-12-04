@@ -1,0 +1,1860 @@
+{
+  "title": "Two nights, one traceable record",
+  "dataset": "Sleep-EDF Expanded",
+  "version": "1.0.0",
+  "source_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+  "license": "ODC-By-1.0",
+  "citation": "Kemp et al. Analysis of a sleep-dependent neuronal feedback loop. IEEE Transactions on Biomedical Engineering 47(9):1185\u20131194 (2000). DOI:10.1109/10.867928.",
+  "notice": "Contains information from Sleep-EDF Expanded, made available under the Open Data Commons Attribution License (ODC-By).",
+  "limitations": "Expert sleep-stage annotations, not model predictions. Elapsed recording time replaces calendar dates. No demographics are included. Corrections are temporary browser-only examples.",
+  "recordings": [
+    {
+      "name": "SC4001EC-Hypnogram",
+      "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996",
+      "annotations": [
+        {
+          "id": "SC4001EC-Hypnogram:0",
+          "start_seconds": 0.0,
+          "duration_seconds": 30630.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:1",
+          "start_seconds": 30630.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:2",
+          "start_seconds": 30750.0,
+          "duration_seconds": 390.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:3",
+          "start_seconds": 31140.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:4",
+          "start_seconds": 31170.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:5",
+          "start_seconds": 31200.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:6",
+          "start_seconds": 31350.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:7",
+          "start_seconds": 31380.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:8",
+          "start_seconds": 31440.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:9",
+          "start_seconds": 31500.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:10",
+          "start_seconds": 31530.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:11",
+          "start_seconds": 31650.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:12",
+          "start_seconds": 31680.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:13",
+          "start_seconds": 31800.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:14",
+          "start_seconds": 31830.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:15",
+          "start_seconds": 31890.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:16",
+          "start_seconds": 31950.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:17",
+          "start_seconds": 32070.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:18",
+          "start_seconds": 32100.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:19",
+          "start_seconds": 32130.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:20",
+          "start_seconds": 32250.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:21",
+          "start_seconds": 32460.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:22",
+          "start_seconds": 32490.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:23",
+          "start_seconds": 32550.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:24",
+          "start_seconds": 32670.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:25",
+          "start_seconds": 32700.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:26",
+          "start_seconds": 32850.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:27",
+          "start_seconds": 32910.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:28",
+          "start_seconds": 32940.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:29",
+          "start_seconds": 32970.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:30",
+          "start_seconds": 33000.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:31",
+          "start_seconds": 33120.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:32",
+          "start_seconds": 33270.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:33",
+          "start_seconds": 33300.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:34",
+          "start_seconds": 33330.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:35",
+          "start_seconds": 33390.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:36",
+          "start_seconds": 33420.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:37",
+          "start_seconds": 33510.0,
+          "duration_seconds": 1890.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:38",
+          "start_seconds": 35400.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:39",
+          "start_seconds": 35430.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:40",
+          "start_seconds": 35640.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:41",
+          "start_seconds": 35700.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:42",
+          "start_seconds": 35790.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:43",
+          "start_seconds": 35940.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:44",
+          "start_seconds": 35970.0,
+          "duration_seconds": 870.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:45",
+          "start_seconds": 36840.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:46",
+          "start_seconds": 37020.0,
+          "duration_seconds": 240.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:47",
+          "start_seconds": 37260.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:48",
+          "start_seconds": 37290.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:49",
+          "start_seconds": 37410.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:50",
+          "start_seconds": 37500.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:51",
+          "start_seconds": 37530.0,
+          "duration_seconds": 930.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:52",
+          "start_seconds": 38460.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:53",
+          "start_seconds": 38490.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:54",
+          "start_seconds": 38520.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:55",
+          "start_seconds": 38580.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:56",
+          "start_seconds": 38610.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:57",
+          "start_seconds": 38640.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:58",
+          "start_seconds": 38670.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:59",
+          "start_seconds": 38700.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:60",
+          "start_seconds": 38730.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:61",
+          "start_seconds": 38760.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:62",
+          "start_seconds": 38910.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:63",
+          "start_seconds": 38970.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:64",
+          "start_seconds": 39060.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:65",
+          "start_seconds": 39120.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:66",
+          "start_seconds": 39150.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:67",
+          "start_seconds": 39180.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:68",
+          "start_seconds": 39240.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:69",
+          "start_seconds": 39300.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:70",
+          "start_seconds": 39480.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:71",
+          "start_seconds": 39540.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:72",
+          "start_seconds": 39570.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:73",
+          "start_seconds": 39600.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:74",
+          "start_seconds": 39870.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:75",
+          "start_seconds": 39900.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:76",
+          "start_seconds": 39960.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:77",
+          "start_seconds": 39990.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:78",
+          "start_seconds": 40200.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:79",
+          "start_seconds": 40230.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:80",
+          "start_seconds": 40290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:81",
+          "start_seconds": 40320.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:82",
+          "start_seconds": 40500.0,
+          "duration_seconds": 870.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:83",
+          "start_seconds": 41370.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:84",
+          "start_seconds": 41400.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:85",
+          "start_seconds": 41460.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:86",
+          "start_seconds": 41490.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:87",
+          "start_seconds": 41610.0,
+          "duration_seconds": 870.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:88",
+          "start_seconds": 42480.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:89",
+          "start_seconds": 42510.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:90",
+          "start_seconds": 42540.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:91",
+          "start_seconds": 42570.0,
+          "duration_seconds": 300.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:92",
+          "start_seconds": 42870.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:93",
+          "start_seconds": 42900.0,
+          "duration_seconds": 390.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:94",
+          "start_seconds": 43290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:95",
+          "start_seconds": 43320.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:96",
+          "start_seconds": 43350.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:97",
+          "start_seconds": 43380.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:98",
+          "start_seconds": 43410.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:99",
+          "start_seconds": 43590.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:100",
+          "start_seconds": 43680.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:101",
+          "start_seconds": 43710.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:102",
+          "start_seconds": 43920.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:103",
+          "start_seconds": 43980.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:104",
+          "start_seconds": 44010.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:105",
+          "start_seconds": 44040.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:106",
+          "start_seconds": 44220.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:107",
+          "start_seconds": 44280.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:108",
+          "start_seconds": 44340.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:109",
+          "start_seconds": 44400.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:110",
+          "start_seconds": 44520.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:111",
+          "start_seconds": 44640.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:112",
+          "start_seconds": 44670.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:113",
+          "start_seconds": 44700.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:114",
+          "start_seconds": 44730.0,
+          "duration_seconds": 240.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:115",
+          "start_seconds": 44970.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:116",
+          "start_seconds": 45000.0,
+          "duration_seconds": 510.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:117",
+          "start_seconds": 45510.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:118",
+          "start_seconds": 45540.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:119",
+          "start_seconds": 45660.0,
+          "duration_seconds": 480.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:120",
+          "start_seconds": 46140.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:121",
+          "start_seconds": 46230.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:122",
+          "start_seconds": 46260.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:123",
+          "start_seconds": 46380.0,
+          "duration_seconds": 690.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:124",
+          "start_seconds": 47070.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:125",
+          "start_seconds": 47130.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:126",
+          "start_seconds": 47160.0,
+          "duration_seconds": 990.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:127",
+          "start_seconds": 48150.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:128",
+          "start_seconds": 48180.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:129",
+          "start_seconds": 48210.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:130",
+          "start_seconds": 48300.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:131",
+          "start_seconds": 48420.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:132",
+          "start_seconds": 48480.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:133",
+          "start_seconds": 48540.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:134",
+          "start_seconds": 48570.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:135",
+          "start_seconds": 48600.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:136",
+          "start_seconds": 48630.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:137",
+          "start_seconds": 48660.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:138",
+          "start_seconds": 48780.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:139",
+          "start_seconds": 48990.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:140",
+          "start_seconds": 49020.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:141",
+          "start_seconds": 49140.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:142",
+          "start_seconds": 49200.0,
+          "duration_seconds": 990.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:143",
+          "start_seconds": 50190.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:144",
+          "start_seconds": 50220.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:145",
+          "start_seconds": 50370.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:146",
+          "start_seconds": 50640.0,
+          "duration_seconds": 510.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:147",
+          "start_seconds": 51150.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:148",
+          "start_seconds": 51240.0,
+          "duration_seconds": 300.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:149",
+          "start_seconds": 51540.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:150",
+          "start_seconds": 51570.0,
+          "duration_seconds": 540.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:151",
+          "start_seconds": 52110.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:152",
+          "start_seconds": 52260.0,
+          "duration_seconds": 27240.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4001EC-Hypnogram:153",
+          "start_seconds": 79500.0,
+          "duration_seconds": 6900.0,
+          "stage": "Sleep stage ?"
+        }
+      ]
+    },
+    {
+      "name": "SC4002EC-Hypnogram",
+      "sha256": "76e8457a67eaaaa62c7f6cc6e098fbe1c0a9c3fa02fa90ea01460aa481d71e82",
+      "annotations": [
+        {
+          "id": "SC4002EC-Hypnogram:0",
+          "start_seconds": 0.0,
+          "duration_seconds": 26070.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:1",
+          "start_seconds": 26070.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:2",
+          "start_seconds": 26160.0,
+          "duration_seconds": 510.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:3",
+          "start_seconds": 26670.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:4",
+          "start_seconds": 26940.0,
+          "duration_seconds": 1140.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:5",
+          "start_seconds": 28080.0,
+          "duration_seconds": 30.0,
+          "stage": "Movement time"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:6",
+          "start_seconds": 28110.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:7",
+          "start_seconds": 28230.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:8",
+          "start_seconds": 28260.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:9",
+          "start_seconds": 28290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:10",
+          "start_seconds": 28320.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:11",
+          "start_seconds": 28350.0,
+          "duration_seconds": 900.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:12",
+          "start_seconds": 29250.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:13",
+          "start_seconds": 29310.0,
+          "duration_seconds": 240.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:14",
+          "start_seconds": 29550.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:15",
+          "start_seconds": 29580.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:16",
+          "start_seconds": 29730.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:17",
+          "start_seconds": 29820.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:18",
+          "start_seconds": 30030.0,
+          "duration_seconds": 600.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:19",
+          "start_seconds": 30630.0,
+          "duration_seconds": 480.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:20",
+          "start_seconds": 31110.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:21",
+          "start_seconds": 31140.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:22",
+          "start_seconds": 31260.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:23",
+          "start_seconds": 31290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:24",
+          "start_seconds": 31320.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:25",
+          "start_seconds": 31440.0,
+          "duration_seconds": 1110.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:26",
+          "start_seconds": 32550.0,
+          "duration_seconds": 240.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:27",
+          "start_seconds": 32790.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:28",
+          "start_seconds": 32820.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:29",
+          "start_seconds": 32880.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:30",
+          "start_seconds": 32970.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:31",
+          "start_seconds": 33000.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:32",
+          "start_seconds": 33090.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:33",
+          "start_seconds": 33270.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:34",
+          "start_seconds": 33300.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:35",
+          "start_seconds": 33360.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:36",
+          "start_seconds": 33390.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:37",
+          "start_seconds": 33420.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:38",
+          "start_seconds": 33450.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:39",
+          "start_seconds": 33480.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:40",
+          "start_seconds": 33510.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:41",
+          "start_seconds": 33570.0,
+          "duration_seconds": 300.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:42",
+          "start_seconds": 33870.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:43",
+          "start_seconds": 33900.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:44",
+          "start_seconds": 34020.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:45",
+          "start_seconds": 34290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:46",
+          "start_seconds": 34320.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:47",
+          "start_seconds": 34350.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:48",
+          "start_seconds": 34380.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:49",
+          "start_seconds": 34410.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:50",
+          "start_seconds": 34470.0,
+          "duration_seconds": 1320.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:51",
+          "start_seconds": 35790.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:52",
+          "start_seconds": 35880.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:53",
+          "start_seconds": 35940.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:54",
+          "start_seconds": 36150.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:55",
+          "start_seconds": 36240.0,
+          "duration_seconds": 300.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:56",
+          "start_seconds": 36540.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:57",
+          "start_seconds": 36570.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:58",
+          "start_seconds": 36630.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:59",
+          "start_seconds": 36900.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:60",
+          "start_seconds": 36960.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:61",
+          "start_seconds": 37110.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:62",
+          "start_seconds": 37140.0,
+          "duration_seconds": 1020.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:63",
+          "start_seconds": 38160.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:64",
+          "start_seconds": 38190.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:65",
+          "start_seconds": 38220.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:66",
+          "start_seconds": 38310.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:67",
+          "start_seconds": 38340.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:68",
+          "start_seconds": 38430.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:69",
+          "start_seconds": 38490.0,
+          "duration_seconds": 330.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:70",
+          "start_seconds": 38820.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:71",
+          "start_seconds": 38850.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:72",
+          "start_seconds": 38910.0,
+          "duration_seconds": 390.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:73",
+          "start_seconds": 39300.0,
+          "duration_seconds": 570.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:74",
+          "start_seconds": 39870.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:75",
+          "start_seconds": 39900.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:76",
+          "start_seconds": 39990.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:77",
+          "start_seconds": 40020.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:78",
+          "start_seconds": 40050.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:79",
+          "start_seconds": 40080.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:80",
+          "start_seconds": 40170.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:81",
+          "start_seconds": 40200.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:82",
+          "start_seconds": 40230.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:83",
+          "start_seconds": 40440.0,
+          "duration_seconds": 480.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:84",
+          "start_seconds": 40920.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:85",
+          "start_seconds": 40980.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:86",
+          "start_seconds": 41010.0,
+          "duration_seconds": 270.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:87",
+          "start_seconds": 41280.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:88",
+          "start_seconds": 41310.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:89",
+          "start_seconds": 41370.0,
+          "duration_seconds": 600.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:90",
+          "start_seconds": 41970.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:91",
+          "start_seconds": 42000.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:92",
+          "start_seconds": 42210.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:93",
+          "start_seconds": 42300.0,
+          "duration_seconds": 990.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:94",
+          "start_seconds": 43290.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:95",
+          "start_seconds": 43320.0,
+          "duration_seconds": 510.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:96",
+          "start_seconds": 43830.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:97",
+          "start_seconds": 44010.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:98",
+          "start_seconds": 44130.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:99",
+          "start_seconds": 44220.0,
+          "duration_seconds": 240.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:100",
+          "start_seconds": 44460.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:101",
+          "start_seconds": 44490.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:102",
+          "start_seconds": 44610.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:103",
+          "start_seconds": 44670.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:104",
+          "start_seconds": 44850.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:105",
+          "start_seconds": 44880.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:106",
+          "start_seconds": 44910.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:107",
+          "start_seconds": 44940.0,
+          "duration_seconds": 450.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:108",
+          "start_seconds": 45390.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:109",
+          "start_seconds": 45450.0,
+          "duration_seconds": 180.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:110",
+          "start_seconds": 45630.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:111",
+          "start_seconds": 45690.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:112",
+          "start_seconds": 45720.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:113",
+          "start_seconds": 45780.0,
+          "duration_seconds": 1050.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:114",
+          "start_seconds": 46830.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:115",
+          "start_seconds": 46860.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:116",
+          "start_seconds": 46980.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:117",
+          "start_seconds": 47130.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:118",
+          "start_seconds": 47220.0,
+          "duration_seconds": 630.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:119",
+          "start_seconds": 47850.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:120",
+          "start_seconds": 47910.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:121",
+          "start_seconds": 47970.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:122",
+          "start_seconds": 48000.0,
+          "duration_seconds": 570.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:123",
+          "start_seconds": 48570.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:124",
+          "start_seconds": 48600.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:125",
+          "start_seconds": 48630.0,
+          "duration_seconds": 600.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:126",
+          "start_seconds": 49230.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:127",
+          "start_seconds": 49440.0,
+          "duration_seconds": 1890.0,
+          "stage": "Sleep stage 4"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:128",
+          "start_seconds": 51330.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 3"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:129",
+          "start_seconds": 51480.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:130",
+          "start_seconds": 51540.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:131",
+          "start_seconds": 51600.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:132",
+          "start_seconds": 51660.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:133",
+          "start_seconds": 51780.0,
+          "duration_seconds": 1080.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:134",
+          "start_seconds": 52860.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:135",
+          "start_seconds": 52890.0,
+          "duration_seconds": 360.0,
+          "stage": "Sleep stage R"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:136",
+          "start_seconds": 53250.0,
+          "duration_seconds": 90.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:137",
+          "start_seconds": 53340.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:138",
+          "start_seconds": 53400.0,
+          "duration_seconds": 120.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:139",
+          "start_seconds": 53520.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:140",
+          "start_seconds": 53550.0,
+          "duration_seconds": 60.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:141",
+          "start_seconds": 53610.0,
+          "duration_seconds": 150.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:142",
+          "start_seconds": 53760.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:143",
+          "start_seconds": 53790.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:144",
+          "start_seconds": 53820.0,
+          "duration_seconds": 1830.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:145",
+          "start_seconds": 55650.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:146",
+          "start_seconds": 55680.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:147",
+          "start_seconds": 55710.0,
+          "duration_seconds": 210.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:148",
+          "start_seconds": 55920.0,
+          "duration_seconds": 30.0,
+          "stage": "Sleep stage 1"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:149",
+          "start_seconds": 55950.0,
+          "duration_seconds": 360.0,
+          "stage": "Sleep stage 2"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:150",
+          "start_seconds": 56310.0,
+          "duration_seconds": 28590.0,
+          "stage": "Sleep stage W"
+        },
+        {
+          "id": "SC4002EC-Hypnogram:151",
+          "start_seconds": 84900.0,
+          "duration_seconds": 1500.0,
+          "stage": "Sleep stage ?"
+        }
+      ]
+    }
+  ]
+}

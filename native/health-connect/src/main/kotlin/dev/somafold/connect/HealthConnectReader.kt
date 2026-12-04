@@ -42,7 +42,7 @@ class HealthConnectReader(private val client: HealthConnectClient) {
 
     data class ExportPage(val json: String, val nextPageToken: String?)
 
-    private fun encode(record: Record): JSONObject {
+    internal fun encode(record: Record): JSONObject {
         val metadata = record.metadata
         val result = JSONObject().put("metadata", JSONObject()
             .put("id", metadata.id).put("lastModifiedTime", metadata.lastModifiedTime.toString())

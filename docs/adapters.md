@@ -17,7 +17,7 @@ Health Connect envelopes use `recordType`, `metadata.id`, `metadata.lastModified
 ## Native packages
 
 - [HealthKit](../native/healthkit/README.md): a host iOS app obtains read consent and calls the Swift bridge. One server source per sample type. It persists the exact pending batch and commits the next anchor only after the server acknowledges it. Deletions become tombstones.
-- [Health Connect](../native/health-connect/README.md): a host Android app requests read permissions and exports bounded pages. These feed the file adapter. Automatic incremental Android synchronization, expired change-token recovery and background scheduling are not implemented. Reimporting identical pages is idempotent; changed records require explicit versioned sync or source replacement, not silent overwrite.
+- [Health Connect](../native/health-connect/README.md): paginated file export and durable incremental sync, including versioned edits, sleep-stage replacement, deletions and retry acknowledgement. The host owns consent, secure credentials and scheduling. Expired Changes tokens require an explicit fresh-source recovery; no physical-device test has been performed.
 - Own devices: use source-scoped tokens and `/v1/sync/batches`; see `examples/push_observations.py`. Scoped tokens cannot access administrative imports or unrelated sources.
 
 Platform authorization and actual hardware data quality must be verified in signed host apps. Compilation and synthetic fixtures do not demonstrate production hardware interoperability.

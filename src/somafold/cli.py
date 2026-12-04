@@ -51,6 +51,8 @@ def main():
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--with-worker", action="store_true")
     commands.add_parser("worker")
+    browser = commands.add_parser("open", help="Open a one-time browser sign-in link")
+    browser.add_argument("--url", default="http://127.0.0.1:8765")
     backup = commands.add_parser("backup")
     backup.add_argument("destination")
     restore = commands.add_parser("restore")
@@ -101,6 +103,9 @@ def main():
                 # Never restore bridge credentials; reconnect explicitly after recovery.
                 tx.clear("tokens")
                 tx.clear("sync_batches")
+                tx.clear("browser_sessions")
+                tx.clear("access_links")
+                tx.clear("record_groups")
                 for old in tx.list("sources"):
                     latest = next((s for s in sources if s["id"] == old["id"]), None)
                     old["status"] = "disconnected" if latest is None else latest["status"]
@@ -108,6 +113,39 @@ def main():
                     tx.put("sources", old["id"], old)
                 restored.invalidate(tx)
         print("Restored to a NEW database, applied current deletion ledger; adapter tokens removed.")
+        return
+    if args.command == "open":
+        import urllib.request
+        import webbrowser
+        from urllib.parse import urlparse
+
+        base = args.url.rstrip("/")
+        parsed = urlparse(base)
+        if parsed.scheme != "https" and not (
+            parsed.scheme == "http" and parsed.hostname in {"localhost", "127.0.0.1", "::1"}
+        ):
+            parser.error("Use HTTPS outside loopback development")
+
+        if not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
+            parser.error("Use a plain service URL without credentials, query or fragment")
+
+        class NoRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, request, fp, code, message, headers, newurl):
+                return None
+
+        request = urllib.request.Request(
+            base + "/v1/access-links",
+            data=b"",
+            headers={"Authorization": "Bearer " + os.environ.get("SOMAFOLD_TOKEN", "")},
+            method="POST",
+        )
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=10) as response:
+            result = json.load(response)
+        if not webbrowser.open(base + "/workspace#access=" + result["code"]):
+            parser.error("The browser could not open. Use the workspace's manual token sign-in.")
+        print(
+            "Opened a one-time sign-in link. It expires in two minutes; the browser session lasts twelve hours."
+        )
         return
     service = build_service()
     if args.command == "backup":

@@ -2,7 +2,14 @@ Somafold
 Copyright 2026 Somafold contributors
 
 Original service implementation distributed under Apache License 2.0.
-No third-party health datasets, pretrained model weights or user health records are included.
+The interactive public demo includes an excerpt of Sleep-EDF Expanded 1.0.0
+expert sleep annotations (SC4001EC and SC4002EC), distributed under the
+Open Data Commons Attribution License v1.0, separately from the code license.
+Contains information from Sleep-EDF Expanded, made available under ODC-By.
+Source: https://physionet.org/content/sleep-edfx/1.0.0/
+License: https://opendatacommons.org/licenses/by/1-0/
+See research/sleep-edf/README.md for provenance and evaluation limitations.
+No pretrained model weights or private user health records are included.
 
 Instrument Serif and Manrope are bundled under the SIL Open Font License.
 Their copyright and license texts are in src/somafold/web/fonts/.

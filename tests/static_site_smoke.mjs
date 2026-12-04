@@ -51,6 +51,12 @@ try {
   }
   await page.goto("http://127.0.0.1:18767/site/guide.html");
   await page.getByRole("heading", { name: "A service you control." }).waitFor();
+  await page.goto("http://127.0.0.1:18767/site/demo.html");
+  await page.locator("#demo-content").waitFor({ state: "visible" });
+  await page.locator("#demo-correct").click();
+  await page.waitForFunction(() =>
+    document.querySelector("#demo-change").textContent.includes("fewer"),
+  );
   if (failures.length) throw new Error(failures.join("\n"));
   console.log(
     "Static site PASS: subpath assets, fonts, interaction, guide and link anchors.",

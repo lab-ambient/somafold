@@ -11,12 +11,7 @@
   <body>
     <header class="site-header">
       <a class="wordmark" href="/"
-        ><img
-          src="/assets/mark.svg"
-          width="32"
-          height="32"
-          alt=""
-        />somafold.</a
+        ><img src="/assets/mark.svg" width="32" height="32" alt="" />Somafold</a
       >
       <nav aria-label="Main">
         <a href="/">Home</a><a href="/workspace">Open workspace →</a>
@@ -60,8 +55,9 @@ uv run python -m somafold.cli serve --with-worker</code></pre>
       <p>
         The optional Swift package provides anchored HealthKit synchronization
         from your host app. The Kotlin library provides paginated Health Connect
-        exports. Native apps must request platform consent; Android continuous
-        sync is not included. The core runs without either platform.
+        exports and durable incremental synchronization. Native apps must
+        request platform consent and handle scheduling; expired Android tokens
+        require an explicit reconnect. The core runs without either platform.
       </p>
       <h2 id="privacy">Deployment and privacy</h2>
       <p>
@@ -74,7 +70,7 @@ uv run python -m somafold.cli serve --with-worker</code></pre>
       <p>
         The repository includes Apache-2.0 licensing, contribution and security
         guidance, issue templates, CI and an optional static website workflow.
-        Create an empty GitHub repository named <strong>somafold</strong>, add
+        The public source is available at <a href="https://github.com/lab-ambient/somafold">lab-ambient/somafold</a>. To publish your own fork, create an empty GitHub repository named <strong>somafold</strong>, add
         its URL as your remote, then push your reviewed source. Keep the
         separately licensed Personal directory private.
       </p>
@@ -109,8 +105,17 @@ uv run python -m somafold.cli serve --with-worker</code></pre>
       <a class="button primary" href="/workspace">Open your workspace →</a>
     </main>
     <footer class="site-footer">
-      <span>Somafold · Independent by design.</span
-      ><a href="/">Back to the website</a>
+      <a class="wordmark brand-signature" href="/" aria-label="Somafold home"
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
+          >Somafold</span
+        ></a
+      >
+      <p>Health, with a paper trail.</p>
+      <div>
+        <a href="/guide#privacy">Privacy &amp; boundaries</a
+        ><a href="/guide#license">License</a><a href="/guide">Documentation</a>
+      </div>
+      <small>A personal health evidence tool. Not a medical device.</small>
     </footer>
   </body>
 </html>

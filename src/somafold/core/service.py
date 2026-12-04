@@ -331,6 +331,120 @@ class HealthService:
 
         return self.write(subject, "sync", body, key, apply)
 
+    def sync_groups(self, subject, body, key):
+        """Atomically replace versioned source-record groups through canonical observations.
+
+        A group can be one upstream record mapped to several observations. Platform
+        conversion stays outside the domain; cursors and group versions serialize edits.
+        """
+        groups = []
+        total = 0
+        for group in body["groups"]:
+            normalized = {**group, "observations": [observation(row) for row in group["observations"]]}
+            instant(group["version_at"])
+            total += len(normalized["observations"])
+            if total > 1000:
+                raise DomainError("BATCH_LIMIT", "Split this page into at most 1,000 observations.")
+            if len({r["external_id"] for r in normalized["observations"]}) != len(normalized["observations"]):
+                raise DomainError("DUPLICATE_CHILD", "A group contains duplicate observation identities.")
+            groups.append(normalized)
+        if len({g["external_id"] for g in groups}) != len(groups):
+            raise DomainError("DUPLICATE_GROUP", "Send only the final version of each record in a batch.")
+
+        def apply(tx):
+            source = require(tx, "sources", body["source_id"])
+            if source["status"] != "active":
+                raise DomainError("SOURCE_INACTIVE", "This source is not active.", 409)
+            batch_id = digest([source["id"], body["batch_id"]])
+            previous = tx.get("sync_batches", batch_id)
+            if previous:
+                if previous["fingerprint"] != digest(body):
+                    raise DomainError("BATCH_CONFLICT", "This batch ID has different content.", 409)
+                return previous["receipt"]
+            if source["cursor"] != body["previous_cursor"]:
+                raise DomainError(
+                    "CURSOR_CONFLICT", "The source cursor changed. Reconcile before retrying.", 409
+                )
+            owners = {child: group["id"] for group in tx.list("record_groups") for child in group["children"]}
+            changed = deleted = 0
+
+            def remove_child(child_id):
+                nonlocal deleted
+                if tx.get("observations", child_id):
+                    tx.delete("observations", child_id)
+                    deleted += 1
+                tx.put("tombstones", child_id, {"id": child_id, "source_id": source["id"]})
+
+            for group in groups:
+                group_id = digest(["group", source["id"], group["external_id"]])
+                if tx.get("tombstones", group_id):
+                    raise DomainError("DELETED_RECORD", "This source record was deleted.", 409)
+                old = tx.get("record_groups", group_id)
+                fingerprint = digest(group)
+                if old:
+                    if old["fingerprint"] == fingerprint:
+                        continue
+                    if old["source_version"] == group["source_version"]:
+                        raise DomainError(
+                            "SOURCE_VERSION_CONFLICT", "The same group version changed content.", 409
+                        )
+                    if instant(group["version_at"]) <= instant(old["version_at"]):
+                        raise DomainError(
+                            "STALE_GROUP_VERSION", "The record is older than the stored version.", 409
+                        )
+                children = []
+                for row in group["observations"]:
+                    if row["source_id"] != source["id"]:
+                        raise DomainError("SOURCE_MISMATCH", "A group cannot write to another source.", 403)
+                    child_id = digest([source["id"], row["external_id"]])
+                    if child_id in owners and owners[child_id] != group_id:
+                        raise DomainError(
+                            "CHILD_OWNERSHIP_CONFLICT",
+                            "An observation belongs to another source record.",
+                            409,
+                        )
+                    owners[child_id] = group_id
+                    child = tx.get("observations", child_id)
+                    changed += self.apply_observation(tx, row, child["revision"] if child else None)
+                    children.append(child_id)
+                for child_id in set(old["children"] if old else []) - set(children):
+                    remove_child(child_id)
+                tx.put(
+                    "record_groups",
+                    group_id,
+                    {
+                        "id": group_id,
+                        "source_id": source["id"],
+                        "source_version": group["source_version"],
+                        "version_at": group["version_at"],
+                        "fingerprint": fingerprint,
+                        "children": children,
+                    },
+                )
+            for external_id in body["deletions"]:
+                group_id = digest(["group", source["id"], external_id])
+                old = tx.get("record_groups", group_id)
+                for child_id in old["children"] if old else []:
+                    remove_child(child_id)
+                tx.delete("record_groups", group_id)
+                tx.put("tombstones", group_id, {"id": group_id, "source_id": source["id"]})
+            if deleted or body["deletions"]:
+                self.purge_derived(tx, include_user_content=False)
+            receipt = (
+                self.invalidate(tx)
+                if changed or deleted or body["deletions"]
+                else {"generation": self.meta(tx)["generation"]}
+            )
+            source["cursor"], source["last_sync_at"] = body["next_cursor"], self.clock.now().isoformat()
+            tx.put("sources", source["id"], source)
+            receipt.update(inserted_or_updated=changed, deleted=deleted, cursor=source["cursor"])
+            tx.put(
+                "sync_batches", batch_id, {"id": batch_id, "fingerprint": digest(body), "receipt": receipt}
+            )
+            return receipt
+
+        return self.write(subject, "sync:groups", body, key, apply)
+
     def revise(self, subject, observation_id, body, expected, key):
         def update(tx):
             item = require(tx, "observations", observation_id)
@@ -487,6 +601,10 @@ class HealthService:
                     source["status"], source["name"] = "disconnected", "Deleted source"
                     source["cursor"] = None
                     tx.put("sources", source["id"], source)
+            for group in tx.list("record_groups"):
+                if source_id is None or group["source_id"] == source_id:
+                    tx.put("tombstones", group["id"], {"id": group["id"], "source_id": group["source_id"]})
+                    tx.delete("record_groups", group["id"])
             for token in tx.list("tokens"):
                 if source_id is None or token["source_id"] == source_id:
                     tx.delete("tokens", token["id"])

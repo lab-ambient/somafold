@@ -439,6 +439,9 @@ def test_backup_restore_applies_current_deletions(env, tmp_path):
     client, service, clock = env
     sid = source(client)
     ingest(client, sid, [row(sid)])
+    with service.repository.transaction("owner") as tx:
+        tx.put("browser_sessions", "expired", {"id": "expired"})
+        tx.put("access_links", "unused", {"id": "unused"})
     backup = tmp_path / "before.db"
     service.repository.backup(backup)
     write(client, "/v1/deletion-requests", {"confirm": "DELETE"})
@@ -464,6 +467,8 @@ def test_backup_restore_applies_current_deletions(env, tmp_path):
     with SQLiteRepository(restored).transaction("owner") as tx:
         assert tx.list("observations") == []
         assert tx.list("tokens") == []
+        assert tx.list("browser_sessions") == []
+        assert tx.list("access_links") == []
         assert tx.get("tombstones", digest([sid, row(sid)["external_id"]])) is not None
 
 

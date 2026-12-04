@@ -8,13 +8,17 @@ An independent, source-neutral service for personal health evidence. Bring recor
 
 Somafold runs without HealthKit, Health Connect, a vendor account, or an external AI provider. Platform SDKs live in optional native packages. The public core is useful on its own.
 
-![Somafold website](docs/screenshots/website-desktop.png)
+[GitHub](https://github.com/lab-ambient/somafold) · [Issues](https://github.com/lab-ambient/somafold/issues) · [Research evaluation](research/sleep-edf/README.md)
+
+![Somafold website](docs/screenshots/website-hero.png)
 
 ## Start locally
 
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/), or Docker Compose.
 
 ```sh
+git clone https://github.com/lab-ambient/somafold.git
+cd somafold
 uv sync --extra dev
 uv run python -m somafold.cli init
 uv run python -m somafold.cli serve --with-worker
@@ -44,7 +48,7 @@ Compose runs API and worker independently, bound to localhost. Remote access req
 | CSV | Validated preview and explicit commit |
 | Apple Health XML | Steps, resting heart rate, SDNN, sleep; unsupported records counted |
 | HealthKit | Optional Swift package: read authorization, anchored reads, deletions, durable pending batches |
-| Health Connect | Optional Kotlin library: permissions, paginated read-only exports for steps, resting heart rate, RMSSD, sleep |
+| Health Connect | Optional Kotlin library: permissions, paginated exports and durable incremental sync with edits, sleep-stage replacements and deletions |
 
 Read [adapter contracts and limits](docs/adapters.md) before integrating. Native libraries require a host app and platform consent. They are not shipped consumer apps.
 
@@ -63,7 +67,7 @@ uv run python tests/run_browser_smoke.py
 python3 scripts/export_site.py
 ```
 
-Browser acceptance requires Playwright and Chromium; set `PLAYWRIGHT_MODULE` and `CHROMIUM_PATH` when using an existing installation. Tests use disposable synthetic data. Native build instructions live in [HealthKit](native/healthkit/README.md) and [Health Connect](native/health-connect/README.md).
+Browser acceptance requires Playwright and Chromium; set `PLAYWRIGHT_MODULE` and `CHROMIUM_PATH` when using an existing installation. Browser tests use disposable synthetic data; the separate research evaluation uses public Sleep-EDF annotations. Native build instructions live in [HealthKit](native/healthkit/README.md) and [Health Connect](native/health-connect/README.md).
 
 - [Architecture](docs/architecture.md) · [API and protocol](docs/protocol.md)
 - [Verification](docs/verification.md) · [Operations](docs/operations.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
@@ -72,3 +76,9 @@ Browser acceptance requires Playwright and Chromium; set `PLAYWRIGHT_MODULE` and
 ## License
 
 Apache-2.0. Bundled fonts have their own SIL Open Font Licenses. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Somafold is a working project name; domain and trademark availability have not been established.
+
+## Public research demo and evaluation
+
+Open `/demo` without an account to inspect real public Sleep-EDF expert annotations, try reversible corrections and follow the calculation. The [evaluation report](research/sleep-edf/README.md) covers 153 recordings, 78 participant IDs and 22,133 observations. This checks pipeline fidelity, not predictive accuracy or superiority to another product.
+
+For your own running service, `uv run python -m somafold.cli open` opens a single-use sign-in link. It expires in two minutes; the browser session lasts twelve hours and can be revoked by signing out. Keep the root token private. The first-run checklist guides source creation, preview and import.

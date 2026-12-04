@@ -15,7 +15,8 @@ Turn health observations into traceable comparisons, explanations and user-contr
 An independent Python service, worker, web app and optional private product. Standard observations form the core contract. HealthKit and other health platforms are optional adapters, not required infrastructure. Statistical summaries are implemented; clinical outcomes and proprietary model superiority are not established.
 
 ## Brand Commitments
-The owner requested a new name, an English-only public presence, a better web UI, a website and a GitHub-ready repository. Somafold is the selected working name. No domain or public repository has been registered. The owner will create the GitHub repository.
+The current visual direction follows the owner’s requested Kerneloom family: porcelain, graphite, slate, Manrope and fine line geometry. Somafold has its own folded-S mark.
+The owner requested a new name, an English-only public presence, a better web UI, a website and a GitHub-ready repository. Somafold is the selected working name. The owner created the public repository at https://github.com/lab-ambient/somafold. No domain has been registered.
 
 ## Evidence on Hand
 Existing running code, synthetic-data browser captures and automated tests. No customer testimonials, production user counts or clinical results. Native device permission flows require separate on-device acceptance.
@@ -27,4 +28,4 @@ Existing running code, synthetic-data browser captures and automated tests. No c
 - Public claims must distinguish fixtures, compilation and real-device validation.
 
 ## Open Decisions
-Public domain and GitHub account, future model provider, and native application distribution.
+Public domain, future model provider, and native application distribution.

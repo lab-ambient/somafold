@@ -2,7 +2,7 @@
 
 Implemented: independent API and persistent worker; provenance-aware observation store; atomic preview/commit; versioned sync, tombstones and cursor acknowledgment; revision-safe corrections; source/device-aware baselines; evidence summaries; actions/reflections; export and deletion; English website and responsive workspace; optional HTTP-only Personal product; five file mappers; native HealthKit sync and Health Connect paginated export packages.
 
-Verification uses synthetic fixtures, HTTP acceptance, browser journeys and native compilation. Native authorization, background delivery and real device fidelity still require signed host apps and physical-device testing. Android continuous sync is not included; see the adapter support matrix. No private health data or pretrained model weights are bundled.
+Verification uses synthetic fixtures, HTTP acceptance, browser journeys and native compilation. Native authorization, background delivery and real device fidelity still require signed host apps and physical-device testing. Android incremental sync is implemented and compiled; expiry requires explicit reconnect and host scheduling remains an integration responsibility. Public Sleep-EDF pipeline evaluation is recorded in research/sleep-edf/results.json. No private health data or pretrained model weights are bundled.
 
 ## Research and product differentiation
 

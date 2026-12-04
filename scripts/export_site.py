@@ -19,20 +19,22 @@ web = ROOT / "src/somafold/web"
 (out / "assets").mkdir(exist_ok=True)
 shutil.copytree(web / "fonts", out / "assets/fonts", dirs_exist_ok=True)
 shutil.copyfile(web / "mark.svg", out / "assets/mark.svg")
+shutil.copyfile(web / "charts.js", out / "assets/charts.js")
 (out / "assets/style.css").write_text((web / "style.css").read_text().replace("/assets/", "./"))
 (out / "site-assets").mkdir(exist_ok=True)
-for name in ("site.css", "site.js", "config.json"):
+for name in ("site.css", "site.js", "config.json", "demo.css", "demo.js", "demo-data.json"):
     content = (
         (site / name).read_text().replace("/assets/", "../assets/").replace("/site-assets/", "./site-assets/")
     )
     (out / "site-assets" / name).write_text(content)
-for name in ("index.html", "guide.html"):
+for name in ("index.html", "guide.html", "demo.html"):
     content = (
         (site / name).read_text().replace("/assets/", "./assets/").replace("/site-assets/", "./site-assets/")
     )
     content = (
         content.replace('href="/workspace"', f'href="{args.app_url}"')
         .replace('href="/guide', 'href="./guide.html')
+        .replace('href="/demo"', 'href="./demo.html"')
         .replace('href="/"', 'href="./index.html"')
     )
     (out / name).write_text(content)

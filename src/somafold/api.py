@@ -19,6 +19,10 @@ class Body(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
 
 
+class AccessCode(Body):
+    code: str = Field(min_length=32, max_length=128)
+
+
 class ProfileWrite(Body):
     timezone: str = Field(min_length=1, max_length=100)
 
@@ -88,6 +92,18 @@ class SyncWrite(Body):
     previous_cursor: str | None = Field(default=None, max_length=1000)
     next_cursor: str | None = Field(default=None, max_length=1000)
     upserts: list[Upsert] = Field(default_factory=list, max_length=1000)
+    deletions: list[Annotated[str, Field(min_length=1, max_length=200)]] = Field(
+        default_factory=list, max_length=1000
+    )
+
+
+class HealthConnectSyncWrite(Body):
+    batch_id: str = Field(min_length=1, max_length=200)
+    source_id: str = Field(min_length=1, max_length=200)
+    previous_cursor: str | None = Field(default=None, max_length=1000)
+    next_cursor: str = Field(min_length=1, max_length=1000)
+    timezone: str = Field(min_length=1, max_length=100)
+    records: list[dict] = Field(default_factory=list, max_length=100)
     deletions: list[Annotated[str, Field(min_length=1, max_length=200)]] = Field(
         default_factory=list, max_length=1000
     )
@@ -169,6 +185,9 @@ def create_app(service, admin_tokens: dict[str, str]):
         docs_url=None,
         redoc_url=None,
     )
+    from .adapters.access import BrowserAccess
+
+    browser_access = BrowserAccess(service)
     app.state.service = service
     app.add_middleware(SizeLimit)
 
@@ -210,6 +229,9 @@ def create_app(service, admin_tokens: dict[str, str]):
         for configured, subject in admin_tokens.items():
             if secrets.compare_digest(token, configured):
                 return {"subject": subject, "source_id": None}
+        session_subject = browser_access.resolve(token)
+        if session_subject is not None:
+            return {"subject": session_subject, "source_id": None}
         grant = service.resolve_token(token)
         if grant:
             return grant
@@ -233,6 +255,19 @@ def create_app(service, admin_tokens: dict[str, str]):
             raise DomainError(
                 "INVALID_REVISION", "If-Match must contain a positive revision number."
             ) from None
+
+    @app.post("/v1/access-links", status_code=201)
+    def access_link(subject=Depends(admin)):
+        return browser_access.issue(subject)
+
+    @app.post("/v1/access-links/redeem")
+    def redeem_access(body: AccessCode):
+        return browser_access.redeem(body.code)
+
+    @app.post("/v1/session/logout")
+    def logout_session(authorization: str = Header(), subject=Depends(admin)):
+        browser_access.revoke(subject, authorization[7:])
+        return {"status": "signed_out"}
 
     @app.get("/healthz")
     def health():
@@ -316,6 +351,14 @@ def create_app(service, admin_tokens: dict[str, str]):
         if user["source_id"] is not None and user["source_id"] != body.source_id:
             raise DomainError("FORBIDDEN", "Connector tokens cannot write to another source.", 403)
         return service.sync(user["subject"], body.model_dump(), request_key)
+
+    @app.post("/v1/sync/health-connect")
+    def health_connect_sync(body: HealthConnectSyncWrite, user=Depends(principal), request_key=Depends(key)):
+        from .adapters.platform_sync import health_connect_groups
+
+        if user["source_id"] is not None and user["source_id"] != body.source_id:
+            raise DomainError("FORBIDDEN", "Connector tokens cannot write to another source.", 403)
+        return service.sync_groups(user["subject"], health_connect_groups(body.model_dump()), request_key)
 
     @app.post("/v1/imports", status_code=201)
     def imports(body: ImportWrite, subject=Depends(admin), request_key=Depends(key)):
@@ -498,6 +541,10 @@ def create_app(service, admin_tokens: dict[str, str]):
     @app.get("/workspace", include_in_schema=False)
     def workspace():
         return FileResponse(web / "index.html")
+
+    @app.get("/demo", include_in_schema=False)
+    def demo():
+        return FileResponse(site / "demo.html")
 
     @app.get("/guide", include_in_schema=False)
     def guide():

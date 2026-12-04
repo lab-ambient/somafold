@@ -1,173 +1,188 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T02:48:56.228987+00:00",
+  "generatedAt": "2026-12-04T03:11:50.124797+00:00",
   "title": "Design System: Somafold",
   "extensions": {
     "colorMeta": {
       "accent": {
         "role": "primary",
-        "displayName": "Accent",
+        "displayName": "Slate",
         "tonalRamp": [
-          "oklch(15% 0.036 260)",
-          "oklch(26% 0.072 260)",
-          "oklch(38% 0.108 260)",
-          "oklch(49% 0.12 260)",
-          "oklch(61% 0.12 260)",
-          "oklch(72% 0.102 260)",
-          "oklch(84% 0.06 260)",
-          "oklch(95% 0.018 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "accent-hover": {
         "role": "primary",
-        "displayName": "Accent Hover",
+        "displayName": "Deep Slate",
         "tonalRamp": [
-          "oklch(15% 0.036 260)",
-          "oklch(26% 0.072 260)",
-          "oklch(38% 0.108 260)",
-          "oklch(49% 0.12 260)",
-          "oklch(61% 0.12 260)",
-          "oklch(72% 0.102 260)",
-          "oklch(84% 0.06 260)",
-          "oklch(95% 0.018 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "paper": {
         "role": "neutral",
-        "displayName": "Paper",
+        "displayName": "Porcelain",
         "tonalRamp": [
-          "oklch(15% 0.0075 95)",
-          "oklch(26% 0.015 95)",
-          "oklch(38% 0.0225 95)",
-          "oklch(49% 0.025 95)",
-          "oklch(61% 0.025 95)",
-          "oklch(72% 0.0213 95)",
-          "oklch(84% 0.0125 95)",
-          "oklch(95% 0.0037 95)"
+          "oklch(15% 0.008 95)",
+          "oklch(26% 0.016 95)",
+          "oklch(38% 0.025 95)",
+          "oklch(49% 0.03 95)",
+          "oklch(61% 0.03 95)",
+          "oklch(72% 0.025 95)",
+          "oklch(84% 0.015 95)",
+          "oklch(95% 0.004 95)"
         ]
       },
       "surface": {
         "role": "neutral",
         "displayName": "Surface",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Ink",
+        "displayName": "Graphite",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "muted": {
         "role": "neutral",
         "displayName": "Muted",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "line": {
         "role": "neutral",
         "displayName": "Line",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "evidence": {
         "role": "neutral",
-        "displayName": "Evidence",
+        "displayName": "Evidence Field",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 240)",
+          "oklch(26% 0.016 240)",
+          "oklch(38% 0.025 240)",
+          "oklch(49% 0.03 240)",
+          "oklch(61% 0.03 240)",
+          "oklch(72% 0.025 240)",
+          "oklch(84% 0.015 240)",
+          "oklch(95% 0.004 240)"
         ]
       },
       "danger": {
         "role": "semantic",
         "displayName": "Danger",
         "tonalRamp": [
-          "oklch(15% 0.036 30)",
-          "oklch(26% 0.072 30)",
-          "oklch(38% 0.108 30)",
-          "oklch(49% 0.12 30)",
-          "oklch(61% 0.12 30)",
-          "oklch(72% 0.102 30)",
-          "oklch(84% 0.06 30)",
-          "oklch(95% 0.018 30)"
+          "oklch(15% 0.008 30)",
+          "oklch(26% 0.016 30)",
+          "oklch(38% 0.025 30)",
+          "oklch(49% 0.03 30)",
+          "oklch(61% 0.03 30)",
+          "oklch(72% 0.025 30)",
+          "oklch(84% 0.015 30)",
+          "oklch(95% 0.004 30)"
         ]
       },
       "focus": {
         "role": "semantic",
-        "displayName": "Focus",
+        "displayName": "Warm Focus",
         "tonalRamp": [
-          "oklch(15% 0.0075 260)",
-          "oklch(26% 0.015 260)",
-          "oklch(38% 0.0225 260)",
-          "oklch(49% 0.025 260)",
-          "oklch(61% 0.025 260)",
-          "oklch(72% 0.0213 260)",
-          "oklch(84% 0.0125 260)",
-          "oklch(95% 0.0037 260)"
+          "oklch(15% 0.008 30)",
+          "oklch(26% 0.016 30)",
+          "oklch(38% 0.025 30)",
+          "oklch(49% 0.03 30)",
+          "oklch(61% 0.03 30)",
+          "oklch(72% 0.025 30)",
+          "oklch(84% 0.015 30)",
+          "oklch(95% 0.004 30)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Editorial display",
-        "purpose": "Public hero; responsive sizes are recorded in Layout and Typography."
+        "displayName": "Display",
+        "purpose": "Public hero statement."
+      },
+      "editorial-headline": {
+        "displayName": "Editorial Headline",
+        "purpose": "Public section headings."
+      },
+      "workspace-headline": {
+        "displayName": "Workspace Headline",
+        "purpose": "Workspace page titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading and operations."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels."
       }
     },
-    "shadows": [
-      {
-        "name": "status-toast",
-        "value": "0 8px 26px #14243626",
-        "purpose": "Fixed status message only."
-      }
-    ],
+    "shadows": [],
     "motion": [
       {
-        "name": "control-state",
-        "value": ".18s ease",
-        "purpose": "Button background and border."
+        "name": "control-transition",
+        "value": "0.18s ease",
+        "purpose": "Button background and border states."
       },
       {
-        "name": "evidence-bars",
-        "value": ".4s cubic-bezier(.16,1,.3,1)",
-        "purpose": "Example bar height and y position; disabled with reduced motion."
+        "name": "source-alignment",
+        "value": "850ms quartic ease-out",
+        "purpose": "Source morph; immediate under reduced motion."
+      },
+      {
+        "name": "chart-transition",
+        "value": "0.4s cubic-bezier(0.16,1,0.3,1)",
+        "purpose": "Evidence bar geometry."
       }
     ],
     "breakpoints": [
@@ -176,11 +191,15 @@
         "value": "1080px"
       },
       {
-        "name": "site-medium",
+        "name": "site-wide",
+        "value": "1050px"
+      },
+      {
+        "name": "site-supporting",
         "value": "900px"
       },
       {
-        "name": "workspace-footer",
+        "name": "site-mobile",
         "value": "760px"
       },
       {
@@ -188,7 +207,7 @@
         "value": "680px"
       },
       {
-        "name": "site-mobile",
+        "name": "site-stacked",
         "value": "620px"
       }
     ]
@@ -200,7 +219,7 @@
       "refersTo": "button-primary",
       "description": "Workspace primary action.",
       "html": "<button class=\"ds-button-primary\">View records</button>",
-      "css": ".ds-button-primary{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:8px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:var(--accent,#263eac);color:white;border:1px solid var(--accent,#263eac);}.ds-button-primary:hover{background:#1a2e91;}.ds-button-primary:focus-visible{outline:3px solid #8197e6;outline-offset:3px}.ds-button-primary:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+      "css": ".ds-button-primary{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:5px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:var(--accent,#43596b);color:white;border:1px solid var(--accent,#43596b);}.ds-button-primary:hover{background:#2d4151;}.ds-button-primary:focus-visible{outline:3px solid #a3483d;outline-offset:3px}.ds-button-primary:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
     },
     {
       "name": "Secondary button",
@@ -208,7 +227,7 @@
       "refersTo": "button-secondary",
       "description": "Workspace secondary action.",
       "html": "<button class=\"ds-button-secondary\">View records</button>",
-      "css": ".ds-button-secondary{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:8px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--ink,#202c3b);border:1px solid #bdc5d2;}.ds-button-secondary:hover{background:#edf0f6;border-color:#8291b0;}.ds-button-secondary:focus-visible{outline:3px solid #8197e6;outline-offset:3px}.ds-button-secondary:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
+      "css": ".ds-button-secondary{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:5px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--ink,#222a30);border:1px solid #bdc5d2;}.ds-button-secondary:hover{background:#edf0f6;border-color:#8291b0;}.ds-button-secondary:focus-visible{outline:3px solid #a3483d;outline-offset:3px}.ds-button-secondary:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
     },
     {
       "name": "Quiet button",
@@ -216,7 +235,7 @@
       "refersTo": "button-quiet",
       "description": "Workspace quiet action.",
       "html": "<button class=\"ds-button-quiet\">View records</button>",
-      "css": ".ds-button-quiet{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:8px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--muted,#5b6573);border:1px solid transparent;}.ds-button-quiet:hover{background:#edf0f6;border-color:#8291b0;}.ds-button-quiet:focus-visible{outline:3px solid #8197e6;outline-offset:3px}.ds-button-quiet:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-quiet{transition:none}}"
+      "css": ".ds-button-quiet{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:5px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--muted,#616b73);border:1px solid transparent;}.ds-button-quiet:hover{background:#edf0f6;border-color:#8291b0;}.ds-button-quiet:focus-visible{outline:3px solid #a3483d;outline-offset:3px}.ds-button-quiet:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-quiet{transition:none}}"
     },
     {
       "name": "Danger button",
@@ -224,7 +243,7 @@
       "refersTo": "button-danger",
       "description": "Workspace danger action.",
       "html": "<button class=\"ds-button-danger\">Delete records</button>",
-      "css": ".ds-button-danger{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:8px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--danger,#a23327);border:1px solid #d9bcb7;}.ds-button-danger:hover{background:#fff0ed;border-color:#8291b0;}.ds-button-danger:focus-visible{outline:3px solid #8197e6;outline-offset:3px}.ds-button-danger:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-danger{transition:none}}"
+      "css": ".ds-button-danger{font-family:Manrope,sans-serif;font-size:14px;font-weight:650;min-height:43px;padding:10px 16px;border-radius:5px;cursor:pointer;transition:background .18s ease,border-color .18s ease;background:transparent;color:var(--danger,#a23327);border:1px solid #d9bcb7;}.ds-button-danger:hover{background:#fff0ed;border-color:#8291b0;}.ds-button-danger:focus-visible{outline:3px solid #a3483d;outline-offset:3px}.ds-button-danger:disabled{opacity:.5;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-button-danger{transition:none}}"
     },
     {
       "name": "Text field",
@@ -232,7 +251,7 @@
       "refersTo": "input",
       "description": "Labeled source input.",
       "html": "<label class=\"ds-label\" for=\"ds-source\">Source name</label><input class=\"ds-input\" id=\"ds-source\" placeholder=\"My wearable\">",
-      "css": ".ds-label{display:block;font:650 12px/1.6 Manrope,sans-serif;margin:16px 0 6px}.ds-input{font:14px/1.6 Manrope,sans-serif;border:1px solid #c3cbd4;background:white;border-radius:8px;padding:11px 12px;color:var(--ink,#202c3b);caret-color:var(--accent,#263eac)}.ds-input::placeholder{color:#6a7480}.ds-input:focus-visible{outline:3px solid #8197e6;outline-offset:3px}"
+      "css": ".ds-label{display:block;font:650 12px/1.6 Manrope,sans-serif;margin:16px 0 6px}.ds-input{font:14px/1.6 Manrope,sans-serif;border:1px solid #c3cbd4;background:white;border-radius:5px;padding:11px 12px;color:var(--ink,#222a30);caret-color:var(--accent,#43596b)}.ds-input::placeholder{color:#6a7480}.ds-input:focus-visible{outline:3px solid #a3483d;outline-offset:3px}"
     },
     {
       "name": "Context tag",
@@ -248,51 +267,57 @@
       "refersTo": "surface",
       "description": "Flat bordered record container.",
       "html": "<section class=\"ds-surface\">Your sources</section>",
-      "css": ".ds-surface{font:14px/1.6 Manrope,sans-serif;background:var(--surface,#fff);color:var(--ink,#202c3b);border:1px solid var(--line,#dfe2e5);border-radius:var(--radius,14px);padding:27px}"
+      "css": ".ds-surface{font:14px/1.6 Manrope,sans-serif;background:var(--surface,#fff);color:var(--ink,#222a30);border:1px solid var(--line,#d8dde0);border-radius:var(--radius,10px);padding:27px}"
     },
     {
       "name": "Workspace navigation",
       "kind": "nav",
       "description": "Current page and sibling destination.",
       "html": "<nav class=\"ds-nav\"><a href=\"#overview\" aria-current=\"page\">Overview</a><a href=\"#records\">Records</a></nav>",
-      "css": ".ds-nav{display:grid;gap:8px}.ds-nav a{font:650 12px/1.6 Manrope,sans-serif;display:flex;gap:12px;text-decoration:none;color:#55616f;padding:12px 11px;border-radius:8px}.ds-nav a[aria-current=page]{color:var(--accent,#263eac);background:#e9edf8}.ds-nav a:hover{background:#eff1f5}.ds-nav a:focus-visible{outline:3px solid #8197e6;outline-offset:3px}@media(max-width:680px){.ds-nav{display:flex;flex-wrap:wrap;overflow:visible;gap:5px}.ds-nav a{font-size:12px;padding:9px;min-height:40px;white-space:nowrap}}"
+      "css": ".ds-nav{display:grid;gap:8px}.ds-nav a{font:650 12px/1.6 Manrope,sans-serif;display:flex;gap:12px;text-decoration:none;color:#55616f;padding:12px 11px;border-radius:8px}.ds-nav a[aria-current=page]{color:#2d4151;background:#e6ebee}.ds-nav a:hover{background:#eff1f5}.ds-nav a:focus-visible{outline:3px solid #a3483d;outline-offset:3px}@media(max-width:680px){.ds-nav{display:flex;flex-wrap:wrap;overflow:visible;gap:5px}.ds-nav a{font-size:12px;padding:9px;min-height:40px;white-space:nowrap}}"
     }
   ],
   "narrative": {
-    "northStar": "The Personal Evidence Catalog",
-    "overview": "A natural-history catalog translated into a personal health workspace: warm paper, midnight ink, editorial serif statements and precise operational text. Records, provenance and comparisons provide the visual substance.\n\nThe public site uses generous editorial spacing; the workspace uses compact navigation, ruled metrics and practical forms. This document records the implemented code-led direction, not a user-approved visual comp. Sources are src/somafold/web/style.css and src/somafold/site/site.css with their HTML.",
+    "northStar": "Independent Evidence, Precisely Connected",
+    "overview": "Somafold shares Kerneloom\u2019s porcelain, graphite, slate and Manrope family while retaining its own folded-S identity. Fine line geometry, generous space and quiet controls make independent health evidence approachable and precise.\n\nThe public site uses open compositions and an unboxed source-alignment illustration. The workspace uses ruled metrics, white record surfaces and practical forms. This document records the final cascade in src/somafold/web/style.css and src/somafold/site/site.css, together with their HTML and SVG assets.",
     "keyCharacteristics": [
-      "Warm paper and restrained cobalt",
-      "Editorial serif paired with operational sans serif",
-      "Ruled ledgers and inspectable evidence",
-      "Flat surfaces with soft corners"
+      "Porcelain fields, graphite text and restrained slate actions",
+      "One Manrope family for statements, controls and data",
+      "Fine rules and traceable evidence",
+      "Flat surfaces and small control corners"
     ],
     "rules": [
       {
         "name": "The Signal Rule",
-        "body": "Use cobalt for primary actions, selected states and editorial emphasis; use ink for ordinary content.",
+        "body": "Use slate for actions, selected states and headline emphasis; graphite carries ordinary content.",
         "section": "colors"
       },
       {
-        "name": "The Two Voices Rule",
-        "body": "Use Instrument Serif for editorial statements and Manrope for operations, labels and data.",
+        "name": "The One Family Rule",
+        "body": "Use Manrope for display and operational text; reserve monospace for raw records and code.",
         "section": "typography"
       },
       {
         "name": "The Ruled Evidence Rule",
         "body": "Separate records and comparisons with fine rules and aligned values so the source remains inspectable.",
         "section": "layout"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Use tonal contrast and fine borders for hierarchy; ordinary surfaces and status messages do not need shadows.",
+        "section": "elevation"
       }
     ],
     "dos": [
       "Do preserve visible source, method and uncertainty beside comparisons.",
       "Do use tabular numerals for metrics and record tables.",
-      "Do keep keyboard focus visible and respect reduced motion."
+      "Do keep keyboard focus visible and respect reduced motion.",
+      "Do keep the folded-S mark distinct from Kerneloom\u2019s woven identity."
     ],
     "donts": [
       "Don't imply missing observations are measured values.",
-      "Don't replace the operational text face with the editorial serif.",
-      "Don't apply the toast shadow to ordinary content surfaces."
+      "Don't restore the superseded serif and cobalt identity.",
+      "Don't add decorative elevation to ordinary content surfaces."
     ]
   }
 }

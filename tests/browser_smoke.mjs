@@ -20,15 +20,44 @@ try {
   const output = process.env.SOMAFOLD_TEST_SCREENSHOT_DIR || "docs/screenshots";
   await mkdir(output, { recursive: true });
   await page.goto(base);
+  await page.locator('[data-alignment="separate"]').click();
+  await page.waitForFunction(() =>
+    document
+      .querySelector("#alignment-caption")
+      .textContent.startsWith("Separate records"),
+  );
+  await page.locator('[data-alignment="aligned"]').click();
+  await page.waitForFunction(
+    () =>
+      document
+        .querySelector('[data-alignment="aligned"]')
+        .getAttribute("aria-pressed") === "true",
+  );
   await page.locator('[data-mode="missing"]').click();
   await page.waitForFunction(
     () => document.querySelector("#example-days").textContent === "6 of 7",
   );
+  await page.locator("#example-chart .plot-target").nth(3).focus();
+  await page.keyboard.press("Enter");
+  if (
+    !(
+      await page.locator(".example-chart .chart-inspector").textContent()
+    ).includes("No record")
+  )
+    throw new Error("Missing night shown as measured value");
+  await page.keyboard.press("ArrowRight");
+  if (
+    !(
+      await page.locator(".example-chart .chart-inspector").textContent()
+    ).includes("Fri")
+  )
+    throw new Error("Chart keyboard navigation failed");
   await page.locator('[data-mode="corrected"]').click();
   await page.waitForFunction(() =>
     document.querySelector("#example-status").textContent.includes("6.2"),
   );
   await page.locator('[data-mode="complete"]').click();
+  await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({
     path: `${output}/website-desktop.png`,
     fullPage: true,
@@ -38,6 +67,7 @@ try {
     () =>
       new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
   );
+  await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({
     path: `${output}/website-mobile.png`,
     fullPage: false,
@@ -52,11 +82,88 @@ try {
   )
     throw new Error("Website overflows");
   await page.setViewportSize({ width: 1440, height: 1050 });
+  const brandStyles = [];
+  for (const route of ["/", "/guide", "/demo"]) {
+    await page.goto(base + route);
+    await page.locator(".site-footer").scrollIntoViewIfNeeded();
+    brandStyles.push(
+      await page.locator(".site-footer .brand-signature").evaluate((n) => {
+        const s = getComputedStyle(n);
+        return [
+          n.textContent.trim(),
+          s.fontSize,
+          s.fontWeight,
+          s.color,
+          n.querySelector("img").getBoundingClientRect().width,
+        ].join("|");
+      }),
+    );
+    await page.screenshot({
+      path: `${output}/footer-${route === "/" ? "home" : route.slice(1)}.png`,
+    });
+    for (const width of [320, 768]) {
+      await page.setViewportSize({ width, height: 900 });
+      if (
+        await page.evaluate(
+          () => document.documentElement.scrollWidth > innerWidth,
+        )
+      )
+        throw new Error(`${route} overflows at ${width}`);
+    }
+    await page.setViewportSize({ width: 1440, height: 1050 });
+  }
+  if (new Set(brandStyles).size !== 1)
+    throw new Error("Public footer branding differs");
   await page.goto(base + "/guide");
   await page.getByRole("heading", { name: "A service you control." }).waitFor();
+  await page.goto(base + "/demo");
+  await page.locator("#demo-content").waitFor({ state: "visible" });
+  await page
+    .locator("#sleep-profile line")
+    .first()
+    .waitFor({ state: "attached" });
+  const originalTotal = await page.locator("#demo-total").textContent();
+  await page.locator("#demo-correct").click();
+  if ((await page.locator("#demo-total").textContent()) === originalTotal)
+    throw new Error("Demo correction did not change total");
+  await page.locator("#demo-filter").selectOption("corrected");
+  if ((await page.locator("#demo-records tr").count()) !== 1)
+    throw new Error("Missing correction provenance");
+  await page
+    .getByRole("button", { name: "Restore original", exact: true })
+    .click();
+  if ((await page.locator("#demo-total").textContent()) !== originalTotal)
+    throw new Error("Demo restore failed");
+  await page.locator("#demo-filter").selectOption("all");
+  await page.locator("#demo-recording").selectOption("1");
+  await page.locator("#demo-next").click();
+  await page.evaluate(() => scrollTo(0, 0));
+  await page.screenshot({
+    path: `${output}/public-demo-desktop.png`,
+    fullPage: true,
+  });
+  await page.setViewportSize({ width: 390, height: 740 });
+  if (
+    await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)
+  )
+    throw new Error("Public demo overflows");
+  await page.screenshot({ path: `${output}/public-demo-mobile.png` });
+  await page.setViewportSize({ width: 1440, height: 1050 });
+  const access = await page.request.post(base + "/v1/access-links", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!access.ok()) throw new Error("Cannot issue browser access link");
+  await page.goto(base + "/workspace#access=" + (await access.json()).code);
+  await page.locator("#workspace").waitFor({ state: "visible" });
+  if (new URL(page.url()).hash.includes("access="))
+    throw new Error("Access code remains in history");
+  await page.locator("#onboarding").waitFor({ state: "visible" });
+  await page.screenshot({ path: `${output}/onboarding-desktop.png` });
+  await page.setViewportSize({ width: 390, height: 740 });
+  await page.locator("#onboarding").scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${output}/onboarding-mobile.png` });
+  await page.setViewportSize({ width: 1440, height: 1050 });
   await page.goto(base + "/workspace");
-  await page.locator("#token").fill(token);
-  await page.locator("#login-form button").click();
   await page.locator("#workspace").waitFor({ state: "visible" });
   await page.locator('#app-nav a[href="#connections"]').click();
   await page.locator("#source-form input").fill("Browser synthetic fixture");
@@ -125,6 +232,22 @@ try {
   if (process.env.SOMAFOLD_TEST_PRODUCT === "1") {
     await page.locator('#app-nav a[href="#overview"]').click();
     await page.locator("#product-panel").waitFor({ state: "visible" });
+    await page
+      .locator('#study-form input[name="title"]')
+      .fill("Synthetic consistent bedtime study");
+    const studyResponse = page.waitForResponse(
+      (r) =>
+        r.url().endsWith("/product/v1/studies") &&
+        r.request().method() === "POST",
+    );
+    await page.locator("#study-form button").click();
+    const createdStudy = await studyResponse;
+    if (!createdStudy.ok()) throw new Error(await createdStudy.text());
+    await page.waitForFunction(() =>
+      document
+        .querySelector("#study-list")
+        .textContent.includes("Synthetic consistent bedtime study"),
+    );
     await page.locator("#checkin-energy").selectOption("4");
     await page.locator("#checkin-note").fill("Synthetic browser check-in");
     await page.locator("#personal-checkin button").click();
@@ -146,6 +269,10 @@ try {
       new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
   );
   await page.screenshot({ path: `${output}/mobile.png`, fullPage: false });
+  if (process.env.SOMAFOLD_TEST_PRODUCT === "1") {
+    await page.locator("#personal-studies").scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${output}/study-mobile.png` });
+  }
   await page.locator("#trend-panel").scrollIntoViewIfNeeded();
   await page.screenshot({
     path: `${output}/mobile-evidence.png`,

@@ -1,3 +1,4 @@
+import { evidenceChart } from "/assets/charts.js";
 const values = [7, 7.5, 7.3, 7.8, 7.1, 7.6, 7.4],
   days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const svgNS = "http://www.w3.org/2000/svg";
@@ -10,57 +11,16 @@ function render(mode) {
     valid.length % 2
       ? valid[(valid.length - 1) / 2]
       : (valid[valid.length / 2 - 1] + valid[valid.length / 2]) / 2;
-  const chart = document.getElementById("example-chart"),
-    width = Math.max(260, chart.clientWidth || 700);
-  chart.setAttribute("viewBox", `0 0 ${width} 260`);
-  chart.replaceChildren();
-  const node = (tag, attrs, text) => {
-    const n = document.createElementNS(svgNS, tag);
-    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
-    if (text !== undefined) n.textContent = text;
-    chart.append(n);
-    return n;
-  };
-  for (let i = 0; i < 4; i++) {
-    const y = 40 + i * 60;
-    node("line", { x1: 32, x2: width - 6, y1: y, y2: y, stroke: "#cbd4e7" });
-    node(
-      "text",
-      { x: 0, y: y + 4, fill: "#4f617e", "font-size": 12 },
-      `${9 - i * 3}h`,
-    );
-  }
-  current.forEach((value, i) => {
-    const step = (width - 40) / 7,
-      x = 36 + i * step;
-    const rect = node("rect", {
-      x: x + step * 0.18,
-      y: 220 - (value || 0) * 20,
-      width: step * 0.64,
-      height: value === null ? 2 : value * 20,
-      rx: 3,
-      fill:
-        i === 3 && mode === "corrected"
-          ? "#a75b42"
-          : value === null
-            ? "#8191b0"
-            : "#526ac5",
-    });
-    const title = document.createElementNS(svgNS, "title");
-    title.textContent = `${days[i]}: ${value === null ? "missing" : value + " hours"}`;
-    rect.append(title);
-    node(
-      "text",
-      {
-        x: x + step / 2,
-        y: 245,
-        "text-anchor": "middle",
-        "font-size": 12,
-        fill: "#4f617e",
-      },
-      days[i],
-    );
-  });
+  evidenceChart(
+    document.getElementById("example-chart"),
+    current.map((value, i) => ({ label: days[i], value })),
+    {
+      unit: "hours",
+      baseline: 7.1,
+      label: "Synthetic weekly sleep observations",
+      corrected: mode === "corrected" ? 3 : null,
+    },
+  );
   document.getElementById("example-summary").textContent =
     `A median of ${median.toFixed(2)} hours across ${valid.length} recorded nights. ${(median - 7.1).toFixed(2)} hours above the illustrative baseline.`;
   document.getElementById("example-days").textContent = `${valid.length} of 7`;
@@ -101,3 +61,93 @@ fetch("/site-assets/config.json")
 window.addEventListener("resize", () =>
   render(document.querySelector("[data-mode][aria-pressed=true]").dataset.mode),
 );
+
+// A conceptual source-alignment diagram, never a simulated health measurement.
+const strandGroup = document.getElementById("source-strands");
+let alignment = 1,
+  alignmentFrame;
+function drawAlignment(progress) {
+  strandGroup.replaceChildren();
+  const add = (tag, attrs, text) => {
+    const node = document.createElementNS(svgNS, tag);
+    Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
+    if (text) node.textContent = text;
+    strandGroup.append(node);
+    return node;
+  };
+  for (const [x, title] of [
+    [24, "SOURCE RECORDS"],
+    [270, "SHARED FORMAT"],
+    [490, "TRACEABLE EVIDENCE"],
+  ])
+    add(
+      "text",
+      { x, y: 24, fill: "#616b73", "font-size": 9, "letter-spacing": ".7" },
+      title,
+    );
+  for (const x of [230, 390])
+    add("line", {
+      x1: x,
+      x2: x,
+      y1: 42,
+      y2: 330,
+      stroke: "#d8dde0",
+      "stroke-dasharray": "2 7",
+    });
+  for (let i = 0; i < 18; i++) {
+    const group = Math.floor(i / 6),
+      local = i % 6,
+      y = 64 + group * 107 + local * 10,
+      end = 62 + i * 15,
+      center = y + (108 + i * 8 - y) * progress;
+    const color = group === 2 ? "#a3483d" : group === 1 ? "#8194a2" : "#43596b";
+    const path = add("path", {
+      d: `M24 ${y} H74 C165 ${y} 198 ${center} 270 ${center} H350 C428 ${center} 447 ${end} 542 ${end} H592`,
+      fill: "none",
+      stroke: color,
+      "stroke-width": local === 2 ? 1.8 : 1,
+      opacity: local === 2 ? 1 : 0.54,
+    });
+    add("circle", { cx: 24, cy: y, r: 2, fill: color });
+    add("circle", { cx: 592, cy: end, r: 2, fill: color });
+    if (local === 2) {
+      add("rect", {
+        x: 293,
+        y: center - 4,
+        width: 24,
+        height: 8,
+        rx: 2,
+        fill: "#f8f8f5",
+        stroke: color,
+        "stroke-width": 1,
+      });
+      add("path", { d: `M300 ${center}h10`, stroke: color, "stroke-width": 1 });
+    }
+  }
+}
+if (strandGroup) {
+  drawAlignment(1);
+  document.querySelectorAll("[data-alignment]").forEach((button) =>
+    button.addEventListener("click", () => {
+      cancelAnimationFrame(alignmentFrame);
+      const target = button.dataset.alignment === "aligned" ? 1 : 0,
+        from = alignment,
+        start = performance.now();
+      document
+        .querySelectorAll("[data-alignment]")
+        .forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+      document.getElementById("alignment-caption").textContent = target
+        ? "A shared format. Each source stays traceable."
+        : "Separate records. Different formats and origins.";
+      const tick = (now) => {
+        const t = matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? 1
+          : Math.min(1, (now - start) / 850);
+        alignment = from + (target - from) * (1 - Math.pow(1 - t, 4));
+        drawAlignment(alignment);
+        if (t < 1) alignmentFrame = requestAnimationFrame(tick);
+      };
+      alignmentFrame = requestAnimationFrame(tick);
+    }),
+  );
+}

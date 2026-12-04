@@ -1,1 +1,5 @@
-{ "name": "Somafold", "repository_url": null, "app_url": "/workspace" }
+{
+  "name": "Somafold",
+  "repository_url": "https://github.com/lab-ambient/somafold",
+  "app_url": "/workspace"
+}

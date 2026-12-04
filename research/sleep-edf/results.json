@@ -1,0 +1,3886 @@
+{
+  "dataset": "Sleep-EDF Expanded",
+  "version": "1.0.0",
+  "license": "ODC-By-1.0",
+  "source": "https://physionet.org/content/sleep-edfx/1.0.0/",
+  "selection": "First N sleep-cassette hypnograms in lexicographic filename order; no outcome-based selection",
+  "parser": "pyedflib 0.1.42",
+  "timezone_assumption": "EDF has no timezone; UTC assigned consistently for aggregation tests",
+  "recordings": 153,
+  "subjects": 78,
+  "observations": 22133,
+  "maximum_absolute_error_seconds": 0.0,
+  "all_passed": true,
+  "results": [
+    {
+      "recording": "SC4001EC-Hypnogram",
+      "subject": "SC400",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001EC-Hypnogram.edf",
+      "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996",
+      "annotation_count": 154,
+      "imported_observations": 153,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 19590.0,
+      "service_sleep_seconds": 19590.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4002EC-Hypnogram",
+      "subject": "SC400",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4002EC-Hypnogram.edf",
+      "sha256": "76e8457a67eaaaa62c7f6cc6e098fbe1c0a9c3fa02fa90ea01460aa481d71e82",
+      "annotation_count": 152,
+      "imported_observations": 150,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28320.0,
+      "service_sleep_seconds": 28320.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4011EH-Hypnogram",
+      "subject": "SC401",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4011EH-Hypnogram.edf",
+      "sha256": "5bbf7b4ed8a95c8d20e4347b08c2ded2ee21e2dac4680dedf629795adc2edc83",
+      "annotation_count": 126,
+      "imported_observations": 125,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28380.0,
+      "service_sleep_seconds": 28380.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4012EC-Hypnogram",
+      "subject": "SC401",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4012EC-Hypnogram.edf",
+      "sha256": "b6323df8b3867a5fdbd80f0cd8233b59659ac496fa48c8c7277f48bfbb1d9a0e",
+      "annotation_count": 171,
+      "imported_observations": 170,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 30720.0,
+      "service_sleep_seconds": 30720.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4021EH-Hypnogram",
+      "subject": "SC402",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4021EH-Hypnogram.edf",
+      "sha256": "62b49b26bf08941cb0e974cfeeb0a820bf7dd43fb0c66dd89b4c3a6c0ee45dd8",
+      "annotation_count": 161,
+      "imported_observations": 160,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26910.0,
+      "service_sleep_seconds": 26910.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4022EJ-Hypnogram",
+      "subject": "SC402",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4022EJ-Hypnogram.edf",
+      "sha256": "5289ca8a9417307cbbf8b2a4e511909ac742c69d45c17aee7f1731a2a98c49ce",
+      "annotation_count": 179,
+      "imported_observations": 177,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26520.0,
+      "service_sleep_seconds": 26520.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4031EC-Hypnogram",
+      "subject": "SC403",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4031EC-Hypnogram.edf",
+      "sha256": "7ec3d3c8d8f1a89d48df4cc85be374fbdf70d4b5ec5ec321c03d586dd2cc1617",
+      "annotation_count": 119,
+      "imported_observations": 118,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24360.0,
+      "service_sleep_seconds": 24360.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4032EP-Hypnogram",
+      "subject": "SC403",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4032EP-Hypnogram.edf",
+      "sha256": "0ef073c5cfba31459732be96cc51e7106d5650c1db1b9669f10c0482844c5641",
+      "annotation_count": 123,
+      "imported_observations": 122,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23250.0,
+      "service_sleep_seconds": 23250.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4041EC-Hypnogram",
+      "subject": "SC404",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4041EC-Hypnogram.edf",
+      "sha256": "da33d90216e031a6b04c9ebaddcdf7abc223f1e61fd5899093815c7aea65e39a",
+      "annotation_count": 161,
+      "imported_observations": 159,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 31050.0,
+      "service_sleep_seconds": 31050.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4042EC-Hypnogram",
+      "subject": "SC404",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4042EC-Hypnogram.edf",
+      "sha256": "28ece9383d5c49f375a34d63c1226cd0eb8c5a4bb9f887eb80c18caccd3bc544",
+      "annotation_count": 178,
+      "imported_observations": 173,
+      "skipped_annotations": {
+        "Movement time": 4,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 30450.0,
+      "service_sleep_seconds": 30450.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4051EC-Hypnogram",
+      "subject": "SC405",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4051EC-Hypnogram.edf",
+      "sha256": "3551410c52b819efbe6297d333ee729e4f5c7ba11c0cae6d321feee79a39ed43",
+      "annotation_count": 130,
+      "imported_observations": 129,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 13920.0,
+      "service_sleep_seconds": 13920.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4052EC-Hypnogram",
+      "subject": "SC405",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4052EC-Hypnogram.edf",
+      "sha256": "4b3f236c98808407386c5c815ee0e2f68330e902dba3b744625981858cb668d9",
+      "annotation_count": 139,
+      "imported_observations": 136,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 30720.0,
+      "service_sleep_seconds": 30720.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4061EC-Hypnogram",
+      "subject": "SC406",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4061EC-Hypnogram.edf",
+      "sha256": "a99705c2b75462acb6d422681526265e476f0b01708eee2e845d0d89b5aa1ae8",
+      "annotation_count": 78,
+      "imported_observations": 77,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21030.0,
+      "service_sleep_seconds": 21030.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4062EC-Hypnogram",
+      "subject": "SC406",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4062EC-Hypnogram.edf",
+      "sha256": "2f22cf8744e481f3fcb08b22ed884a7b382f5a7d88fea5a13afb6f526ad55e40",
+      "annotation_count": 98,
+      "imported_observations": 97,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24690.0,
+      "service_sleep_seconds": 24690.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4071EC-Hypnogram",
+      "subject": "SC407",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4071EC-Hypnogram.edf",
+      "sha256": "f81cfe51fa83a91096e4ba0538168ada9f604e8cb5f9c40849ebdd22c1cfeafd",
+      "annotation_count": 116,
+      "imported_observations": 115,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25560.0,
+      "service_sleep_seconds": 25560.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4072EH-Hypnogram",
+      "subject": "SC407",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4072EH-Hypnogram.edf",
+      "sha256": "a87fa7816b6b5c82b2d4d1f9d4b7ff3984232ab2af2a54eeb4b705cfba446f5a",
+      "annotation_count": 179,
+      "imported_observations": 178,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25980.0,
+      "service_sleep_seconds": 25980.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4081EC-Hypnogram",
+      "subject": "SC408",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4081EC-Hypnogram.edf",
+      "sha256": "626b6c685079aa3d185f7af69098b973940733e0cbe9c5d7435495afafdcca2f",
+      "annotation_count": 142,
+      "imported_observations": 141,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24330.0,
+      "service_sleep_seconds": 24330.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4082EP-Hypnogram",
+      "subject": "SC408",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4082EP-Hypnogram.edf",
+      "sha256": "6e51f4ff704d9d0d82fdfd0faf32fa746c596a7f9647708ca5e7a3c0736ac841",
+      "annotation_count": 156,
+      "imported_observations": 155,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27300.0,
+      "service_sleep_seconds": 27300.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4091EC-Hypnogram",
+      "subject": "SC409",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4091EC-Hypnogram.edf",
+      "sha256": "6200f80f2314fc7aefc05c1c7a745776d2631f20115d818b6dcecae663c590d9",
+      "annotation_count": 148,
+      "imported_observations": 137,
+      "skipped_annotations": {
+        "Movement time": 10,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29460.0,
+      "service_sleep_seconds": 29460.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4092EC-Hypnogram",
+      "subject": "SC409",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4092EC-Hypnogram.edf",
+      "sha256": "d8798c39a56fafbfbb54b371308e4f87913582666fabb3e4b8d765bf0fc4eb21",
+      "annotation_count": 117,
+      "imported_observations": 103,
+      "skipped_annotations": {
+        "Movement time": 12,
+        "Sleep stage ?": 2
+      },
+      "reference_sleep_seconds": 28950.0,
+      "service_sleep_seconds": 28950.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4101EC-Hypnogram",
+      "subject": "SC410",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4101EC-Hypnogram.edf",
+      "sha256": "1dc87ff1ee449fd66c3254df2073a66c4e1e902ec11143434a82db30eb1622d7",
+      "annotation_count": 63,
+      "imported_observations": 61,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28470.0,
+      "service_sleep_seconds": 28470.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4102EC-Hypnogram",
+      "subject": "SC410",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4102EC-Hypnogram.edf",
+      "sha256": "b87e8a1e4068d0f6784bfd36c5c6fefbf852418941ed6491e50d1ba4e2376f8e",
+      "annotation_count": 118,
+      "imported_observations": 116,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28440.0,
+      "service_sleep_seconds": 28440.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4111EC-Hypnogram",
+      "subject": "SC411",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4111EC-Hypnogram.edf",
+      "sha256": "da132682072ae2998ef82d3737a3220685e2483b90cf7042ae819cce675cd6d6",
+      "annotation_count": 126,
+      "imported_observations": 124,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24060.0,
+      "service_sleep_seconds": 24060.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4112EC-Hypnogram",
+      "subject": "SC411",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4112EC-Hypnogram.edf",
+      "sha256": "fbba528361798834f24b7476672ef4958cb695ff9d17c6ea48117c266491a3d3",
+      "annotation_count": 126,
+      "imported_observations": 125,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20280.0,
+      "service_sleep_seconds": 20280.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4121EC-Hypnogram",
+      "subject": "SC412",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4121EC-Hypnogram.edf",
+      "sha256": "ad90e2e20a9ee3d61e8434f2c2efab49583b31c6ed8350157535a5cb085c88ad",
+      "annotation_count": 131,
+      "imported_observations": 127,
+      "skipped_annotations": {
+        "Sleep stage ?": 4
+      },
+      "reference_sleep_seconds": 26280.0,
+      "service_sleep_seconds": 26280.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4122EV-Hypnogram",
+      "subject": "SC412",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4122EV-Hypnogram.edf",
+      "sha256": "47a19bf81c9bb6d16afc8f3f7296324420d07bd144372abb97e7aac5637a093c",
+      "annotation_count": 150,
+      "imported_observations": 149,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20610.0,
+      "service_sleep_seconds": 20610.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4131EC-Hypnogram",
+      "subject": "SC413",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4131EC-Hypnogram.edf",
+      "sha256": "d724153bfa0c4267ced28cc975025e5674e13e2ce4e1f751cad6a30e549f9232",
+      "annotation_count": 147,
+      "imported_observations": 146,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26190.0,
+      "service_sleep_seconds": 26190.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4141EU-Hypnogram",
+      "subject": "SC414",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4141EU-Hypnogram.edf",
+      "sha256": "1e8dc03d9a2159752db262cc5ef1b3140f147445de969b9820292eb3861e2b32",
+      "annotation_count": 122,
+      "imported_observations": 121,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24510.0,
+      "service_sleep_seconds": 24510.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4142EU-Hypnogram",
+      "subject": "SC414",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4142EU-Hypnogram.edf",
+      "sha256": "a0e130492b73876fd7cb6a1607a9f83dea31428e14fbba6ebcf28a771aecf3bb",
+      "annotation_count": 124,
+      "imported_observations": 123,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23130.0,
+      "service_sleep_seconds": 23130.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4151EC-Hypnogram",
+      "subject": "SC415",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4151EC-Hypnogram.edf",
+      "sha256": "72e8bf03e6400baac7af5980c340450ebe59a97fca1f5f7ddbe1c94464ddfbf9",
+      "annotation_count": 99,
+      "imported_observations": 94,
+      "skipped_annotations": {
+        "Movement time": 4,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23400.0,
+      "service_sleep_seconds": 23400.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4152EC-Hypnogram",
+      "subject": "SC415",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4152EC-Hypnogram.edf",
+      "sha256": "299112b745b5caf02a95ea00c7cc0b007c0f6fe5ce317d2d52d77011bc16f095",
+      "annotation_count": 107,
+      "imported_observations": 101,
+      "skipped_annotations": {
+        "Movement time": 5,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28650.0,
+      "service_sleep_seconds": 28650.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4161EC-Hypnogram",
+      "subject": "SC416",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4161EC-Hypnogram.edf",
+      "sha256": "407ff5ffa150e618c90ab27dc64e459312b6a05352fd7c39b98cc2d34fc7846f",
+      "annotation_count": 155,
+      "imported_observations": 150,
+      "skipped_annotations": {
+        "Movement time": 4,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27840.0,
+      "service_sleep_seconds": 27840.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4162EC-Hypnogram",
+      "subject": "SC416",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4162EC-Hypnogram.edf",
+      "sha256": "a2c9b668ff1a85d607e49ea092f8def51f9c139d4add01b0033dccdcf09c01ba",
+      "annotation_count": 135,
+      "imported_observations": 132,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24720.0,
+      "service_sleep_seconds": 24720.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4171EU-Hypnogram",
+      "subject": "SC417",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4171EU-Hypnogram.edf",
+      "sha256": "648653db6ced819f659c8cb3cbd3952a60cac1705b87209fd033268b6b38b749",
+      "annotation_count": 183,
+      "imported_observations": 181,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24780.0,
+      "service_sleep_seconds": 24780.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4172EC-Hypnogram",
+      "subject": "SC417",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4172EC-Hypnogram.edf",
+      "sha256": "77dd452951e38478a061d5c7f03528670e8eb943091856db3b86ac690229af5f",
+      "annotation_count": 189,
+      "imported_observations": 185,
+      "skipped_annotations": {
+        "Movement time": 3,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 32520.0,
+      "service_sleep_seconds": 32520.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4181EC-Hypnogram",
+      "subject": "SC418",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4181EC-Hypnogram.edf",
+      "sha256": "9091676b473587c7ec9d35d64464cc0ad3890b6b010418b62aa00d8b6801c5c1",
+      "annotation_count": 161,
+      "imported_observations": 160,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24780.0,
+      "service_sleep_seconds": 24780.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4182EC-Hypnogram",
+      "subject": "SC418",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4182EC-Hypnogram.edf",
+      "sha256": "07b098b1d478ff8352d0061cdd122e1b5ab0cecf55444a334e4b1c208c79d602",
+      "annotation_count": 108,
+      "imported_observations": 107,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23190.0,
+      "service_sleep_seconds": 23190.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4191EP-Hypnogram",
+      "subject": "SC419",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4191EP-Hypnogram.edf",
+      "sha256": "bf48c5ddcb7a7e8eff489f273e9d3ffe38f693af0843b727df962572a47a3e24",
+      "annotation_count": 178,
+      "imported_observations": 177,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 40410.0,
+      "service_sleep_seconds": 40410.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4192EV-Hypnogram",
+      "subject": "SC419",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4192EV-Hypnogram.edf",
+      "sha256": "59bd5ea5c5a74356a284fab834e4e8130e7b95b37566419cc8de057594dc0474",
+      "annotation_count": 128,
+      "imported_observations": 123,
+      "skipped_annotations": {
+        "Movement time": 4,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26940.0,
+      "service_sleep_seconds": 26940.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4201EC-Hypnogram",
+      "subject": "SC420",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4201EC-Hypnogram.edf",
+      "sha256": "c277cc95d8808860c79a62116f28b9f2e1ee381bac8ba268b94495069c7a8872",
+      "annotation_count": 56,
+      "imported_observations": 54,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22770.0,
+      "service_sleep_seconds": 22770.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4202EC-Hypnogram",
+      "subject": "SC420",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4202EC-Hypnogram.edf",
+      "sha256": "442624c325fed3858e64a0c444c66862df6395d4d424bfb465858103f35aa33d",
+      "annotation_count": 47,
+      "imported_observations": 46,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24180.0,
+      "service_sleep_seconds": 24180.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4211EC-Hypnogram",
+      "subject": "SC421",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4211EC-Hypnogram.edf",
+      "sha256": "034e06a4c45a0ba095cf3a624f5ef8360cdcfd03ac23717d60881ea47895b056",
+      "annotation_count": 118,
+      "imported_observations": 112,
+      "skipped_annotations": {
+        "Movement time": 5,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24990.0,
+      "service_sleep_seconds": 24990.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4212EC-Hypnogram",
+      "subject": "SC421",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4212EC-Hypnogram.edf",
+      "sha256": "061c879670f183c06298670b1b64e592d729d5aacf1e94e3c05a620395fad3ab",
+      "annotation_count": 76,
+      "imported_observations": 75,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 18570.0,
+      "service_sleep_seconds": 18570.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4221EJ-Hypnogram",
+      "subject": "SC422",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4221EJ-Hypnogram.edf",
+      "sha256": "4c256956fa213913f3803dd7e482094d72360ee0714678c7dcd1de75f69d8e03",
+      "annotation_count": 164,
+      "imported_observations": 163,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27780.0,
+      "service_sleep_seconds": 27780.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4222EC-Hypnogram",
+      "subject": "SC422",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4222EC-Hypnogram.edf",
+      "sha256": "6764feef6441e068db6d6f1b1fc3f818cbed5dcecf24ffc5d1c827568444df5b",
+      "annotation_count": 182,
+      "imported_observations": 181,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28230.0,
+      "service_sleep_seconds": 28230.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4231EJ-Hypnogram",
+      "subject": "SC423",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4231EJ-Hypnogram.edf",
+      "sha256": "479e24b8749df0a747183cda96e56370a40fe1f380a67595628544fc674ef412",
+      "annotation_count": 112,
+      "imported_observations": 108,
+      "skipped_annotations": {
+        "Movement time": 3,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23310.0,
+      "service_sleep_seconds": 23310.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4232EV-Hypnogram",
+      "subject": "SC423",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4232EV-Hypnogram.edf",
+      "sha256": "5b6a46b7f1cc1774524677c71c4335b0ec917767c71c04afd7a026d5a1f4a9e6",
+      "annotation_count": 148,
+      "imported_observations": 142,
+      "skipped_annotations": {
+        "Movement time": 5,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24390.0,
+      "service_sleep_seconds": 24390.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4241EC-Hypnogram",
+      "subject": "SC424",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4241EC-Hypnogram.edf",
+      "sha256": "40644006bbf529f16a9e286143e4c9632b30ba9f628ec077258770a326088add",
+      "annotation_count": 87,
+      "imported_observations": 84,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24810.0,
+      "service_sleep_seconds": 24810.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4242EA-Hypnogram",
+      "subject": "SC424",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4242EA-Hypnogram.edf",
+      "sha256": "b29eafaab1b8f81cf2f11585463d69900317dab3101139acfd05ae8a51f00291",
+      "annotation_count": 118,
+      "imported_observations": 117,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24930.0,
+      "service_sleep_seconds": 24930.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4251EP-Hypnogram",
+      "subject": "SC425",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4251EP-Hypnogram.edf",
+      "sha256": "308f75fba5581b1434ff708bbe22cb46fdeb5557df25c0ede6cfdeeaca0c0f67",
+      "annotation_count": 82,
+      "imported_observations": 81,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25170.0,
+      "service_sleep_seconds": 25170.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4252EU-Hypnogram",
+      "subject": "SC425",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4252EU-Hypnogram.edf",
+      "sha256": "0b607aa555bd3a372fd0ca275c9702905309a84f3f87bf3a363881cc5942bee5",
+      "annotation_count": 154,
+      "imported_observations": 152,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24300.0,
+      "service_sleep_seconds": 24300.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4261FM-Hypnogram",
+      "subject": "SC426",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4261FM-Hypnogram.edf",
+      "sha256": "604ee67028077746feef88f577e728d6d3405d43bb5a69fdc945538b657130cb",
+      "annotation_count": 194,
+      "imported_observations": 193,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29100.0,
+      "service_sleep_seconds": 29100.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4262FC-Hypnogram",
+      "subject": "SC426",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4262FC-Hypnogram.edf",
+      "sha256": "073ed5611a98bf2b12c3517c3bc07009ef848011246e8f2974b8811d317c9f95",
+      "annotation_count": 96,
+      "imported_observations": 95,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24390.0,
+      "service_sleep_seconds": 24390.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4271FC-Hypnogram",
+      "subject": "SC427",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4271FC-Hypnogram.edf",
+      "sha256": "8ad9c72d51e7f822ed82db9369021b3383e509e62a49d71bed89aabb4340114c",
+      "annotation_count": 140,
+      "imported_observations": 139,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26520.0,
+      "service_sleep_seconds": 26520.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4272FM-Hypnogram",
+      "subject": "SC427",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4272FM-Hypnogram.edf",
+      "sha256": "ee84605d437db8e2dbb42ad785154b6562ae49eb699f67356ec077f6d2674d20",
+      "annotation_count": 169,
+      "imported_observations": 168,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26010.0,
+      "service_sleep_seconds": 26010.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4281GC-Hypnogram",
+      "subject": "SC428",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4281GC-Hypnogram.edf",
+      "sha256": "789bf9dfbda72b11e8c5fc783191e15a2f55531f72f07d07b9af2dd045dc96d4",
+      "annotation_count": 120,
+      "imported_observations": 119,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28020.0,
+      "service_sleep_seconds": 28020.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4282GC-Hypnogram",
+      "subject": "SC428",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4282GC-Hypnogram.edf",
+      "sha256": "b6a7a68f20d179249b30eb41f93d485620f701f70cdeb3234c2d63b72800ced7",
+      "annotation_count": 90,
+      "imported_observations": 89,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25980.0,
+      "service_sleep_seconds": 25980.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4291GA-Hypnogram",
+      "subject": "SC429",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4291GA-Hypnogram.edf",
+      "sha256": "2a5f69739e7accdfaafa3e38bc24d5986dcba171e6ba7f071c68081c9defbc30",
+      "annotation_count": 301,
+      "imported_observations": 300,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26610.0,
+      "service_sleep_seconds": 26610.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4292GC-Hypnogram",
+      "subject": "SC429",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4292GC-Hypnogram.edf",
+      "sha256": "23a070cbede288cf71ee041d4779080f699803843a6d4b8097a872942b601e3f",
+      "annotation_count": 145,
+      "imported_observations": 141,
+      "skipped_annotations": {
+        "Movement time": 3,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26160.0,
+      "service_sleep_seconds": 26160.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4301EC-Hypnogram",
+      "subject": "SC430",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4301EC-Hypnogram.edf",
+      "sha256": "b1789461f7c6bca865bbdec1a874dae163d1182067cf237afa1eecb62d5ea100",
+      "annotation_count": 126,
+      "imported_observations": 123,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21540.0,
+      "service_sleep_seconds": 21540.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4302EV-Hypnogram",
+      "subject": "SC430",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4302EV-Hypnogram.edf",
+      "sha256": "bfecfffea38867faf10a881c0da04e4d50da19388d3f01328e44ec2109970f13",
+      "annotation_count": 111,
+      "imported_observations": 110,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20430.0,
+      "service_sleep_seconds": 20430.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4311EC-Hypnogram",
+      "subject": "SC431",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4311EC-Hypnogram.edf",
+      "sha256": "fe96aadc484c21d21ace19e986044ba3c1b1582dcabfff817da86cea2a4ae2a2",
+      "annotation_count": 140,
+      "imported_observations": 139,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20880.0,
+      "service_sleep_seconds": 20880.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4312EM-Hypnogram",
+      "subject": "SC431",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4312EM-Hypnogram.edf",
+      "sha256": "49d415058e3ab0908c44ad36be4431737302684da693b4d8207d73e1710da00b",
+      "annotation_count": 252,
+      "imported_observations": 251,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26040.0,
+      "service_sleep_seconds": 26040.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4321EC-Hypnogram",
+      "subject": "SC432",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4321EC-Hypnogram.edf",
+      "sha256": "2e7300fcbc243ff52e928e8f997c298fc79fdc55068fc46ffdbbfce93a152f39",
+      "annotation_count": 56,
+      "imported_observations": 54,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27420.0,
+      "service_sleep_seconds": 27420.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4322EC-Hypnogram",
+      "subject": "SC432",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4322EC-Hypnogram.edf",
+      "sha256": "e2d888237b9fc2092d82356d2ad592c5bbfce8d72eca2ef883aac6027d02daba",
+      "annotation_count": 134,
+      "imported_observations": 133,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25830.0,
+      "service_sleep_seconds": 25830.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4331FV-Hypnogram",
+      "subject": "SC433",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4331FV-Hypnogram.edf",
+      "sha256": "a40cd38398a5ec6910ac8b9afc58aa3e7bcccf70177aef28acbc1a2cb84bf876",
+      "annotation_count": 122,
+      "imported_observations": 120,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24990.0,
+      "service_sleep_seconds": 24990.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4332FC-Hypnogram",
+      "subject": "SC433",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4332FC-Hypnogram.edf",
+      "sha256": "b20269e2996d524e26ca3a433af837c8e44a8c948d44c1b38010682aae59813c",
+      "annotation_count": 115,
+      "imported_observations": 112,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26310.0,
+      "service_sleep_seconds": 26310.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4341FA-Hypnogram",
+      "subject": "SC434",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4341FA-Hypnogram.edf",
+      "sha256": "4bf6e9f91d75658a9dbf83781a0eaa1a19d3051dcbb5568e4a740d73b8eb6533",
+      "annotation_count": 50,
+      "imported_observations": 49,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26490.0,
+      "service_sleep_seconds": 26490.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4342FA-Hypnogram",
+      "subject": "SC434",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4342FA-Hypnogram.edf",
+      "sha256": "aea17788608eea25abe7a282aa4914b62073515991e76eebd360f8d6dc715329",
+      "annotation_count": 91,
+      "imported_observations": 90,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26940.0,
+      "service_sleep_seconds": 26940.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4351FA-Hypnogram",
+      "subject": "SC435",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4351FA-Hypnogram.edf",
+      "sha256": "eae32c74c37ff618804900ed26f3c7e995a6d82c6eb84b9e0841f0575093a745",
+      "annotation_count": 153,
+      "imported_observations": 152,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 18750.0,
+      "service_sleep_seconds": 18750.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4352FV-Hypnogram",
+      "subject": "SC435",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4352FV-Hypnogram.edf",
+      "sha256": "0a36a8a5adce558d8dddf305a7755cd6a46d9e35b1164a6ec1d6f255be20342d",
+      "annotation_count": 150,
+      "imported_observations": 147,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22230.0,
+      "service_sleep_seconds": 22230.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4362FC-Hypnogram",
+      "subject": "SC436",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4362FC-Hypnogram.edf",
+      "sha256": "13e4568c76fb57bfab7c4f1ff12081609dbe04947bd850dc728f8e5d6663c2bf",
+      "annotation_count": 87,
+      "imported_observations": 86,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20040.0,
+      "service_sleep_seconds": 20040.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4371FA-Hypnogram",
+      "subject": "SC437",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4371FA-Hypnogram.edf",
+      "sha256": "83ea9ff27415b36f183dd4492b6016696d6935081a786ad2b602397387b51f79",
+      "annotation_count": 103,
+      "imported_observations": 102,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23220.0,
+      "service_sleep_seconds": 23220.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4372FC-Hypnogram",
+      "subject": "SC437",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4372FC-Hypnogram.edf",
+      "sha256": "3ca01f943a58b327530493911beaa0ea25594f4876bda1cc38951a9de092f235",
+      "annotation_count": 59,
+      "imported_observations": 58,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24810.0,
+      "service_sleep_seconds": 24810.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4381FC-Hypnogram",
+      "subject": "SC438",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4381FC-Hypnogram.edf",
+      "sha256": "2f737acfb507c8e96d2acd5f41fcaa318366829351fbd494f5ffe6120e3e80d8",
+      "annotation_count": 70,
+      "imported_observations": 69,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26490.0,
+      "service_sleep_seconds": 26490.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4382FW-Hypnogram",
+      "subject": "SC438",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4382FW-Hypnogram.edf",
+      "sha256": "16d69d8a7bc5017b4c7af0aaad689aa634b2c638b4bb2fe7f8d64c8109a51457",
+      "annotation_count": 105,
+      "imported_observations": 104,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26760.0,
+      "service_sleep_seconds": 26760.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4401EC-Hypnogram",
+      "subject": "SC440",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4401EC-Hypnogram.edf",
+      "sha256": "b70a4f7573292282d06daecde23b1cff25766c8ca89ebac913ed30291191a96c",
+      "annotation_count": 92,
+      "imported_observations": 91,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 19620.0,
+      "service_sleep_seconds": 19620.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4402EW-Hypnogram",
+      "subject": "SC440",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4402EW-Hypnogram.edf",
+      "sha256": "1053234b9c9c58569373207161074b6d1ffcc4693e1d0f722ae7e14336c1bc52",
+      "annotation_count": 166,
+      "imported_observations": 165,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25890.0,
+      "service_sleep_seconds": 25890.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4411EJ-Hypnogram",
+      "subject": "SC441",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4411EJ-Hypnogram.edf",
+      "sha256": "073b005bf8f0804ae52f60b394dd68b00426de8acbc23c6557e236d50edc60f2",
+      "annotation_count": 179,
+      "imported_observations": 178,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26910.0,
+      "service_sleep_seconds": 26910.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4412EM-Hypnogram",
+      "subject": "SC441",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4412EM-Hypnogram.edf",
+      "sha256": "5c03e5c699832c91b688eff8004829e7767e8f95cf748bd286d8fcd0e6a2c7e4",
+      "annotation_count": 196,
+      "imported_observations": 195,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22380.0,
+      "service_sleep_seconds": 22380.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4421EA-Hypnogram",
+      "subject": "SC442",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4421EA-Hypnogram.edf",
+      "sha256": "77c74118334a1d4a2a6b1be55df611bc16b2721f0c26949331fe5f427787c0ab",
+      "annotation_count": 127,
+      "imported_observations": 126,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 19140.0,
+      "service_sleep_seconds": 19140.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4422EA-Hypnogram",
+      "subject": "SC442",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4422EA-Hypnogram.edf",
+      "sha256": "36fe5d418f7e1726f9c10ca9a807ba72678b938fcb632984a10a704033da145e",
+      "annotation_count": 158,
+      "imported_observations": 157,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20070.0,
+      "service_sleep_seconds": 20070.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4431EM-Hypnogram",
+      "subject": "SC443",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4431EM-Hypnogram.edf",
+      "sha256": "633f97f810e0ca9a6a0e9220eb3d569c5ff5c86152cfd120c6e1d58f46a1a909",
+      "annotation_count": 110,
+      "imported_observations": 109,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 16710.0,
+      "service_sleep_seconds": 16710.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4432EM-Hypnogram",
+      "subject": "SC443",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4432EM-Hypnogram.edf",
+      "sha256": "19bc1115502dc7a2e31fc6f817dc6fe1560de21d8e2c6a806a04e5b1a2ce5b21",
+      "annotation_count": 88,
+      "imported_observations": 87,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24360.0,
+      "service_sleep_seconds": 24360.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4441EC-Hypnogram",
+      "subject": "SC444",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4441EC-Hypnogram.edf",
+      "sha256": "53d89034a0b51533ffc0a25096dc17715668fad41d6ea117510f0e54e4de8516",
+      "annotation_count": 136,
+      "imported_observations": 135,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23370.0,
+      "service_sleep_seconds": 23370.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4442EV-Hypnogram",
+      "subject": "SC444",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4442EV-Hypnogram.edf",
+      "sha256": "1d2c83c0b217a57f4f9b59f1b7efb4c6c79aa0b49bf9c5526a945a93baf1a92c",
+      "annotation_count": 150,
+      "imported_observations": 149,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24300.0,
+      "service_sleep_seconds": 24300.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4451FY-Hypnogram",
+      "subject": "SC445",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4451FY-Hypnogram.edf",
+      "sha256": "77872d764b530cdd2c5f320cee24cf00fc9c2e5c7420838038552c8b8ecf0d14",
+      "annotation_count": 214,
+      "imported_observations": 213,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28170.0,
+      "service_sleep_seconds": 28170.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4452FW-Hypnogram",
+      "subject": "SC445",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4452FW-Hypnogram.edf",
+      "sha256": "8293fd807b176434ebcbb85a0a0e9406276b46265bbed3f1cb33f9b04f668802",
+      "annotation_count": 220,
+      "imported_observations": 219,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29250.0,
+      "service_sleep_seconds": 29250.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4461FA-Hypnogram",
+      "subject": "SC446",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4461FA-Hypnogram.edf",
+      "sha256": "49d38ed04c2d92c6eaafde5e1a37ab18ae73f865e6913d16f51327cc52b0e151",
+      "annotation_count": 98,
+      "imported_observations": 96,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23610.0,
+      "service_sleep_seconds": 23610.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4462FJ-Hypnogram",
+      "subject": "SC446",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4462FJ-Hypnogram.edf",
+      "sha256": "5c94ccdade9c9365fb7003225cb99a393c505e0eb25cb72ff7648f8b27ca8ecc",
+      "annotation_count": 116,
+      "imported_observations": 113,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26250.0,
+      "service_sleep_seconds": 26250.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4471FA-Hypnogram",
+      "subject": "SC447",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4471FA-Hypnogram.edf",
+      "sha256": "8acd569ce8c34d0977b05265136262a92789ca10b3005dc6af072711075e6614",
+      "annotation_count": 247,
+      "imported_observations": 245,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24660.0,
+      "service_sleep_seconds": 24660.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4472FA-Hypnogram",
+      "subject": "SC447",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4472FA-Hypnogram.edf",
+      "sha256": "4efce6d76aac2869ff4c573d0ca0c550b3dee569e6562754e18e1b5e178ba09e",
+      "annotation_count": 231,
+      "imported_observations": 229,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21720.0,
+      "service_sleep_seconds": 21720.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4481FV-Hypnogram",
+      "subject": "SC448",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4481FV-Hypnogram.edf",
+      "sha256": "456ce586de5540d28628dd0dff223ece2bfb3b37ff3e267e588e47bcaf3745d1",
+      "annotation_count": 218,
+      "imported_observations": 218,
+      "skipped_annotations": {},
+      "reference_sleep_seconds": 33030.0,
+      "service_sleep_seconds": 33030.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4482FJ-Hypnogram",
+      "subject": "SC448",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4482FJ-Hypnogram.edf",
+      "sha256": "0f4fc4268884ed16b6fc4a151f60b624a1279b4de8b807221092963e07782fd2",
+      "annotation_count": 207,
+      "imported_observations": 207,
+      "skipped_annotations": {},
+      "reference_sleep_seconds": 28260.0,
+      "service_sleep_seconds": 28260.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4491GJ-Hypnogram",
+      "subject": "SC449",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4491GJ-Hypnogram.edf",
+      "sha256": "3344a2b845b3cbf57bc7f52fd825ee19dbac12e1577f84b0f3d612e4b033b904",
+      "annotation_count": 149,
+      "imported_observations": 148,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26730.0,
+      "service_sleep_seconds": 26730.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4492GJ-Hypnogram",
+      "subject": "SC449",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4492GJ-Hypnogram.edf",
+      "sha256": "3be7b6f38459261af41a3046fe48200a4db8c9c513227cc0ee8495737b0de28b",
+      "annotation_count": 169,
+      "imported_observations": 167,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21990.0,
+      "service_sleep_seconds": 21990.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4501EW-Hypnogram",
+      "subject": "SC450",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4501EW-Hypnogram.edf",
+      "sha256": "abf9ef0f7c6d4f7af3fbfdb2c80a97e8554e795194679565b9ed1fc988d01f1c",
+      "annotation_count": 84,
+      "imported_observations": 83,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23610.0,
+      "service_sleep_seconds": 23610.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4502EM-Hypnogram",
+      "subject": "SC450",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4502EM-Hypnogram.edf",
+      "sha256": "09da37aa4f2c7bb090c631c49d1452fa0b776736e2319049cf5dc9ec09e9d79b",
+      "annotation_count": 138,
+      "imported_observations": 137,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24120.0,
+      "service_sleep_seconds": 24120.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4511EJ-Hypnogram",
+      "subject": "SC451",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4511EJ-Hypnogram.edf",
+      "sha256": "ff5cabb5347dce8c0706b701e6db5505512791b0da6d2dd18c076f87fb6eadf6",
+      "annotation_count": 95,
+      "imported_observations": 94,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28080.0,
+      "service_sleep_seconds": 28080.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4512EW-Hypnogram",
+      "subject": "SC451",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4512EW-Hypnogram.edf",
+      "sha256": "414a4be8a5a5b41b7c479525ee6cf6b0afcb0a67d2de50be8077a586964821ec",
+      "annotation_count": 102,
+      "imported_observations": 101,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21840.0,
+      "service_sleep_seconds": 21840.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4522EM-Hypnogram",
+      "subject": "SC452",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4522EM-Hypnogram.edf",
+      "sha256": "2d3f960276b8d0a021f29da5be1c3ae8e96f44cbc6157cc83c675347a7396e5c",
+      "annotation_count": 68,
+      "imported_observations": 67,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21420.0,
+      "service_sleep_seconds": 21420.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4531EM-Hypnogram",
+      "subject": "SC453",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4531EM-Hypnogram.edf",
+      "sha256": "f868878c0f9033513671a72a75aa9e34a2a31c1dfed4f87a4a6e040ca100c35a",
+      "annotation_count": 206,
+      "imported_observations": 205,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25620.0,
+      "service_sleep_seconds": 25620.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4532EV-Hypnogram",
+      "subject": "SC453",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4532EV-Hypnogram.edf",
+      "sha256": "af71ed868eaa43a9acd5638d55689e44cfa0601343ce49b4d5c7603268617492",
+      "annotation_count": 119,
+      "imported_observations": 118,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26430.0,
+      "service_sleep_seconds": 26430.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4541FA-Hypnogram",
+      "subject": "SC454",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4541FA-Hypnogram.edf",
+      "sha256": "d91f3686fa7b5e473222117d10471c02e859b4eb8b1f99ee0977e1f7e709b5fe",
+      "annotation_count": 182,
+      "imported_observations": 180,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26880.0,
+      "service_sleep_seconds": 26880.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4542FW-Hypnogram",
+      "subject": "SC454",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4542FW-Hypnogram.edf",
+      "sha256": "9fa7ef036dc0c87576b0a353dde155bac5379e6328ad8b9f79ad77adc9c70cfd",
+      "annotation_count": 247,
+      "imported_observations": 246,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26010.0,
+      "service_sleep_seconds": 26010.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4551FC-Hypnogram",
+      "subject": "SC455",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4551FC-Hypnogram.edf",
+      "sha256": "28111a7497214a32e737ae9a7a91198a78c2b56ddc5e6ba50feaa31427e1c761",
+      "annotation_count": 111,
+      "imported_observations": 110,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21990.0,
+      "service_sleep_seconds": 21990.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4552FW-Hypnogram",
+      "subject": "SC455",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4552FW-Hypnogram.edf",
+      "sha256": "1dbebb9c05574ad02aa47ecc6dbcb9ae79c8c47d3db1939430e1825dff273210",
+      "annotation_count": 85,
+      "imported_observations": 84,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22680.0,
+      "service_sleep_seconds": 22680.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4561FJ-Hypnogram",
+      "subject": "SC456",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4561FJ-Hypnogram.edf",
+      "sha256": "d8bff828c7e36b2782977ae6604fdaf9e49c49a3a380e23f2bb5470cdd766124",
+      "annotation_count": 187,
+      "imported_observations": 184,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28680.0,
+      "service_sleep_seconds": 28680.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4562FJ-Hypnogram",
+      "subject": "SC456",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4562FJ-Hypnogram.edf",
+      "sha256": "abaea931376136b5cb05e12f04413e26821d79e1bf0e4d25753e8927f51f1fdc",
+      "annotation_count": 173,
+      "imported_observations": 172,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25950.0,
+      "service_sleep_seconds": 25950.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4571FV-Hypnogram",
+      "subject": "SC457",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4571FV-Hypnogram.edf",
+      "sha256": "65cbc1d2937400b9bd366cb18af4eb3e113d6a0e4a6f78e761a15a92ead21c9e",
+      "annotation_count": 213,
+      "imported_observations": 211,
+      "skipped_annotations": {
+        "Sleep stage ?": 2
+      },
+      "reference_sleep_seconds": 28470.0,
+      "service_sleep_seconds": 28470.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4572FC-Hypnogram",
+      "subject": "SC457",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4572FC-Hypnogram.edf",
+      "sha256": "042bef1cf7c77e17c9187fba963457e029f7edd8057d52bccd863a64be0d5a48",
+      "annotation_count": 131,
+      "imported_observations": 124,
+      "skipped_annotations": {
+        "Movement time": 7
+      },
+      "reference_sleep_seconds": 27600.0,
+      "service_sleep_seconds": 27600.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4581GM-Hypnogram",
+      "subject": "SC458",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4581GM-Hypnogram.edf",
+      "sha256": "7a49c2fe1c743b15e0b84d9f24ea0e383edd081094214de8cdd945a08b6f8115",
+      "annotation_count": 162,
+      "imported_observations": 161,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27030.0,
+      "service_sleep_seconds": 27030.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4582GP-Hypnogram",
+      "subject": "SC458",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4582GP-Hypnogram.edf",
+      "sha256": "f4a38a3a84f7f41be1fb4f6c3123da213d88d1e3a40c8f857b8f68483bf93e9c",
+      "annotation_count": 181,
+      "imported_observations": 180,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24900.0,
+      "service_sleep_seconds": 24900.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4591GY-Hypnogram",
+      "subject": "SC459",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4591GY-Hypnogram.edf",
+      "sha256": "b12550b005505b2e34d349e1d2954a78eb1fc38b5f560831c77d1d578a693c1b",
+      "annotation_count": 196,
+      "imported_observations": 194,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29310.0,
+      "service_sleep_seconds": 29310.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4592GY-Hypnogram",
+      "subject": "SC459",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4592GY-Hypnogram.edf",
+      "sha256": "4e15d37fd529a714afce9ee0781a0152bd3480476bce0e121107ae75a2eddc75",
+      "annotation_count": 274,
+      "imported_observations": 273,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21810.0,
+      "service_sleep_seconds": 21810.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4601EC-Hypnogram",
+      "subject": "SC460",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4601EC-Hypnogram.edf",
+      "sha256": "bb77c61a47ac4b4fd5eeeda3bac2d3a7f26c232ce5fd69d885992ad0878d0086",
+      "annotation_count": 204,
+      "imported_observations": 203,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22440.0,
+      "service_sleep_seconds": 22440.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4602EJ-Hypnogram",
+      "subject": "SC460",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4602EJ-Hypnogram.edf",
+      "sha256": "794d1fb5b2a1bdf5b24ef34bb0adeac08b7b1ef1c38e63587ec72431370a36f9",
+      "annotation_count": 245,
+      "imported_observations": 244,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27960.0,
+      "service_sleep_seconds": 27960.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4611EG-Hypnogram",
+      "subject": "SC461",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4611EG-Hypnogram.edf",
+      "sha256": "8cc2aeb5f093e5a8eaac95ab6c071044aae8e0cd5820b0a1bde0a62f681b847b",
+      "annotation_count": 253,
+      "imported_observations": 249,
+      "skipped_annotations": {
+        "Sleep stage ?": 4
+      },
+      "reference_sleep_seconds": 28110.0,
+      "service_sleep_seconds": 28110.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4612EA-Hypnogram",
+      "subject": "SC461",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4612EA-Hypnogram.edf",
+      "sha256": "e89cd5b46a7948bd02c2fe9656e4862d1d674caba820f503f78d0d17c7a12a32",
+      "annotation_count": 153,
+      "imported_observations": 152,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25620.0,
+      "service_sleep_seconds": 25620.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4621EV-Hypnogram",
+      "subject": "SC462",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4621EV-Hypnogram.edf",
+      "sha256": "6a9afd8576d84a0b547c63c0340f8f8953ead1482154126eb4e6498929b8c1c1",
+      "annotation_count": 190,
+      "imported_observations": 189,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 33390.0,
+      "service_sleep_seconds": 33390.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4622EJ-Hypnogram",
+      "subject": "SC462",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4622EJ-Hypnogram.edf",
+      "sha256": "b9712e1cbfae99276701db99ebfffa25684642425a892883f6684918cfb26e5e",
+      "annotation_count": 196,
+      "imported_observations": 195,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26910.0,
+      "service_sleep_seconds": 26910.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4631EM-Hypnogram",
+      "subject": "SC463",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4631EM-Hypnogram.edf",
+      "sha256": "5444adc5f9c2380fa919730b57fc374df9bfe3328655a69059cb87fefb3b39c8",
+      "annotation_count": 158,
+      "imported_observations": 157,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23130.0,
+      "service_sleep_seconds": 23130.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4632EA-Hypnogram",
+      "subject": "SC463",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4632EA-Hypnogram.edf",
+      "sha256": "592358bfd3b07564b830a5ae2fbfda92c844c7407dc0370afcd23e6e276562c9",
+      "annotation_count": 167,
+      "imported_observations": 166,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26490.0,
+      "service_sleep_seconds": 26490.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4641EP-Hypnogram",
+      "subject": "SC464",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4641EP-Hypnogram.edf",
+      "sha256": "fe230dc4ce12328ca520f9930eab0e59ade566a4f6db68e94a2c9f8bd1d5784f",
+      "annotation_count": 88,
+      "imported_observations": 87,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 19170.0,
+      "service_sleep_seconds": 19170.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4642EP-Hypnogram",
+      "subject": "SC464",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4642EP-Hypnogram.edf",
+      "sha256": "7e92a705b135c343c7dd1e5797062a9df9ae71284d2c71cb326d6a6a42c2ffb7",
+      "annotation_count": 90,
+      "imported_observations": 89,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26640.0,
+      "service_sleep_seconds": 26640.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4651EP-Hypnogram",
+      "subject": "SC465",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4651EP-Hypnogram.edf",
+      "sha256": "b85977a4ba24da596423136168824362cf0e35a389d2c85d74fa88ce15ee7f34",
+      "annotation_count": 251,
+      "imported_observations": 250,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 36600.0,
+      "service_sleep_seconds": 36600.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4652EG-Hypnogram",
+      "subject": "SC465",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4652EG-Hypnogram.edf",
+      "sha256": "4818141d39aca0bcd2122de1ed78983cae489d7e145068dfe989291f566244c9",
+      "annotation_count": 401,
+      "imported_observations": 398,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 2
+      },
+      "reference_sleep_seconds": 31920.0,
+      "service_sleep_seconds": 31920.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4661EJ-Hypnogram",
+      "subject": "SC466",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4661EJ-Hypnogram.edf",
+      "sha256": "5f39485dc9eaab9d8a67f4a14914e0e44b0f9fab0ccb30c596746f12c1de8666",
+      "annotation_count": 208,
+      "imported_observations": 206,
+      "skipped_annotations": {
+        "Sleep stage ?": 2
+      },
+      "reference_sleep_seconds": 28410.0,
+      "service_sleep_seconds": 28410.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4662EJ-Hypnogram",
+      "subject": "SC466",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4662EJ-Hypnogram.edf",
+      "sha256": "bb12848cfde5324b26cbc686cb0eb9a85f97f9b208ea81ef1d1c9452d9766bb1",
+      "annotation_count": 191,
+      "imported_observations": 190,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29310.0,
+      "service_sleep_seconds": 29310.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4671GJ-Hypnogram",
+      "subject": "SC467",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4671GJ-Hypnogram.edf",
+      "sha256": "19b001efa1d72fd21899b05a93170ae3123d7eb90045e6055be70eb4f742de14",
+      "annotation_count": 229,
+      "imported_observations": 228,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 30870.0,
+      "service_sleep_seconds": 30870.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4672GV-Hypnogram",
+      "subject": "SC467",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4672GV-Hypnogram.edf",
+      "sha256": "bb95c97dc66c2c9af5c330dbaa671ccdb9518f364df002b9f2a57318c58ca490",
+      "annotation_count": 115,
+      "imported_observations": 114,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20280.0,
+      "service_sleep_seconds": 20280.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4701EC-Hypnogram",
+      "subject": "SC470",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4701EC-Hypnogram.edf",
+      "sha256": "42fdc61097d8a8600a56b0cf2e50b9cd2aa22e08a8df6e325b05ffef441a8c73",
+      "annotation_count": 110,
+      "imported_observations": 108,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29430.0,
+      "service_sleep_seconds": 29430.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4702EA-Hypnogram",
+      "subject": "SC470",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4702EA-Hypnogram.edf",
+      "sha256": "491994eac91a17d4d81595a50ac57ea10f59333fe2873606ed91a8a094e3b548",
+      "annotation_count": 133,
+      "imported_observations": 132,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24240.0,
+      "service_sleep_seconds": 24240.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4711EC-Hypnogram",
+      "subject": "SC471",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4711EC-Hypnogram.edf",
+      "sha256": "3ecb30c82679d16382caa03059cfd99d69e7794a6671e1cf9d6c0764bcf67738",
+      "annotation_count": 128,
+      "imported_observations": 127,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28830.0,
+      "service_sleep_seconds": 28830.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4712EA-Hypnogram",
+      "subject": "SC471",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4712EA-Hypnogram.edf",
+      "sha256": "b08ed680ff10d7e6c8e2cb9c66c5df86b6a40211935e5376e181c2444e135376",
+      "annotation_count": 157,
+      "imported_observations": 156,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24330.0,
+      "service_sleep_seconds": 24330.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4721EC-Hypnogram",
+      "subject": "SC472",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4721EC-Hypnogram.edf",
+      "sha256": "08448d6ed3f9254946c4d4c19935c4bc8b4f3d26b3cd58717f401dc55ed6a772",
+      "annotation_count": 77,
+      "imported_observations": 76,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 23220.0,
+      "service_sleep_seconds": 23220.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4722EM-Hypnogram",
+      "subject": "SC472",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4722EM-Hypnogram.edf",
+      "sha256": "29145efc5b90863aae5a3f9bb71e49fffb18aabf1444a623606f9f8b773b34bd",
+      "annotation_count": 154,
+      "imported_observations": 153,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24600.0,
+      "service_sleep_seconds": 24600.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4731EM-Hypnogram",
+      "subject": "SC473",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4731EM-Hypnogram.edf",
+      "sha256": "6498f19b42300a897ed5255618a07b8a01d31bc24aa59ee3ad72f27ebfdc41bf",
+      "annotation_count": 133,
+      "imported_observations": 132,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 24810.0,
+      "service_sleep_seconds": 24810.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4732EJ-Hypnogram",
+      "subject": "SC473",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4732EJ-Hypnogram.edf",
+      "sha256": "b0180b2a43ad1d8be372ba18dffdfe13f1c1767bbda734f83f9dff53d78a637a",
+      "annotation_count": 218,
+      "imported_observations": 216,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29070.0,
+      "service_sleep_seconds": 29070.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4741EA-Hypnogram",
+      "subject": "SC474",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4741EA-Hypnogram.edf",
+      "sha256": "23178ebef9a0e48bb7109cdb3775b151f998e99ade86ae6f80d14698aa94eeb5",
+      "annotation_count": 91,
+      "imported_observations": 89,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 29430.0,
+      "service_sleep_seconds": 29430.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4742EC-Hypnogram",
+      "subject": "SC474",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4742EC-Hypnogram.edf",
+      "sha256": "93648f89f3a85afc7b7cdcf2ac538ebd277a9f96be8efab40bc23a6af0b7297a",
+      "annotation_count": 86,
+      "imported_observations": 85,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 22650.0,
+      "service_sleep_seconds": 22650.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4751EC-Hypnogram",
+      "subject": "SC475",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4751EC-Hypnogram.edf",
+      "sha256": "0ea8d8af121072c1129a6663b32eac04f6e5ad2c1323c41dd8c6c3b1732462c3",
+      "annotation_count": 58,
+      "imported_observations": 57,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 18480.0,
+      "service_sleep_seconds": 18480.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4752EM-Hypnogram",
+      "subject": "SC475",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4752EM-Hypnogram.edf",
+      "sha256": "20ceec1da858775339d575c0911dfb86d03d3ad3545dd22e51a1cff9f19041e8",
+      "annotation_count": 138,
+      "imported_observations": 137,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 20130.0,
+      "service_sleep_seconds": 20130.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4761EP-Hypnogram",
+      "subject": "SC476",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4761EP-Hypnogram.edf",
+      "sha256": "54c201f60bb66f27129c698ef23be91c8300e889197498cd6bc4ec2883d19d56",
+      "annotation_count": 137,
+      "imported_observations": 134,
+      "skipped_annotations": {
+        "Sleep stage ?": 3
+      },
+      "reference_sleep_seconds": 18420.0,
+      "service_sleep_seconds": 18420.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4762EG-Hypnogram",
+      "subject": "SC476",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4762EG-Hypnogram.edf",
+      "sha256": "34b43d5bd6db89a9b8cc4501dea7af5521bd5448da7beb7df9a4689530977a6a",
+      "annotation_count": 254,
+      "imported_observations": 227,
+      "skipped_annotations": {
+        "Sleep stage ?": 13,
+        "Movement time": 14
+      },
+      "reference_sleep_seconds": 24690.0,
+      "service_sleep_seconds": 24690.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4771GC-Hypnogram",
+      "subject": "SC477",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4771GC-Hypnogram.edf",
+      "sha256": "89956b672f857399d18cc7153de06a594d6b0765399b9ae953f40cab854e2121",
+      "annotation_count": 136,
+      "imported_observations": 135,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27690.0,
+      "service_sleep_seconds": 27690.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4772GC-Hypnogram",
+      "subject": "SC477",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4772GC-Hypnogram.edf",
+      "sha256": "e05f7cdb7ce0887c1925c282680179ab778963c7fbe9d50f14db6fd30fd88885",
+      "annotation_count": 135,
+      "imported_observations": 134,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 17130.0,
+      "service_sleep_seconds": 17130.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4801GC-Hypnogram",
+      "subject": "SC480",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4801GC-Hypnogram.edf",
+      "sha256": "795afac28f7ebf1f4dadaf08ffa24c8714e2a7e9281aceacbe2ad8e0152d158d",
+      "annotation_count": 165,
+      "imported_observations": 164,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 28590.0,
+      "service_sleep_seconds": 28590.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4802GV-Hypnogram",
+      "subject": "SC480",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4802GV-Hypnogram.edf",
+      "sha256": "dbb649127c4ebf57ed7413f22a53dff642c01d028285a48e76f9ea1509d2e2f7",
+      "annotation_count": 158,
+      "imported_observations": 157,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 26610.0,
+      "service_sleep_seconds": 26610.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4811GG-Hypnogram",
+      "subject": "SC481",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4811GG-Hypnogram.edf",
+      "sha256": "b0f4deaec1bd69c3da0cf486ab73a1eee056fa76125c8f60be3e79d31bf4a680",
+      "annotation_count": 225,
+      "imported_observations": 224,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 27990.0,
+      "service_sleep_seconds": 27990.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4812GV-Hypnogram",
+      "subject": "SC481",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4812GV-Hypnogram.edf",
+      "sha256": "61790f8b92be81685cb6d695e509eeebb7f37538057093dfd2e5c8dcfc872038",
+      "annotation_count": 153,
+      "imported_observations": 150,
+      "skipped_annotations": {
+        "Movement time": 2,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 21750.0,
+      "service_sleep_seconds": 21750.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4821GC-Hypnogram",
+      "subject": "SC482",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4821GC-Hypnogram.edf",
+      "sha256": "4271e32498aac568e0ab24597d7e70deb84ea58e63c9a46bd792e051becefcd5",
+      "annotation_count": 154,
+      "imported_observations": 152,
+      "skipped_annotations": {
+        "Movement time": 1,
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25890.0,
+      "service_sleep_seconds": 25890.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    },
+    {
+      "recording": "SC4822GC-Hypnogram",
+      "subject": "SC482",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4822GC-Hypnogram.edf",
+      "sha256": "b97ecb2e02f9fb54a0771fbb9dab30a04921e7d22e4fad0b4ddef6324f1f0065",
+      "annotation_count": 166,
+      "imported_observations": 165,
+      "skipped_annotations": {
+        "Sleep stage ?": 1
+      },
+      "reference_sleep_seconds": 25680.0,
+      "service_sleep_seconds": 25680.0,
+      "absolute_error_seconds": 0.0,
+      "checks": [
+        "import",
+        "aggregation",
+        "insufficient_history",
+        "duplicate",
+        "correction",
+        "restore",
+        "export",
+        "deletion"
+      ],
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Expert annotations are inputs, not predictions. No sleep-classifier accuracy is measured.",
+    "Subjects stay separate; no longitudinal-baseline superiority is established.",
+    "Sensor firmware, native permission flows and background delivery are not tested."
+  ]
+}

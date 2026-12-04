@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Try Somafold · Public research walkthrough</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link rel="stylesheet" href="/site-assets/site.css" />
+    <link rel="stylesheet" href="/site-assets/demo.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#demo-main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="/"
+        ><img src="/assets/mark.svg" width="30" height="30" alt="" />Somafold</a
+      >
+      <nav aria-label="Demo">
+        <a href="/guide">Setup guide</a
+        ><a href="/workspace">Open your workspace</a>
+      </nav>
+    </header>
+    <main id="demo-main" class="demo-main">
+      <header class="demo-intro">
+        <div>
+          <h1>Follow a record.<br />See the picture change.</h1>
+          <p>
+            Explore two nights of public sleep research. Inspect an annotation,
+            make a temporary correction, and see exactly what changes.
+          </p>
+        </div>
+        <a class="secondary-link" href="/workspace"
+          >Start with your own records</a
+        >
+      </header>
+      <p class="demo-boundary">
+        Public research walkthrough · No account required. These are expert
+        annotations from Sleep-EDF, not your data or AI predictions. Changes
+        stay in this page's memory.
+      </p>
+      <div id="demo-error" role="alert" hidden></div>
+      <div id="demo-content" hidden>
+        <div class="demo-toolbar">
+          <label>Recording<select id="demo-recording"></select></label
+          ><button id="demo-reset">Reset corrections</button>
+        </div>
+        <section class="demo-summary" aria-label="Recording summary">
+          <div>
+            <h2>Recorded sleep</h2>
+            <strong id="demo-total"></strong>
+            <p id="demo-change" aria-live="polite"></p>
+          </div>
+          <div>
+            <h2>Personal baseline</h2>
+            <strong class="demo-status">Not enough history</strong>
+            <p>
+              Two nights cannot establish a reliable personal baseline. No
+              comparison score is invented.
+            </p>
+          </div>
+          <div>
+            <h2>Traceability</h2>
+            <strong id="demo-count"></strong>
+            <p>Every interval keeps its original stage and source identity.</p>
+          </div>
+        </section>
+        <section class="sleep-profile">
+          <div class="section-heading">
+            <div>
+              <h2>A night, interval by interval.</h2>
+              <p>
+                Expert annotations across the full recording. Elapsed time, not
+                clock time.
+              </p>
+            </div>
+          </div>
+          <div class="chart-key">
+            <span><i></i>Original stages</span
+            ><span><i class="correction-key"></i>Your corrections</span>
+          </div>
+          <svg
+            id="sleep-profile"
+            role="img"
+            aria-label="Expert sleep stages over elapsed recording time"
+          ></svg>
+          <p class="help">
+            W = awake · R = REM · 1–4 = original sleep-stage labels. Unscored
+            intervals remain gaps. Inspect exact intervals in the table below.
+          </p>
+        </section>
+        <section class="demo-flow">
+          <div>
+            <h2>One correction, visible consequences.</h2>
+            <p>
+              Try changing the first sleep interval to awake. The original
+              annotation stays visible, and the total is recalculated.
+            </p>
+            <button class="primary" id="demo-correct">Try a correction</button>
+          </div>
+          <div class="surface">
+            <h3>What changed?</h3>
+            <p id="demo-explanation" aria-live="polite">
+              Choose a record or try a correction to inspect the calculation.
+            </p>
+            <p class="help">
+              This is an interface exercise. It does not imply the original
+              expert annotation is wrong.
+            </p>
+          </div>
+        </section>
+        <section>
+          <div class="section-heading">
+            <h2>The records behind the total.</h2>
+            <label
+              >Show<select id="demo-filter">
+                <option value="all">All annotations</option>
+                <option value="sleep">Sleep only</option>
+                <option value="corrected">Your corrections</option>
+              </select></label
+            >
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Elapsed time</th>
+                  <th>Duration</th>
+                  <th>Original stage</th>
+                  <th>Current interpretation</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="demo-records"></tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span id="demo-page"></span
+            ><button id="demo-previous">Previous</button
+            ><button id="demo-next">Next</button>
+          </div>
+        </section>
+        <details class="surface">
+          <summary>Source, attribution and calculation</summary>
+          <p id="demo-provenance"></p>
+          <p>
+            Sleep duration sums non-overlapping intervals labeled stages 1, 2,
+            3, 4 or REM. Wake, movement and unscored time do not become sleep.
+            Calendar dates are replaced by elapsed recording time; no
+            demographic headers are included.
+          </p>
+          <p id="demo-hash" class="help"></p>
+          <a href="https://physionet.org/content/sleep-edfx/1.0.0/"
+            >View the original dataset</a
+          >
+          ·
+          <a href="https://opendatacommons.org/licenses/by/1-0/"
+            >ODC Attribution License</a
+          >
+        </details>
+        <section class="demo-next">
+          <h2>Now bring your own context.</h2>
+          <p>
+            Start with a file, connect your own device, or use an optional
+            platform adapter. Your core service runs independently.
+          </p>
+          <a class="primary-link" href="/workspace">Set up your workspace</a>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark brand-signature" href="/" aria-label="Somafold home"
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
+          >Somafold</span
+        ></a
+      >
+      <p>Health, with a paper trail.</p>
+      <div>
+        <a href="/guide#privacy">Privacy &amp; boundaries</a
+        ><a href="/guide#license">License</a><a href="/guide">Documentation</a>
+      </div>
+      <small>A personal health evidence tool. Not a medical device.</small>
+    </footer>
+    <script type="module" src="/site-assets/demo.js"></script>
+  </body>
+</html>

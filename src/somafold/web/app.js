@@ -1,3 +1,4 @@
+import { evidenceChart } from "/assets/charts.js";
 const $ = (id) => document.getElementById(id);
 let token = sessionStorage.getItem("somafold-token") || "",
   sources = [],
@@ -163,6 +164,7 @@ async function refresh() {
     `${statuses[state.status] || state.status} · ${profile.timezone}`;
   renderMetrics(state);
   sources = list;
+  renderOnboarding(profile, state, list, data.total);
   renderSources();
   records = data.items;
   renderRecords(data.total);
@@ -261,89 +263,29 @@ function renderMetrics(state) {
 let currentTrend;
 function renderTrend(metric) {
   currentTrend = metric;
-  const data = metric?.daily?.slice(-14) || [];
-  $("trend-panel").hidden = !data.length;
-  if (!data.length) return;
+  const original = metric?.daily || [];
+  $("trend-panel").hidden = !original.length;
+  if (!original.length) return;
   $("trend-title").textContent = labels[metric.metric_key] || metric.metric_key;
-  const ns = "http://www.w3.org/2000/svg",
-    svg = document.createElementNS(ns, "svg");
-  const chartWidth = Math.max(260, $("trend-chart").clientWidth || 760),
-    left = 42,
-    right = 12,
-    plot = chartWidth - left - right;
-  svg.setAttribute("viewBox", `0 0 ${chartWidth} 230`);
-  svg.setAttribute("role", "img");
-  svg.setAttribute(
-    "aria-label",
-    data.map((d) => `${d.date}: ${number(d.value)} ${metric.unit}`).join("; "),
-  );
-  const node = (tag, attrs, text) => {
-    const n = document.createElementNS(ns, tag);
-    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
-    if (text !== undefined) n.textContent = text;
-    svg.append(n);
-    return n;
-  };
-  const max = Math.max(...data.map((d) => d.value), 1);
-  node(
-    "text",
-    { x: left, y: 14, fill: "#596474", "font-size": 12 },
-    units[metric.unit] || metric.unit,
-  );
-  for (let i = 0; i < 4; i++) {
-    const y = 35 + i * 48;
-    node("line", {
-      x1: left,
-      x2: chartWidth - right,
-      y1: y,
-      y2: y,
-      stroke: "#e5e9ef",
-    });
-    node(
-      "text",
-      {
-        x: left - 8,
-        y: y + 4,
-        "text-anchor": "end",
-        fill: "#596474",
-        "font-size": 12,
-      },
-      number((max * (3 - i)) / 3),
-    );
-  }
-  const tickEvery = Math.max(
-    1,
-    Math.ceil(data.length / (chartWidth < 450 ? 4 : 7)),
-  );
-  data.forEach((d, i) => {
-    const step = plot / data.length,
-      x = left + i * step,
-      h = (d.value / max) * 144;
-    const bar = node("rect", {
-      x: x + step * 0.18,
-      y: 179 - h,
-      width: step * 0.64,
-      height: Math.max(h, 1),
-      rx: 3,
-      fill: i === data.length - 1 ? "#263eac" : "#c7d2ef",
-    });
-    const title = document.createElementNS(ns, "title");
-    title.textContent = `${d.date}: ${number(d.value)} ${metric.unit}`;
-    bar.append(title);
-    if (i % tickEvery === 0)
-      node(
-        "text",
-        {
-          x: x + step / 2,
-          y: 210,
-          "text-anchor": "middle",
-          fill: "#596474",
-          "font-size": 12,
-        },
-        d.date.slice(5),
-      );
+  // Preserve calendar spacing: missing days remain visible, never compressed or filled.
+  const end = original.at(-1).date,
+    byDate = new Map(original.map((d) => [d.date, d.value]));
+  const data = Array.from({ length: 14 }, (_, i) => {
+    const day = new Date(end + "T00:00:00Z");
+    day.setUTCDate(day.getUTCDate() - 13 + i);
+    const date = day.toISOString().slice(0, 10);
+    return { label: date.slice(5), value: byDate.get(date) ?? null };
   });
-  $("trend-chart").replaceChildren(svg);
+  let svg = $("trend-chart").querySelector("svg");
+  if (!svg) {
+    svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    $("trend-chart").replaceChildren(svg);
+  }
+  evidenceChart(svg, data, {
+    unit: units[metric.unit] || metric.unit,
+    baseline: metric.baseline_median ?? null,
+    label: $("trend-title").textContent + " · most recent 14 calendar days",
+  });
 }
 window.addEventListener("resize", () => {
   if (!$("overview").hidden) renderTrend(currentTrend);
@@ -538,7 +480,10 @@ on("login-form", "submit", async () => {
   showWorkspace();
   await refresh();
 });
-on("logout", "click", () => {
+on("logout", "click", async () => {
+  try {
+    await api("/v1/session/logout", "POST");
+  } catch {}
   sessionStorage.removeItem("somafold-token");
   location.reload();
 });
@@ -756,3 +701,52 @@ setInterval(() => {
   if (!$("workspace").hidden && !document.hidden && !$("editor").open)
     guard(async () => renderNotifications(await api("/v1/notifications")));
 }, 30000);
+
+function renderOnboarding(profile, state, list, total) {
+  const active = list.some((s) => s.status === "active"),
+    hasRecords = total > 0 || state.metrics.length > 0;
+  $("onboarding").hidden = hasRecords;
+  if (hasRecords) return;
+  const steps = [
+    { done: active, text: "Create a source for your device or file." },
+    { done: hasRecords, text: "Preview and confirm your first import." },
+    { done: false, text: "Inspect the evidence, then choose an action." },
+  ];
+  $("onboarding-progress").textContent = active
+    ? "Your source is ready. Bring in a few records next."
+    : "Start with a file or a device. The public demo stays separate from your own data.";
+  $("onboarding-steps").replaceChildren();
+  for (const step of steps) {
+    const item = el("li", `${step.done ? "Done: " : ""}${step.text}`);
+    $("onboarding-steps").append(item);
+  }
+  $("onboarding-next").textContent = active
+    ? "Import your first records"
+    : "Connect your first source";
+}
+on("onboarding-next", "click", () => navigate("connections"));
+async function redeemAccessLink() {
+  const parameters = new URLSearchParams(location.hash.slice(1));
+  const code = parameters.get("access");
+  if (!code) return;
+  history.replaceState(null, "", location.pathname);
+  try {
+    const response = await fetch("/v1/access-links/redeem", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ code }),
+    });
+    const result = await response.json();
+    if (!response.ok)
+      throw new Error(
+        result.error?.message || "Sign-in failed. Open a new link.",
+      );
+    token = result.token;
+    sessionStorage.setItem("somafold-token", token);
+    showWorkspace();
+    await refresh();
+  } catch (error) {
+    notice(error.message);
+  }
+}
+redeemAccessLink();

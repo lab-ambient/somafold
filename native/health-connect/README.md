@@ -15,6 +15,19 @@ val page = reader.readPage(StepsRecord::class, start, end)
 
 The reader checks the relevant grant before every page and supports steps, resting heart rate, RMSSD and sleep sessions/stages. Read windows are bounded by platform permissions and user consent; an empty page is not a zero measurement. Pages may still exceed the server observation limit if a sleep session contains many stages; split such envelopes before importing.
 
-This version provides paginated export, not continuous synchronization. It does not persist Health Connect Changes tokens, upload in the background, or reconcile edits and deletions automatically. File imports reject conflicting revisions instead of silently overwriting history. Use canonical versioned sync for a custom continuous connector. Implement and verify token expiry, deletions, stage replacements and durable acknowledgments before enabling automated Android sync.
-
 No Android app, store listing, real-device permission validation or hardware accuracy claim is included.
+
+## Incremental synchronization
+
+`HealthConnectSync` now implements a durable snapshot plus Changes-token flow. Use one new Somafold source per record type, issue its scoped upload token, and retain one synchronizer instance per private state directory:
+
+```kotlin
+val sync = HealthConnectSync(client, context.noBackupFilesDir)
+sync.synchronize(StepsRecord::class, sourceID, URI(serviceURL), scopedToken)
+```
+
+The manifest includes INTERNET. The host still owns permission UI, rationale activities, secure token storage and foreground/background scheduling. HTTPS is required outside local development. State files contain records, so keep them in app-private no-backup storage; never put them in shared storage.
+
+A Changes token is obtained before the bounded 29-day snapshot. Pending requests are persisted before upload; exact batches are retried after interruption, with checkpoints advanced only after acknowledgement. Quantity edits and sleep-stage replacements are versioned atomically on the server. Deletes create tombstones; late records cannot resurrect deleted data. Permissions are rechecked before each page and pending upload.
+
+Expired tokens, lost local state against an existing server cursor and conflicts raise `RecoveryRequired`. Stop scheduling that source, disconnect it, explicitly remove its old records if replacing the history, then create a fresh source and scoped token before resnapshotting. Do not silently reset a cursor or infer deletions from a partial read window. Data outside the platform read window cannot be recovered by this library. Device behavior remains unverified until a signed host app is exercised on hardware.

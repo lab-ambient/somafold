@@ -17,12 +17,7 @@
     </div>
     <section id="login" class="login-shell">
       <a class="wordmark" href="/"
-        ><img
-          src="/assets/mark.svg"
-          alt=""
-          width="32"
-          height="32"
-        />somafold<span class="wordmark-dot">.</span></a
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" />Somafold</a
       >
       <div class="login-copy">
         <h1>Your records.<br />Your point of view.</h1>
@@ -44,10 +39,15 @@
           Open your workspace <span aria-hidden="true">→</span>
         </button>
         <p class="help">
-          Find <code>SOMAFOLD_TOKEN</code> in your local <code>.env</code>. Your
+          For one-click sign-in, run
+          <code>uv run python -m somafold.cli open</code>. Or find
+          <code>SOMAFOLD_TOKEN</code> in your local <code>.env</code>. Your
           token stays in this tab's session.
         </p>
-        <a href="/guide">First time here? Set up your service.</a>
+        <a href="/demo">Try the public demo without a token.</a><br /><a
+          href="/guide"
+          >First time here? Set up your service.</a
+        >
       </form>
       <div class="login-footer">
         Independent by design. Connected by choice.
@@ -61,7 +61,7 @@
             alt=""
             width="30"
             height="30"
-          />somafold<span class="wordmark-dot">.</span></a
+          />Somafold</a
         >
         <p class="workspace-caption">Your personal workspace</p>
         <nav id="app-nav" aria-label="Workspace">
@@ -95,7 +95,14 @@
           <span class="local-indicator">Local service</span
           ><a href="/guide">Documentation</a
           ><button id="logout" class="quiet">Sign out</button
-          ><span class="version">Somafold 0.2</span>
+          ><a
+            class="wordmark brand-signature"
+            href="/"
+            aria-label="Somafold home"
+            ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
+              >Somafold</span
+            ></a
+          >
         </div>
       </aside>
       <main id="main" class="workspace-main">
@@ -107,6 +114,16 @@
           <button id="refresh" class="secondary">Refresh records</button>
         </header>
         <section id="overview" class="page-section">
+          <section id="onboarding" class="surface onboarding" hidden>
+            <h2>Make this workspace yours.</h2>
+            <p id="onboarding-progress" class="muted"></p>
+            <ol id="onboarding-steps"></ol>
+            <div class="button-row">
+              <button id="onboarding-next" class="primary">
+                Connect your first source</button
+              ><a href="/demo">Explore the public-data demo</a>
+            </div>
+          </section>
           <div id="product-slot"></div>
           <div class="section-heading">
             <div>
@@ -120,7 +137,7 @@
           <section id="trend-panel" class="surface" hidden>
             <div class="section-heading">
               <h2 id="trend-title">Recent records</h2>
-              <span class="muted small">Recorded days only</span>
+              <span class="muted small">Select a day to inspect</span>
             </div>
             <div id="trend-chart"></div>
           </section>
@@ -383,6 +400,13 @@
           </details>
         </section>
       </main>
+      <footer class="mobile-brand">
+        <a class="wordmark brand-signature" href="/" aria-label="Somafold home"
+          ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
+            >Somafold</span
+          ></a
+        >
+      </footer>
     </div>
     <div id="message" role="status" aria-live="polite" hidden></div>
     <dialog id="editor">
