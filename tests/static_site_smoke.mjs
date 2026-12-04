@@ -1,3 +1,4 @@
+import { checkValidation } from "./validation_smoke.mjs";
 // Verify exported site under a repository subpath, including same-origin links.
 import { createRequire } from "node:module";
 import { spawn } from "node:child_process";
@@ -31,6 +32,7 @@ try {
   });
   page.on("pageerror", (e) => failures.push(e.message));
   await page.goto("http://127.0.0.1:18767/site/");
+  await checkValidation(page);
   await page.locator("[data-mode=missing]").click();
   await page.waitForFunction(
     () => document.querySelector("#example-days").textContent === "6 of 7",

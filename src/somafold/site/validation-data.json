@@ -1,0 +1,1373 @@
+{
+  "version": "multimetric-1",
+  "scope": "Pipeline agreement, not prediction accuracy",
+  "metrics": [
+    {
+      "key": "sleep.interval",
+      "name": "Sleep duration",
+      "unit": "seconds",
+      "kind": "Public annotations",
+      "datasets": ["Sleep-EDF Expanded"],
+      "cases": 153,
+      "participants": "78 participant IDs",
+      "max_error": 0.0,
+      "method": "Sum expert-labeled sleep intervals and compare the service total with a direct duration sum. Each recording is isolated.",
+      "limit": "Expert stages are inputs, not model predictions. This does not measure sleep-stage classification accuracy.",
+      "points": [
+        {
+          "label": "SC4001EC-Hypnogram",
+          "reference": 19590.0,
+          "actual": 19590.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4002EC-Hypnogram",
+          "reference": 28320.0,
+          "actual": 28320.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4011EH-Hypnogram",
+          "reference": 28380.0,
+          "actual": 28380.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4012EC-Hypnogram",
+          "reference": 30720.0,
+          "actual": 30720.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4021EH-Hypnogram",
+          "reference": 26910.0,
+          "actual": 26910.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4022EJ-Hypnogram",
+          "reference": 26520.0,
+          "actual": 26520.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4031EC-Hypnogram",
+          "reference": 24360.0,
+          "actual": 24360.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4032EP-Hypnogram",
+          "reference": 23250.0,
+          "actual": 23250.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4041EC-Hypnogram",
+          "reference": 31050.0,
+          "actual": 31050.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4042EC-Hypnogram",
+          "reference": 30450.0,
+          "actual": 30450.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4051EC-Hypnogram",
+          "reference": 13920.0,
+          "actual": 13920.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4052EC-Hypnogram",
+          "reference": 30720.0,
+          "actual": 30720.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4061EC-Hypnogram",
+          "reference": 21030.0,
+          "actual": 21030.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4062EC-Hypnogram",
+          "reference": 24690.0,
+          "actual": 24690.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4071EC-Hypnogram",
+          "reference": 25560.0,
+          "actual": 25560.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4072EH-Hypnogram",
+          "reference": 25980.0,
+          "actual": 25980.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4081EC-Hypnogram",
+          "reference": 24330.0,
+          "actual": 24330.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4082EP-Hypnogram",
+          "reference": 27300.0,
+          "actual": 27300.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4091EC-Hypnogram",
+          "reference": 29460.0,
+          "actual": 29460.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4092EC-Hypnogram",
+          "reference": 28950.0,
+          "actual": 28950.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4101EC-Hypnogram",
+          "reference": 28470.0,
+          "actual": 28470.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4102EC-Hypnogram",
+          "reference": 28440.0,
+          "actual": 28440.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4111EC-Hypnogram",
+          "reference": 24060.0,
+          "actual": 24060.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4112EC-Hypnogram",
+          "reference": 20280.0,
+          "actual": 20280.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4121EC-Hypnogram",
+          "reference": 26280.0,
+          "actual": 26280.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4122EV-Hypnogram",
+          "reference": 20610.0,
+          "actual": 20610.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4131EC-Hypnogram",
+          "reference": 26190.0,
+          "actual": 26190.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4141EU-Hypnogram",
+          "reference": 24510.0,
+          "actual": 24510.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4142EU-Hypnogram",
+          "reference": 23130.0,
+          "actual": 23130.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4151EC-Hypnogram",
+          "reference": 23400.0,
+          "actual": 23400.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4152EC-Hypnogram",
+          "reference": 28650.0,
+          "actual": 28650.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4161EC-Hypnogram",
+          "reference": 27840.0,
+          "actual": 27840.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4162EC-Hypnogram",
+          "reference": 24720.0,
+          "actual": 24720.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4171EU-Hypnogram",
+          "reference": 24780.0,
+          "actual": 24780.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4172EC-Hypnogram",
+          "reference": 32520.0,
+          "actual": 32520.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4181EC-Hypnogram",
+          "reference": 24780.0,
+          "actual": 24780.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4182EC-Hypnogram",
+          "reference": 23190.0,
+          "actual": 23190.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4191EP-Hypnogram",
+          "reference": 40410.0,
+          "actual": 40410.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4192EV-Hypnogram",
+          "reference": 26940.0,
+          "actual": 26940.0,
+          "dataset": "Sleep-EDF"
+        },
+        {
+          "label": "SC4201EC-Hypnogram",
+          "reference": 22770.0,
+          "actual": 22770.0,
+          "dataset": "Sleep-EDF"
+        }
+      ]
+    },
+    {
+      "key": "activity.steps",
+      "name": "Steps",
+      "unit": "count",
+      "kind": "Public data",
+      "datasets": ["LifeSnaps"],
+      "cases": 4777,
+      "participants": "71 LifeSnaps participants",
+      "max_error": 0.0,
+      "method": "Compare published daily step counts with service day totals. Missing records stay missing; duplicate delivery must not increase the total.",
+      "limit": "Published device values or verified beat annotations are inputs. Sensor measurement accuracy and predictive validity have not been benchmarked.",
+      "points": [
+        {
+          "label": "P01 / day 1",
+          "reference": 8833.0,
+          "actual": 8833.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 2",
+          "reference": 9727.0,
+          "actual": 9727.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 3",
+          "reference": 8253.0,
+          "actual": 8253.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 4",
+          "reference": 9015.0,
+          "actual": 9015.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 5",
+          "reference": 12949.0,
+          "actual": 12949.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 6",
+          "reference": 25526.0,
+          "actual": 25526.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 7",
+          "reference": 3796.0,
+          "actual": 3796.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 8",
+          "reference": 9245.0,
+          "actual": 9245.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 9",
+          "reference": 8422.0,
+          "actual": 8422.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 10",
+          "reference": 8284.0,
+          "actual": 8284.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 11",
+          "reference": 8560.0,
+          "actual": 8560.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 12",
+          "reference": 10899.0,
+          "actual": 10899.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 13",
+          "reference": 1402.0,
+          "actual": 1402.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 14",
+          "reference": 7595.0,
+          "actual": 7595.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 15",
+          "reference": 8378.0,
+          "actual": 8378.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 16",
+          "reference": 8872.0,
+          "actual": 8872.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 17",
+          "reference": 8114.0,
+          "actual": 8114.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 18",
+          "reference": 8792.0,
+          "actual": 8792.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 19",
+          "reference": 10215.0,
+          "actual": 10215.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 20",
+          "reference": 9308.0,
+          "actual": 9308.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 21",
+          "reference": 5381.0,
+          "actual": 5381.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 22",
+          "reference": 9705.0,
+          "actual": 9705.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 23",
+          "reference": 9619.0,
+          "actual": 9619.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 24",
+          "reference": 9653.0,
+          "actual": 9653.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 25",
+          "reference": 9321.0,
+          "actual": 9321.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 26",
+          "reference": 10999.0,
+          "actual": 10999.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 27",
+          "reference": 9842.0,
+          "actual": 9842.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 28",
+          "reference": 2455.0,
+          "actual": 2455.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 29",
+          "reference": 9606.0,
+          "actual": 9606.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 30",
+          "reference": 10545.0,
+          "actual": 10545.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 31",
+          "reference": 8550.0,
+          "actual": 8550.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 32",
+          "reference": 8063.0,
+          "actual": 8063.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 33",
+          "reference": 10200.0,
+          "actual": 10200.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 34",
+          "reference": 4816.0,
+          "actual": 4816.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 35",
+          "reference": 8762.0,
+          "actual": 8762.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 36",
+          "reference": 14393.0,
+          "actual": 14393.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 37",
+          "reference": 9896.0,
+          "actual": 9896.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 38",
+          "reference": 10316.0,
+          "actual": 10316.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 39",
+          "reference": 9184.0,
+          "actual": 9184.0,
+          "dataset": "LifeSnaps"
+        },
+        {
+          "label": "P01 / day 40",
+          "reference": 10203.0,
+          "actual": 10203.0,
+          "dataset": "LifeSnaps"
+        }
+      ]
+    },
+    {
+      "key": "heart.resting_rate",
+      "name": "Resting heart rate",
+      "unit": "bpm",
+      "kind": "Public data",
+      "datasets": ["Fantasia", "LifeSnaps"],
+      "cases": 4462,
+      "participants": "71 LifeSnaps participants; 40 Fantasia recordings",
+      "max_error": 1.4210854715202004e-14,
+      "method": "Compare published daily values with service aggregates. Fantasia uses verified NN intervals in complete five-minute windows; independently calculated reference values check both formulas and daily medians.",
+      "limit": "Published device values or verified beat annotations are inputs. Sensor measurement accuracy and predictive validity have not been benchmarked.",
+      "points": [
+        {
+          "label": "f1o01",
+          "reference": 59.451006824531916,
+          "actual": 59.451006824531916,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o02",
+          "reference": 56.27071298263362,
+          "actual": 56.27071298263362,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o03",
+          "reference": 59.80824418800651,
+          "actual": 59.80824418800651,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o04",
+          "reference": 51.860406595123095,
+          "actual": 51.860406595123095,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o05",
+          "reference": 55.13418040156532,
+          "actual": 55.13418040156531,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o06",
+          "reference": 51.31921331635405,
+          "actual": 51.31921331635405,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o07",
+          "reference": 59.004770847951285,
+          "actual": 59.004770847951285,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o08",
+          "reference": 69.94471723624056,
+          "actual": 69.94471723624058,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o09",
+          "reference": 40.460348810164916,
+          "actual": 40.460348810164916,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o10",
+          "reference": 68.81766018674438,
+          "actual": 68.81766018674438,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y01",
+          "reference": 71.93904025370807,
+          "actual": 71.93904025370807,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y02",
+          "reference": 58.67322062753118,
+          "actual": 58.67322062753118,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y03",
+          "reference": 62.876297061462175,
+          "actual": 62.87629706146218,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y04",
+          "reference": 46.35503636940925,
+          "actual": 46.35503636940925,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y05",
+          "reference": 57.349919537486684,
+          "actual": 57.349919537486684,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y06",
+          "reference": 59.1913075301116,
+          "actual": 59.1913075301116,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y07",
+          "reference": 50.210075765610014,
+          "actual": 50.210075765610014,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y08",
+          "reference": 60.571850341037376,
+          "actual": 60.571850341037376,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y09",
+          "reference": 66.61775950553061,
+          "actual": 66.61775950553061,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y10",
+          "reference": 72.92993650882546,
+          "actual": 72.92993650882546,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o01",
+          "reference": 60.639260118448895,
+          "actual": 60.6392601184489,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o02",
+          "reference": 54.30213091081287,
+          "actual": 54.30213091081287,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o03",
+          "reference": 55.74294554070646,
+          "actual": 55.74294554070646,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o04",
+          "reference": 58.22220978958383,
+          "actual": 58.22220978958383,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o05",
+          "reference": 71.13760536101,
+          "actual": 71.13760536101,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o06",
+          "reference": 44.80764556426277,
+          "actual": 44.80764556426277,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o07",
+          "reference": 50.78208995757675,
+          "actual": 50.78208995757675,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o08",
+          "reference": 58.49992706228556,
+          "actual": 58.49992706228556,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o09",
+          "reference": 52.45599513035378,
+          "actual": 52.45599513035378,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o10",
+          "reference": 74.36883795613551,
+          "actual": 74.36883795613551,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y01",
+          "reference": 69.21402375544436,
+          "actual": 69.21402375544436,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y02",
+          "reference": 56.8702694069008,
+          "actual": 56.8702694069008,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y03",
+          "reference": 58.1600961466174,
+          "actual": 58.1600961466174,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y04",
+          "reference": 73.3789558966352,
+          "actual": 73.3789558966352,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y05",
+          "reference": 77.93241523331805,
+          "actual": 77.93241523331805,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y06",
+          "reference": 58.51087235678931,
+          "actual": 58.51087235678931,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y07",
+          "reference": 55.99855777647635,
+          "actual": 55.99855777647635,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y08",
+          "reference": 61.61363031506259,
+          "actual": 61.613630315062586,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y09",
+          "reference": 71.8233816338017,
+          "actual": 71.82338163380169,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y10",
+          "reference": 59.782612893662076,
+          "actual": 59.782612893662076,
+          "dataset": "Fantasia"
+        }
+      ]
+    },
+    {
+      "key": "heart.hrv_sdnn",
+      "name": "HRV \u00b7 SDNN",
+      "unit": "ms",
+      "kind": "Public data",
+      "datasets": ["Fantasia"],
+      "cases": 40,
+      "participants": "40 Fantasia recordings",
+      "max_error": 2.842170943040401e-14,
+      "method": "Compare five-minute NN-interval sample standard deviations with NumPy (ddof=1), then check the service daily median.",
+      "limit": "Published device values or verified beat annotations are inputs. Sensor measurement accuracy and predictive validity have not been benchmarked.",
+      "points": [
+        {
+          "label": "f1o01",
+          "reference": 35.75939464237483,
+          "actual": 35.75939464237483,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o02",
+          "reference": 22.792256397418814,
+          "actual": 22.792256397418814,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o03",
+          "reference": 37.62795679673192,
+          "actual": 37.62795679673192,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o04",
+          "reference": 86.69306624908744,
+          "actual": 86.69306624908744,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o05",
+          "reference": 34.68871179046343,
+          "actual": 34.68871179046343,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o06",
+          "reference": 18.731714096781673,
+          "actual": 18.731714096781673,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o07",
+          "reference": 41.47612920748294,
+          "actual": 41.47612920748294,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o08",
+          "reference": 33.31682590969824,
+          "actual": 33.31682590969824,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o09",
+          "reference": 75.02831474408069,
+          "actual": 75.02831474408069,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o10",
+          "reference": 50.132554427637075,
+          "actual": 50.132554427637075,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y01",
+          "reference": 86.87552285642688,
+          "actual": 86.8755228564269,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y02",
+          "reference": 92.20258582631857,
+          "actual": 92.20258582631857,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y03",
+          "reference": 57.51262937750841,
+          "actual": 57.51262937750841,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y04",
+          "reference": 107.23972586572879,
+          "actual": 107.23972586572879,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y05",
+          "reference": 84.98841914935835,
+          "actual": 84.98841914935835,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y06",
+          "reference": 93.77253966717512,
+          "actual": 93.77253966717515,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y07",
+          "reference": 191.4788589674568,
+          "actual": 191.4788589674568,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y08",
+          "reference": 83.08314059235772,
+          "actual": 83.08314059235774,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y09",
+          "reference": 78.2664912372563,
+          "actual": 78.2664912372563,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y10",
+          "reference": 76.24855669440375,
+          "actual": 76.24855669440373,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o01",
+          "reference": 44.710254316895345,
+          "actual": 44.71025431689535,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o02",
+          "reference": 33.67034886268269,
+          "actual": 33.67034886268269,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o03",
+          "reference": 30.96967555650932,
+          "actual": 30.96967555650932,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o04",
+          "reference": 41.7362170602618,
+          "actual": 41.7362170602618,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o05",
+          "reference": 25.546745710389775,
+          "actual": 25.546745710389775,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o06",
+          "reference": 79.13856087702588,
+          "actual": 79.1385608770259,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o07",
+          "reference": 40.39699244511239,
+          "actual": 40.396992445112396,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o08",
+          "reference": 40.36598986259411,
+          "actual": 40.36598986259411,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o09",
+          "reference": 51.245827226786204,
+          "actual": 51.2458272267862,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o10",
+          "reference": 26.68206805907585,
+          "actual": 26.682068059075846,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y01",
+          "reference": 63.80396103459926,
+          "actual": 63.80396103459926,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y02",
+          "reference": 101.51899004725233,
+          "actual": 101.51899004725233,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y03",
+          "reference": 32.564889072041055,
+          "actual": 32.564889072041055,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y04",
+          "reference": 43.64332700094669,
+          "actual": 43.64332700094669,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y05",
+          "reference": 37.27528791784909,
+          "actual": 37.27528791784909,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y06",
+          "reference": 63.59304873419742,
+          "actual": 63.593048734197424,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y07",
+          "reference": 92.32525028028047,
+          "actual": 92.32525028028047,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y08",
+          "reference": 86.07128512268841,
+          "actual": 86.07128512268841,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y09",
+          "reference": 75.22194825623504,
+          "actual": 75.22194825623504,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y10",
+          "reference": 66.38302793185542,
+          "actual": 66.38302793185542,
+          "dataset": "Fantasia"
+        }
+      ]
+    },
+    {
+      "key": "heart.hrv_rmssd",
+      "name": "HRV \u00b7 RMSSD",
+      "unit": "ms",
+      "kind": "Public data",
+      "datasets": ["Fantasia", "LifeSnaps"],
+      "cases": 2515,
+      "participants": "71 LifeSnaps participants; 40 Fantasia recordings",
+      "max_error": 1.4210854715202004e-14,
+      "method": "Compare published daily values with service aggregates. Fantasia uses verified NN intervals in complete five-minute windows; independently calculated reference values check both formulas and daily medians.",
+      "limit": "Published device values or verified beat annotations are inputs. Sensor measurement accuracy and predictive validity have not been benchmarked.",
+      "points": [
+        {
+          "label": "f1o01",
+          "reference": 15.289754195835712,
+          "actual": 15.289754195835712,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o02",
+          "reference": 14.96333038404607,
+          "actual": 14.96333038404607,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o03",
+          "reference": 23.435609864034248,
+          "actual": 23.435609864034248,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o04",
+          "reference": 37.32403302636281,
+          "actual": 37.32403302636281,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o05",
+          "reference": 11.450039957815857,
+          "actual": 11.450039957815857,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o06",
+          "reference": 18.17053704432639,
+          "actual": 18.17053704432639,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o07",
+          "reference": 25.67129740232464,
+          "actual": 25.67129740232464,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o08",
+          "reference": 22.777054995387665,
+          "actual": 22.777054995387665,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o09",
+          "reference": 60.785139856257004,
+          "actual": 60.785139856257004,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1o10",
+          "reference": 20.211657190070408,
+          "actual": 20.211657190070408,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y01",
+          "reference": 93.71578714325685,
+          "actual": 93.71578714325685,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y02",
+          "reference": 68.99719564970988,
+          "actual": 68.99719564970988,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y03",
+          "reference": 34.40804731406162,
+          "actual": 34.40804731406162,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y04",
+          "reference": 104.71818586152133,
+          "actual": 104.71818586152133,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y05",
+          "reference": 52.36790344751653,
+          "actual": 52.36790344751653,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y06",
+          "reference": 53.27784285488813,
+          "actual": 53.27784285488813,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y07",
+          "reference": 136.60008395831568,
+          "actual": 136.60008395831568,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y08",
+          "reference": 51.83596732837016,
+          "actual": 51.83596732837016,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y09",
+          "reference": 40.36716938018905,
+          "actual": 40.36716938018905,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f1y10",
+          "reference": 61.1997341235668,
+          "actual": 61.1997341235668,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o01",
+          "reference": 31.71068538470223,
+          "actual": 31.71068538470223,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o02",
+          "reference": 29.862844366942184,
+          "actual": 29.862844366942184,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o03",
+          "reference": 27.743687158014364,
+          "actual": 27.743687158014364,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o04",
+          "reference": 32.14947359572579,
+          "actual": 32.14947359572579,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o05",
+          "reference": 12.203253786801069,
+          "actual": 12.203253786801069,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o06",
+          "reference": 44.61471424622965,
+          "actual": 44.61471424622965,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o07",
+          "reference": 25.27103084561451,
+          "actual": 25.27103084561451,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o08",
+          "reference": 28.098349442259245,
+          "actual": 28.098349442259245,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o09",
+          "reference": 22.304708023195463,
+          "actual": 22.304708023195463,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2o10",
+          "reference": 13.120762026755283,
+          "actual": 13.120762026755283,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y01",
+          "reference": 50.18651092636881,
+          "actual": 50.18651092636881,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y02",
+          "reference": 75.63519069873111,
+          "actual": 75.63519069873112,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y03",
+          "reference": 28.558169121444454,
+          "actual": 28.558169121444454,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y04",
+          "reference": 24.916564065600316,
+          "actual": 24.916564065600316,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y05",
+          "reference": 21.004408708297056,
+          "actual": 21.004408708297056,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y06",
+          "reference": 32.62368002341085,
+          "actual": 32.62368002341085,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y07",
+          "reference": 84.79962133492526,
+          "actual": 84.79962133492526,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y08",
+          "reference": 96.66443357722818,
+          "actual": 96.66443357722818,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y09",
+          "reference": 56.37696315370735,
+          "actual": 56.37696315370735,
+          "dataset": "Fantasia"
+        },
+        {
+          "label": "f2y10",
+          "reference": 50.613249220710394,
+          "actual": 50.613249220710394,
+          "dataset": "Fantasia"
+        }
+      ]
+    },
+    {
+      "key": "diary.energy",
+      "name": "Self-reported energy",
+      "unit": "ordinal_1_5",
+      "kind": "Synthetic contract test",
+      "datasets": ["Synthetic contract fixture"],
+      "cases": 7,
+      "participants": "No human participants",
+      "max_error": 0,
+      "method": "Round-trip known 1\u20135 fixture values and check ordinal aggregation. No mapping from another questionnaire is invented.",
+      "limit": "Self-reported energy has no objective target in this test. An exact round-trip is not a psychological or clinical accuracy score.",
+      "points": [
+        {
+          "label": "Case 1",
+          "reference": 1,
+          "actual": 1,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 2",
+          "reference": 2,
+          "actual": 2,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 3",
+          "reference": 3,
+          "actual": 3,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 4",
+          "reference": 4,
+          "actual": 4,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 5",
+          "reference": 5,
+          "actual": 5,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 6",
+          "reference": 2,
+          "actual": 2,
+          "dataset": "Synthetic contract fixture"
+        },
+        {
+          "label": "Case 7",
+          "reference": 4,
+          "actual": 4,
+          "dataset": "Synthetic contract fixture"
+        }
+      ]
+    },
+    {
+      "key": "diary.note",
+      "name": "Journal records",
+      "unit": "text",
+      "kind": "Synthetic contract test",
+      "datasets": ["Synthetic contract fixture"],
+      "cases": 7,
+      "participants": "No human participants",
+      "max_error": null,
+      "method": "Exact text round-trip through import and storage, including Unicode and markup-like characters. Diary notes remain outside numeric health comparisons.",
+      "limit": "No sentiment analysis, diagnosis, or interpretation model is evaluated.",
+      "points": []
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sleep-EDF Expanded 1.0.0",
+      "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "license": "ODC-By-1.0"
+    },
+    {
+      "name": "Fantasia 1.0.0",
+      "url": "https://physionet.org/content/fantasia/1.0.0/",
+      "license": "ODC-By-1.0"
+    },
+    {
+      "name": "LifeSnaps \u00b7 Zenodo 7229547",
+      "url": "https://doi.org/10.5281/zenodo.7229547",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "adapter_checks": 21,
+  "report_url": "https://github.com/lab-ambient/somafold/tree/main/research/multimetric",
+  "not_evaluated": [
+    "Blood pressure",
+    "Blood oxygen",
+    "Glucose",
+    "Nutrition",
+    "Menstrual health",
+    "Stress prediction",
+    "Disease detection"
+  ]
+}

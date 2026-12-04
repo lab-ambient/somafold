@@ -22,11 +22,21 @@ shutil.copyfile(web / "mark.svg", out / "assets/mark.svg")
 shutil.copyfile(web / "charts.js", out / "assets/charts.js")
 (out / "assets/style.css").write_text((web / "style.css").read_text().replace("/assets/", "./"))
 (out / "site-assets").mkdir(exist_ok=True)
-for name in ("site.css", "site.js", "config.json", "demo.css", "demo.js", "demo-data.json"):
+for name in (
+    "site.css",
+    "site.js",
+    "config.json",
+    "demo.css",
+    "demo.js",
+    "demo-data.json",
+    "validation.js",
+    "validation-data.json",
+):
     content = (
         (site / name).read_text().replace("/assets/", "../assets/").replace("/site-assets/", "./site-assets/")
     )
     (out / "site-assets" / name).write_text(content)
+shutil.copytree(site / "logos", out / "site-assets/logos", dirs_exist_ok=True)
 for name in ("index.html", "guide.html", "demo.html"):
     content = (
         (site / name).read_text().replace("/assets/", "./assets/").replace("/site-assets/", "./site-assets/")

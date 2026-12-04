@@ -1,0 +1,10 @@
+{
+  "dataset": "LifeSnaps",
+  "version": "Zenodo 7229547",
+  "url": "https://zenodo.org/records/7229547/files/rais_anonymized.zip",
+  "member": "rais_anonymized/csv_rais_anonymized/daily_fitbit_sema_df_unprocessed.csv",
+  "license": "CC-BY-4.0",
+  "zip_crc32": "0xc099bf5b",
+  "member_sha256": "82c84ee495be4b0ff636a8a44271ffb124e2358d9dd52012b529b897f3d54963",
+  "source": "https://doi.org/10.5281/zenodo.7229547"
+}

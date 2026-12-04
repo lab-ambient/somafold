@@ -67,7 +67,7 @@ uv run python tests/run_browser_smoke.py
 python3 scripts/export_site.py
 ```
 
-Browser acceptance requires Playwright and Chromium; set `PLAYWRIGHT_MODULE` and `CHROMIUM_PATH` when using an existing installation. Browser tests use disposable synthetic data; the separate research evaluation uses public Sleep-EDF annotations. Native build instructions live in [HealthKit](native/healthkit/README.md) and [Health Connect](native/health-connect/README.md).
+Browser acceptance requires Playwright and Chromium; set `PLAYWRIGHT_MODULE` and `CHROMIUM_PATH` when using an existing installation. Browser tests use disposable synthetic data; the separate research evaluations use public Sleep-EDF, Fantasia and LifeSnaps data. Native build instructions live in [HealthKit](native/healthkit/README.md) and [Health Connect](native/health-connect/README.md).
 
 - [Architecture](docs/architecture.md) · [API and protocol](docs/protocol.md)
 - [Verification](docs/verification.md) · [Operations](docs/operations.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
@@ -82,3 +82,7 @@ Apache-2.0. Bundled fonts have their own SIL Open Font Licenses. See [LICENSE](L
 Open `/demo` without an account to inspect real public Sleep-EDF expert annotations, try reversible corrections and follow the calculation. The [evaluation report](research/sleep-edf/README.md) covers 153 recordings, 78 participant IDs and 22,133 observations. This checks pipeline fidelity, not predictive accuracy or superiority to another product.
 
 For your own running service, `uv run python -m somafold.cli open` opens a single-use sign-in link. It expires in two minutes; the browser session lasts twelve hours and can be revoked by signing out. Keep the root token private. The first-run checklist guides source creation, preview and import.
+
+### Multi-metric evidence
+
+The homepage Validation section includes selectable metrics, reference-versus-service plots and opt-in case replay. The [multi-metric report](research/multimetric/README.md) covers steps, resting heart rate, SDNN and RMSSD using LifeSnaps daily records and Fantasia ECG beat annotations, plus explicitly synthetic energy and journal fixtures. It records 11,801 numerical comparisons, seven exact note round-trips and 21 adapter mapping checks. These measure data preservation and calculation agreement, not sensor or prediction accuracy. Unsupported health domains are listed explicitly. Official Apple Health and Health Connect icons identify optional compatibility layers, not partnerships.

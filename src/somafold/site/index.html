@@ -27,7 +27,7 @@
       <nav aria-label="Main">
         <a href="#how-it-works">How it works</a
         ><a href="#compatibility">Compatibility</a
-        ><a href="/guide">Documentation</a>
+        ><a href="#validation">Validation</a><a href="/guide">Documentation</a>
       </nav>
       <a class="header-action" href="/workspace"
         >Open workspace <span aria-hidden="true">↗</span></a
@@ -165,6 +165,96 @@
         </div>
         <p id="example-status" class="example-status" aria-live="polite"></p>
       </section>
+      <section id="validation" class="validation-section">
+        <div class="section-intro">
+          <h2>Evidence, tested<br />in the open.</h2>
+          <p>
+            Explore reproducible checks across sleep, activity, heart metrics
+            and self-reported records. These results measure data and
+            calculation agreement, not sensor or prediction accuracy.
+          </p>
+        </div>
+        <div id="validation-loading" role="status">
+          Loading the published evaluation…
+        </div>
+        <div id="validation-content" hidden>
+          <div
+            id="validation-tabs"
+            role="group"
+            aria-label="Evaluation metric"
+          ></div>
+          <div class="validation-body">
+            <div class="validation-plot">
+              <div class="chart-caption">
+                <span id="validation-plot-label"></span
+                ><span>Reference vs. service</span>
+              </div>
+              <svg
+                id="validation-chart"
+                role="group"
+                aria-label="Evaluation cases"
+              ></svg>
+              <div class="validation-playback">
+                <button id="validation-play" type="button" aria-pressed="false">
+                  Replay cases</button
+                ><label
+                  >Case<input
+                    id="validation-case"
+                    type="range"
+                    min="0"
+                    value="0"
+                    step="1" /></label
+                ><span id="validation-position"></span>
+              </div>
+              <p class="help" id="validation-sample"></p>
+            </div>
+            <div class="validation-reading">
+              <h3 id="validation-name"></h3>
+              <p id="validation-kind"></p>
+              <dl>
+                <div>
+                  <dt>Evaluated comparisons</dt>
+                  <dd id="validation-count"></dd>
+                </div>
+                <div>
+                  <dt>Maximum absolute error</dt>
+                  <dd id="validation-error"></dd>
+                </div>
+                <div>
+                  <dt>Source population</dt>
+                  <dd id="validation-population"></dd>
+                </div>
+              </dl>
+              <div class="validation-selected" aria-live="polite">
+                <strong id="validation-record"></strong
+                ><span id="validation-values"></span>
+              </div>
+              <p id="validation-method"></p>
+              <p id="validation-limit" class="validation-limit"></p>
+            </div>
+          </div>
+          <details class="validation-methods">
+            <summary>Sources, licenses and what remains untested</summary>
+            <ul id="validation-sources"></ul>
+            <p>
+              Each participant is processed independently. Missing records stay
+              missing. The replay uses the first 40 cases in report order;
+              summary errors cover every evaluated case. All calculations run in
+              disposable services.
+            </p>
+            <p>
+              Blood pressure, blood oxygen, glucose, nutrition, menstrual
+              health, stress prediction and disease detection are not supported
+              or validated by this release. No clinical accuracy percentage is
+              claimed.
+            </p>
+            <a
+              href="https://github.com/lab-ambient/somafold/tree/main/research/multimetric"
+              >Read the methods and reproduce the run →</a
+            >
+          </details>
+        </div>
+      </section>
       <section class="editorial-section" id="how-it-works">
         <div class="section-intro">
           <h2>A clearer relationship<br />with your records.</h2>
@@ -210,6 +300,65 @@
             the edge of the system.
           </p>
         </div>
+        <div class="compatibility-gallery">
+          <div class="compatibility-provider">
+            <img
+              src="/site-assets/logos/apple-health.png"
+              alt="Apple Health"
+              width="48"
+              height="48"
+            />
+            <div>
+              <strong>Apple Health</strong>
+              <p>HealthKit bridge · XML export</p>
+            </div>
+          </div>
+          <div class="compatibility-provider">
+            <img
+              src="/site-assets/logos/health-connect.png"
+              alt="Health Connect"
+              width="48"
+              height="48"
+            />
+            <div>
+              <strong>Health Connect</strong>
+              <p>Android bridge · record mapping</p>
+            </div>
+          </div>
+          <div class="compatibility-provider">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M12 5h17l8 8v30H12zM29 5v10h8M20 23l-4 5 4 5m9-10 4 5-4 5"
+              />
+            </svg>
+            <div>
+              <strong>JSON &amp; CSV</strong>
+              <p>Open formats · your own devices</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="compatibility-controls"
+          role="group"
+          aria-label="Inspect adapter support"
+        >
+          <button data-provider="apple" aria-pressed="true">
+            Apple Health support</button
+          ><button data-provider="android" aria-pressed="false">
+            Health Connect support</button
+          ><button data-provider="files" aria-pressed="false">
+            File support
+          </button>
+        </div>
+        <p
+          id="compatibility-detail"
+          class="compatibility-detail"
+          aria-live="polite"
+        >
+          Steps, resting heart rate, SDNN and sleep records. Native HealthKit
+          sync requires a signed host app and consent; Apple Health XML supports
+          file import.
+        </p>
         <div class="adapter-table">
           <div class="adapter-row">
             <strong>Your own devices</strong
@@ -328,7 +477,8 @@
       <p>Health, with a paper trail.</p>
       <div>
         <a href="/guide#privacy">Privacy &amp; boundaries</a
-        ><a href="/guide#license">License</a><a href="/guide">Documentation</a>
+        ><a href="/guide#license">License</a><a href="#validation">Validation</a
+        ><a href="/guide">Documentation</a>
       </div>
       <small>A personal health evidence tool. Not a medical device.</small>
     </footer>

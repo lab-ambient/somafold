@@ -13,3 +13,11 @@ No pretrained model weights or private user health records are included.
 
 Instrument Serif and Manrope are bundled under the SIL Open Font License.
 Their copyright and license texts are in src/somafold/web/fonts/.
+
+The validation report includes derived values from Fantasia 1.0.0 (ODC-By 1.0)
+and LifeSnaps, Zenodo record 7229547 (CC BY 4.0). Source authors, methods,
+licenses and modifications are documented in research/multimetric/README.md.
+Contains information from Fantasia, made available under ODC-By.
+Apple Health and Health Connect compatibility logos retain their respective
+artwork licenses and trademarks; see src/somafold/site/logos/README.md.
+These datasets and third-party marks are not relicensed as Apache-2.0 code.

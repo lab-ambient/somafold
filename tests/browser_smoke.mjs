@@ -1,3 +1,4 @@
+import { checkValidation } from "./validation_smoke.mjs";
 // Optional browser acceptance test. Run only against a disposable test database.
 import { createRequire } from "node:module";
 import { mkdir } from "node:fs/promises";
@@ -20,6 +21,7 @@ try {
   const output = process.env.SOMAFOLD_TEST_SCREENSHOT_DIR || "docs/screenshots";
   await mkdir(output, { recursive: true });
   await page.goto(base);
+  await checkValidation(page, output);
   await page.locator('[data-alignment="separate"]').click();
   await page.waitForFunction(() =>
     document

@@ -1,3 +1,4 @@
+import "./validation.js";
 import { evidenceChart } from "/assets/charts.js";
 const values = [7, 7.5, 7.3, 7.8, 7.1, 7.6, 7.4],
   days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
