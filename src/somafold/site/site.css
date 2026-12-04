@@ -1219,7 +1219,7 @@ body.site-body main {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-.validation-reading h3 {
+.validation-reading h2 {
   font-size: 26px;
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -1363,7 +1363,7 @@ body.site-body main {
   #validation-tabs button {
     padding: 9px 11px;
   }
-  .validation-reading h3 {
+  .validation-reading h2 {
     font-size: 24px;
   }
 }
@@ -1375,4 +1375,172 @@ body.site-body main {
 
 .site-header nav {
   flex-wrap: wrap;
+}
+/* Public overview and focused detail pages share one navigation system. */
+.site-header nav {
+  gap: 22px;
+}
+.site-header nav a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+.hero-integrations.compatibility-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  margin: 26px 0 8px;
+  border: 0;
+}
+.hero-integrations .compatibility-provider {
+  gap: 9px;
+}
+.hero-integrations .compatibility-provider img,
+.hero-integrations .compatibility-provider svg {
+  width: 32px;
+  height: 32px;
+}
+.hero-integrations .compatibility-provider strong {
+  font-size: 12px;
+}
+.integration-link {
+  display: inline-block;
+  font-size: 12px;
+  margin-bottom: 25px;
+  color: var(--muted);
+}
+.proof-overview {
+  padding: 38px 0 40px;
+  border-block: 1px solid var(--line);
+}
+.proof-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+}
+.proof-heading h2 {
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.proof-numbers {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 48px;
+  margin: 32px 0 22px;
+}
+.proof-numbers dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.proof-numbers dd {
+  font-size: clamp(44px, 5vw, 68px);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+.proof-numbers .proof-description {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0;
+  color: var(--muted);
+  max-width: 35ch;
+}
+.proof-boundary {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.detail-page .section-intro h1 {
+  font-size: clamp(38px, 4.8vw, 64px);
+  font-weight: 500;
+  line-height: 1.13;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.detail-page > .validation-section,
+.detail-page > .compatibility-section {
+  border-top: 0;
+  padding-top: 60px;
+}
+.validation-reading dl > div:nth-child(-n + 2) {
+  align-items: center;
+}
+.validation-reading dl > div:nth-child(-n + 2) dd {
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+.page-next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 34px 0 52px;
+  border-top: 1px solid var(--line);
+}
+.page-next p {
+  font-size: 16px;
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .site-header nav {
+    gap: 12px 20px;
+  }
+  .hero-integrations.compatibility-gallery {
+    gap: 14px;
+  }
+  .hero-integrations .compatibility-provider strong {
+    font-size: 11px;
+  }
+  .proof-heading,
+  .page-next {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .proof-numbers {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .proof-numbers > div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 18px;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .proof-numbers > div:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  .proof-numbers dt {
+    max-width: 15ch;
+  }
+  .proof-numbers dd {
+    margin: 0;
+    font-size: 44px;
+  }
+  .proof-numbers .proof-description {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    font-size: 13px;
+    max-width: none;
+  }
+  .detail-page > .validation-section,
+  .detail-page > .compatibility-section {
+    padding-top: 40px;
+  }
+  .validation-reading dl > div:nth-child(-n + 2) dd {
+    font-size: 24px;
+  }
+}
+.validation-reading dd {
+  overflow-wrap: anywhere;
 }

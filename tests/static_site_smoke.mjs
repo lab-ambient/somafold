@@ -33,6 +33,7 @@ try {
   page.on("pageerror", (e) => failures.push(e.message));
   await page.goto("http://127.0.0.1:18767/site/");
   await checkValidation(page);
+  await page.goto("http://127.0.0.1:18767/site/validation.html");
   await page.locator("[data-mode=missing]").click();
   await page.waitForFunction(
     () => document.querySelector("#example-days").textContent === "6 of 7",

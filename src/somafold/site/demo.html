@@ -11,15 +11,22 @@
   </head>
   <body>
     <a class="skip-link" href="#demo-main">Skip to content</a>
+    <!-- site-header:start -->
     <header class="site-header">
       <a class="wordmark" href="/"
-        ><img src="/assets/mark.svg" width="30" height="30" alt="" />Somafold</a
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" />Somafold</a
       >
-      <nav aria-label="Demo">
-        <a href="/guide">Setup guide</a
-        ><a href="/workspace">Open your workspace</a>
+      <nav aria-label="Main">
+        <a href="/">Overview</a><a href="/validation">Validation</a
+        ><a href="/compatibility">Compatibility</a
+        ><a href="/demo" aria-current="page">Demo</a
+        ><a href="/guide">Documentation</a>
       </nav>
+      <a class="header-action" href="/workspace"
+        >Open workspace <span aria-hidden="true">↗</span></a
+      >
     </header>
+    <!-- site-header:end -->
     <main id="demo-main" class="demo-main">
       <header class="demo-intro">
         <div>
@@ -167,6 +174,7 @@
         </section>
       </div>
     </main>
+    <!-- site-footer:start -->
     <footer class="site-footer">
       <a class="wordmark brand-signature" href="/" aria-label="Somafold home"
         ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
@@ -176,10 +184,13 @@
       <p>Health, with a paper trail.</p>
       <div>
         <a href="/guide#privacy">Privacy &amp; boundaries</a
-        ><a href="/guide#license">License</a><a href="/guide">Documentation</a>
+        ><a href="/guide#license">License</a><a href="/validation">Validation</a
+        ><a href="/compatibility">Compatibility</a
+        ><a href="/guide">Documentation</a>
       </div>
       <small>A personal health evidence tool. Not a medical device.</small>
     </footer>
+    <!-- site-footer:end -->
     <script type="module" src="/site-assets/demo.js"></script>
   </body>
 </html>

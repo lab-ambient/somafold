@@ -6,8 +6,8 @@ User-pinned reference: the live Kerneloom website at https://lab-ambient.github.
 ## Direction contract
 THESIS: Make independent health evidence feel like a precise, approachable tool in the same family as Kerneloom.
 OWN-WORLD: Porcelain #f8f8f5, graphite #222a30, slate #43596b, Manrope throughout, fine rules, small control radii, and unboxed line geometry. Somafold owns an S-shaped folded-line mark rather than Kerneloom's woven grid.
-STORY: Understand the product, explore how separate sources enter a shared observation format, inspect a labeled synthetic evidence example, then open the workspace.
-FIRST VIEWPORT: Quiet 96px header; two-column hero with a 64–70px sans headline and actions on the left, interactive source-alignment linework on the right. No invented health measurements in the hero.
+STORY: Understand the product and compatible inputs in the first viewport; inspect prominent, qualified evidence counts next. Dedicated Validation and Compatibility pages hold full details. Demo and Documentation remain separate destinations, connected by shared navigation and footer.
+FIRST VIEWPORT: Quiet 96px header; two-column hero with a 64–70px sans headline and compatible-platform marks and actions on the left, interactive source-alignment linework on the right. No invented health measurements in the hero.
 FORM: User-pinned Kerneloom visual family. No random direction seed is used for this redesign.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 

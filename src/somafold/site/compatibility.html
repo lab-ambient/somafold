@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An independent health evidence service. Connect records, understand personal patterns, and keep control of your data."
+    />
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta property="og:title" content="Somafold — Health, in context." />
+    <meta
+      property="og:description"
+      content="Your records, connected. Your patterns, explained. Your data, still yours."
+    />
+    <title>Compatible inputs · Somafold</title>
+    <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link rel="stylesheet" href="/site-assets/site.css" />
+  </head>
+  <body class="site-body">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <!-- site-header:start -->
+    <header class="site-header">
+      <a class="wordmark" href="/"
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" />Somafold</a
+      >
+      <nav aria-label="Main">
+        <a href="/">Overview</a><a href="/validation">Validation</a
+        ><a href="/compatibility" aria-current="page">Compatibility</a
+        ><a href="/demo">Demo</a><a href="/guide">Documentation</a>
+      </nav>
+      <a class="header-action" href="/workspace"
+        >Open workspace <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <!-- site-header:end -->
+    <main id="content" class="detail-page">
+      <section class="compatibility-section" id="compatibility">
+        <div class="section-intro">
+          <h1>Independent.<br />Not disconnected.</h1>
+          <p>
+            One observation contract, multiple ways in. Compatibility belongs at
+            the edge of the system.
+          </p>
+        </div>
+        <div class="compatibility-gallery">
+          <div class="compatibility-provider">
+            <img
+              src="/site-assets/logos/apple-health.png"
+              alt="Apple Health"
+              width="48"
+              height="48"
+            />
+            <div>
+              <strong>Apple Health</strong>
+              <p>HealthKit bridge · XML export</p>
+            </div>
+          </div>
+          <div class="compatibility-provider">
+            <img
+              src="/site-assets/logos/health-connect.png"
+              alt="Health Connect"
+              width="48"
+              height="48"
+            />
+            <div>
+              <strong>Health Connect</strong>
+              <p>Android bridge · record mapping</p>
+            </div>
+          </div>
+          <div class="compatibility-provider">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M12 5h17l8 8v30H12zM29 5v10h8M20 23l-4 5 4 5m9-10 4 5-4 5"
+              />
+            </svg>
+            <div>
+              <strong>JSON &amp; CSV</strong>
+              <p>Open formats · your own devices</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="compatibility-controls"
+          role="group"
+          aria-label="Inspect adapter support"
+        >
+          <button data-provider="apple" aria-pressed="true">
+            Apple Health support</button
+          ><button data-provider="android" aria-pressed="false">
+            Health Connect support</button
+          ><button data-provider="files" aria-pressed="false">
+            File support
+          </button>
+        </div>
+        <p
+          id="compatibility-detail"
+          class="compatibility-detail"
+          aria-live="polite"
+        >
+          Steps, resting heart rate, SDNN and sleep records. Native HealthKit
+          sync requires a signed host app and consent; Apple Health XML supports
+          file import.
+        </p>
+        <div class="adapter-table">
+          <div class="adapter-row">
+            <strong>Your own devices</strong
+            ><span>JSON · scoped tokens · durable sync</span
+            ><span class="adapter-state">Protocol + client example</span>
+          </div>
+          <div class="adapter-row">
+            <strong>JSON & CSV</strong
+            ><span>Validate, preview, then import</span
+            ><span class="adapter-state">File adapters</span>
+          </div>
+          <div class="adapter-row">
+            <strong>Apple Health export</strong
+            ><span>Supported records from export.xml</span
+            ><span class="adapter-state">XML adapter</span>
+          </div>
+          <div class="adapter-row">
+            <strong>HealthKit</strong
+            ><span>Optional Swift authorization and sync bridge</span
+            ><span class="adapter-state">Native setup required</span>
+          </div>
+          <div class="adapter-row">
+            <strong>Health Connect</strong
+            ><span>Optional Android bridge and record mapper</span
+            ><span class="adapter-state">Native setup required</span>
+          </div>
+        </div>
+        <p class="compat-note">
+          Native bridges need your app's permissions and device validation.
+          Unsupported records are reported, never silently reinterpreted. No
+          wearable partnership is implied.
+        </p>
+        <a class="text-link" href="/guide#compatibility"
+          >Read the compatibility and validation matrix →</a
+        >
+      </section>
+      <section class="architecture-section">
+        <div>
+          <h2>Build on a core<br />that stays yours.</h2>
+          <p>
+            Storage, analysis, explanations and clients have explicit
+            boundaries. Replace a component without making a health platform the
+            foundation of your product.
+          </p>
+          <a class="text-link" href="/guide#architecture"
+            >Explore the architecture →</a
+          >
+        </div>
+        <div
+          class="architecture-map"
+          aria-label="Adapters feed a standalone evidence service; the workspace and optional personal product use its HTTP API."
+        >
+          <div class="map-inputs">
+            <span>Device</span><span>File</span><span>Platform</span>
+          </div>
+          <svg class="map-connector" viewBox="0 0 300 36" aria-hidden="true">
+            <path
+              d="M55 0v12h95m95-12v12h-95V32m-5-5 5 5 5-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.3"
+            />
+          </svg>
+          <div class="map-core">
+            <img src="/assets/mark.svg" alt="" width="30" height="30" /><strong
+              >Somafold core</strong
+            ><span class="core-stages"
+              ><span>Observations</span><span>Evidence</span
+              ><span>Corrections</span></span
+            >
+          </div>
+          <svg class="map-connector" viewBox="0 0 300 36" aria-hidden="true">
+            <path
+              d="M55 0v12h95m95-12v12h-95V32m-5-5 5 5 5-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.3"
+            />
+          </svg>
+          <div class="map-inputs">
+            <span>Web workspace</span><span>Your product</span>
+          </div>
+          <p>HTTP at the boundary. Your data in your service.</p>
+        </div>
+      </section>
+      <div class="page-next">
+        <p>See how imported records are checked.</p>
+        <a class="text-link" href="/validation">Explore the evaluation →</a>
+      </div>
+    </main>
+    <!-- site-footer:start -->
+    <footer class="site-footer">
+      <a class="wordmark brand-signature" href="/" aria-label="Somafold home"
+        ><img src="/assets/mark.svg" alt="" width="32" height="32" /><span
+          >Somafold</span
+        ></a
+      >
+      <p>Health, with a paper trail.</p>
+      <div>
+        <a href="/guide#privacy">Privacy &amp; boundaries</a
+        ><a href="/guide#license">License</a><a href="/validation">Validation</a
+        ><a href="/compatibility">Compatibility</a
+        ><a href="/guide">Documentation</a>
+      </div>
+      <small>A personal health evidence tool. Not a medical device.</small>
+    </footer>
+    <!-- site-footer:end -->
+    <script type="module" src="/site-assets/site.js"></script>
+  </body>
+</html>

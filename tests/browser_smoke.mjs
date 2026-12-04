@@ -22,6 +22,7 @@ try {
   await mkdir(output, { recursive: true });
   await page.goto(base);
   await checkValidation(page, output);
+  await page.goto(base);
   await page.locator('[data-alignment="separate"]').click();
   await page.waitForFunction(() =>
     document
@@ -35,6 +36,7 @@ try {
         .querySelector('[data-alignment="aligned"]')
         .getAttribute("aria-pressed") === "true",
   );
+  await page.goto(base + "/validation");
   await page.locator('[data-mode="missing"]').click();
   await page.waitForFunction(
     () => document.querySelector("#example-days").textContent === "6 of 7",
@@ -59,6 +61,7 @@ try {
     document.querySelector("#example-status").textContent.includes("6.2"),
   );
   await page.locator('[data-mode="complete"]').click();
+  await page.goto(base);
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({
     path: `${output}/website-desktop.png`,
@@ -74,7 +77,7 @@ try {
     path: `${output}/website-mobile.png`,
     fullPage: false,
   });
-  await page.locator("#evidence").scrollIntoViewIfNeeded();
+  await page.locator(".proof-overview").scrollIntoViewIfNeeded();
   await page.screenshot({
     path: `${output}/website-mobile-evidence.png`,
     fullPage: false,
@@ -85,7 +88,13 @@ try {
     throw new Error("Website overflows");
   await page.setViewportSize({ width: 1440, height: 1050 });
   const brandStyles = [];
-  for (const route of ["/", "/guide", "/demo"]) {
+  for (const route of [
+    "/",
+    "/validation",
+    "/compatibility",
+    "/guide",
+    "/demo",
+  ]) {
     await page.goto(base + route);
     await page.locator(".site-footer").scrollIntoViewIfNeeded();
     brandStyles.push(

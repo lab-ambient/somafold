@@ -35,15 +35,21 @@ for name in (
     content = (
         (site / name).read_text().replace("/assets/", "../assets/").replace("/site-assets/", "./site-assets/")
     )
+    if name == "site.js":
+        content = content.replace('"/compatibility"', '"./compatibility.html"').replace(
+            '"/validation#evidence"', '"./validation.html#evidence"'
+        )
     (out / "site-assets" / name).write_text(content)
 shutil.copytree(site / "logos", out / "site-assets/logos", dirs_exist_ok=True)
-for name in ("index.html", "guide.html", "demo.html"):
+for name in ("index.html", "guide.html", "demo.html", "validation.html", "compatibility.html"):
     content = (
         (site / name).read_text().replace("/assets/", "./assets/").replace("/site-assets/", "./site-assets/")
     )
     content = (
         content.replace('href="/workspace"', f'href="{args.app_url}"')
         .replace('href="/guide', 'href="./guide.html')
+        .replace('href="/validation', 'href="./validation.html')
+        .replace('href="/compatibility', 'href="./compatibility.html')
         .replace('href="/demo"', 'href="./demo.html"')
         .replace('href="/"', 'href="./index.html"')
     )

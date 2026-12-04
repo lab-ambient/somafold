@@ -85,4 +85,10 @@ For your own running service, `uv run python -m somafold.cli open` opens a singl
 
 ### Multi-metric evidence
 
-The homepage Validation section includes selectable metrics, reference-versus-service plots and opt-in case replay. The [multi-metric report](research/multimetric/README.md) covers steps, resting heart rate, SDNN and RMSSD using LifeSnaps daily records and Fantasia ECG beat annotations, plus explicitly synthetic energy and journal fixtures. It records 11,801 numerical comparisons, seven exact note round-trips and 21 adapter mapping checks. These measure data preservation and calculation agreement, not sensor or prediction accuracy. Unsupported health domains are listed explicitly. Official Apple Health and Health Connect icons identify optional compatibility layers, not partnerships.
+The dedicated `/validation` page includes selectable metrics, reference-versus-service plots and opt-in case replay. The [multi-metric report](research/multimetric/README.md) covers steps, resting heart rate, SDNN and RMSSD using LifeSnaps daily records and Fantasia ECG beat annotations, plus explicitly synthetic energy and journal fixtures. It records 11,801 numerical comparisons, seven exact note round-trips and 21 adapter mapping checks. These measure data preservation and calculation agreement, not sensor or prediction accuracy. Unsupported health domains are listed explicitly. Official Apple Health and Health Connect icons identify optional compatibility layers, not partnerships.
+
+### Public pages
+
+The overview (`/`) leads with compatible inputs and a concise evidence summary. `/validation` contains the full multi-metric evaluation and synthetic correction example; `/compatibility` contains platform support and the independent-service architecture. `/demo` is the public research walkthrough and `/guide` contains setup documentation. All five pages share navigation, current-page state and the same footer.
+
+To edit shared navigation or the footer, change `src/somafold/site/partials/`, run `uv run python scripts/sync_site_chrome.py`, then format the HTML. The static exporter preserves all five pages and links under a repository subpath.

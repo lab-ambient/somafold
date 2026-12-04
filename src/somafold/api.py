@@ -546,6 +546,14 @@ def create_app(service, admin_tokens: dict[str, str]):
     def demo():
         return FileResponse(site / "demo.html")
 
+    @app.get("/validation", include_in_schema=False)
+    def validation():
+        return FileResponse(site / "validation.html")
+
+    @app.get("/compatibility", include_in_schema=False)
+    def compatibility():
+        return FileResponse(site / "compatibility.html")
+
     @app.get("/guide", include_in_schema=False)
     def guide():
         return FileResponse(site / "guide.html")

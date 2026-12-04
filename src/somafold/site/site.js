@@ -44,7 +44,7 @@ function render(mode) {
 document
   .querySelectorAll("[data-mode]")
   .forEach((b) => b.addEventListener("click", () => render(b.dataset.mode)));
-render("complete");
+if (document.getElementById("example-chart")) render("complete");
 fetch("/site-assets/config.json")
   .then((r) => r.json())
   .then((config) => {
@@ -53,15 +53,17 @@ fetch("/site-assets/config.json")
       /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(config.repository_url)
     ) {
       const link = document.getElementById("repository-link");
+      if (!link) return;
       link.href = config.repository_url;
       link.textContent = "View on GitHub ↗";
     }
   })
   .catch(() => {});
 
-window.addEventListener("resize", () =>
-  render(document.querySelector("[data-mode][aria-pressed=true]").dataset.mode),
-);
+window.addEventListener("resize", () => {
+  const selected = document.querySelector("[data-mode][aria-pressed=true]");
+  if (selected) render(selected.dataset.mode);
+});
 
 // A conceptual source-alignment diagram, never a simulated health measurement.
 const strandGroup = document.getElementById("source-strands");
@@ -151,4 +153,14 @@ if (strandGroup) {
       alignmentFrame = requestAnimationFrame(tick);
     }),
   );
+}
+
+// Preserve links shared before detailed sections became pages.
+if (document.querySelector(".proof-overview")) {
+  const oldRoutes = {
+    "#compatibility": "/compatibility",
+    "#evidence": "/validation#evidence",
+  };
+  const destination = oldRoutes[location.hash];
+  if (destination) location.replace(destination);
 }
