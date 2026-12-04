@@ -8,10 +8,12 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("--output", type=Path, default=ROOT / "dist/site")
-parser.add_argument("--app-url", default="http://127.0.0.1:8765/workspace")
+parser.add_argument("--app-url", default="./guide.html")
 args = parser.parse_args()
-if urlparse(args.app_url).scheme not in {"http", "https"} or any(c in args.app_url for c in '"<>'):
-    parser.error("app-url must be an HTTP(S) URL")
+if (args.app_url != "./guide.html" and urlparse(args.app_url).scheme not in {"http", "https"}) or any(
+    c in args.app_url for c in '"<>'
+):
+    parser.error("app-url must be an HTTP(S) URL or ./guide.html")
 out = args.output
 out.mkdir(parents=True, exist_ok=True)
 site = ROOT / "src/somafold/site"
@@ -53,6 +55,9 @@ for name in ("index.html", "guide.html", "demo.html", "validation.html", "compat
         .replace('href="/demo"', 'href="./demo.html"')
         .replace('href="/"', 'href="./index.html"')
     )
+    if args.app_url == "./guide.html":
+        content = content.replace("Open workspace", "Get started")
+        content = content.replace("Start with your own records", "Set up your workspace")
     (out / name).write_text(content)
 (out / ".nojekyll").touch()
 print(f"Public site exported to {out}; workspace target: {args.app_url}")

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-label="Somafold: your health, on your terms" font-family="Arial, Helvetica, sans-serif">
+<rect width="1440" height="430" rx="16" fill="#f8f8f5"/>
+<text x="60" y="170" font-size="90" letter-spacing="-3" fill="#222a30">Somafold</text>
+<text x="60" y="234" font-size="28" fill="#43596b">Your health. On your terms.</text>
+<text x="60" y="282" font-size="19" fill="#616b73">Connected records. Personal insights. Independent by design.</text>
+<path d="M60 342H1380" stroke="#d8dde0"/>
+<text x="60" y="391" font-size="16" fill="#43596b">Connect your sources</text><text x="510" y="391" font-size="16" fill="#43596b">Understand your patterns</text><text x="1050" y="391" font-size="16" fill="#43596b">Keep control of your data</text>
+<g transform="translate(1030 65) scale(6)" fill="none" stroke="#43596b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M29 5H17C3 5 3 18 17 20L23 21C32 22.5 32 30 23 30H11"/><path d="M29 10H17C9 10 9 14 18 15.5L24 16.5C39 19 38 35 23 35H11"/></g></svg>

@@ -1,11 +1,18 @@
 name: Publish public website
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/somafold/site/**'
+      - 'src/somafold/web/**'
+      - 'scripts/export_site.py'
+      - '.github/workflows/pages.yaml'
   workflow_dispatch:
     inputs:
       app_url:
-        description: 'Your deployed workspace URL (localhost for self-hosting documentation)'
-        default: 'http://127.0.0.1:8765/workspace'
-        required: true
+        description: 'Optional deployed workspace URL; leave blank to link to the setup guide'
+        default: ''
+        required: false
 permissions:
   contents: read
   pages: write
@@ -26,7 +33,7 @@ jobs:
           python-version: '3.12'
       - run: python scripts/export_site.py --app-url "$SITE_APP_URL"
         env:
-          SITE_APP_URL: ${{ inputs.app_url }}
+          SITE_APP_URL: ${{ inputs.app_url || vars.SOMAFOLD_PUBLIC_APP_URL || './guide.html' }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
