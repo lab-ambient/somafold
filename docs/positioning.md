@@ -51,3 +51,9 @@ Describe implemented capabilities as implemented, repository measurements as sco
 ## Next validation priority
 
 Observe consented real-record use over several weeks: import friction, repeat visits, useful corrections and comparisons that users could not conveniently make before.
+
+## New workflow experiment
+
+36/36 controlled corrections invalidated the old summary, preserved the original observation and produced the independently expected daily values and recent median after the worker ran. All 36 stale-revision writes were rejected; all nine repeated imports inserted zero additional records.
+
+Synthetic engineering cases. [Protocol and complete outcomes](positioning-experiment.md). External adoption and time-saving claims still need external validation.

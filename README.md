@@ -20,6 +20,12 @@ a Somafold account or an external AI provider; source platforms may require thei
 [Explore the website](https://lab-ambient.github.io/somafold/) · [Try the demo](https://lab-ambient.github.io/somafold/demo.html) ·
 [Documentation](docs/README.md) · [Compatibility](docs/adapters.md) · [FAQ](docs/faq.md)
 
+## Workflow experiment
+
+36/36 controlled corrections invalidated the old summary, preserved the original observation and produced the independently expected daily values and recent median after the worker ran. All 36 stale-revision writes were rejected; all nine repeated imports inserted zero additional records.
+
+Synthetic engineering cases; no user-adoption or general superiority claim. [Protocol, all outcomes and reproduction](docs/positioning-experiment.md).
+
 ## Who this is for
 
 People comfortable self-hosting who want to inspect and correct their own health records, and developers building on a versioned observation API.

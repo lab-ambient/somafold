@@ -46,6 +46,12 @@
             calculation agreement, not sensor or prediction accuracy.
           </p>
         </div>
+        <section class="proof-overview" aria-labelledby="correction-audit-title">
+          <h2 id="correction-audit-title">A correction should change the record, not erase its history.</h2>
+          <p>36/36 controlled corrections invalidated the old summary, preserved the original observation and produced the independently expected daily values and recent median after the worker ran. All 36 stale-revision writes were rejected; all nine repeated imports inserted zero additional records.</p>
+          <p>Nine synthetic 28-day histories, three metrics and three seeds. This checks correction propagation and calculation agreement, not sensor accuracy, clinical outcomes or user retention.</p>
+          <p><a href="https://github.com/lab-ambient/somafold/blob/main/docs/positioning-experiment.md">Inspect the frozen protocol, all outcomes and reproduction ↗</a></p>
+        </section>
         <div id="validation-loading" role="status">
           Loading the published evaluation…
         </div>

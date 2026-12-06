@@ -29,3 +29,5 @@
 [Contributing](../CONTRIBUTING.md) · [Support](../SUPPORT.md) · [Security](../SECURITY.md) · [License](../LICENSE)
 
 - [Positioning, audience and reusable public copy](positioning.md)
+
+- [Positioning experiment: protocol and complete outcomes](positioning-experiment.md)
