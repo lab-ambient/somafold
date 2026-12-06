@@ -36,6 +36,8 @@ Expired tokens, lost local state against an existing server cursor and conflicts
 
 Run `gradle :host:assembleDebug`, then install `host/build/outputs/apk/debug/host-debug.apk` with `adb install -r`. CI also uploads this debug APK; it is not a production release signing identity.
 
+The host maintains one active connection and record type at a time; it does not schedule all four types simultaneously.
+
 Create a source for one supported record type in your Somafold workspace. Enter your HTTPS service URL, source ID and source-scoped upload token, save, grant read access, and select **Sync now**. The host supplies permission rationale/privacy UI and Android Keystore encryption for saved credentials. Pending records remain in private no-backup storage, not separately encrypted.
 
 Saving a connection cancels existing periodic scheduling; explicitly enable it again after reviewing the new source.
