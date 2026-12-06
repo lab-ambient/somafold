@@ -82,6 +82,7 @@ def main():
                     for day in protocol['correction_days']:
                         old=original_rows[str(day)]
                         replacement=dict(old['data'])
+                        replacement['origin_kind']='self_report'
                         if metric=='sleep.interval':
                             replacement['event_start']=(datetime.fromisoformat(replacement['event_end'])-timedelta(hours=truth[str(day)])).isoformat()
                         else: replacement['value']=truth[str(day)]
@@ -96,7 +97,7 @@ def main():
                         max_error=max(abs(daily.get(k,float('inf'))-v) for k,v in expected_daily.items())
                         preserved=next(r for r in client.get('/v1/observations').json()['items'] if r['id']==old['id'])
                         expected_recent=statistics.median(current[str(d)] for d in range(1,7))
-                        result['corrections'].append({'day':day,'response_status':response.status_code,'state_before_worker':stale,
+                        result['corrections'].append({'day':day,'response_status':response.status_code,'response_body':response.json(),'state_before_worker':stale,
                             'stale_revision_status':replay.status_code,'max_daily_absolute_error':max_error,
                             'original_preserved':preserved['data']==old['data'],'override_matches':preserved['override']==replacement,
                             'expected_recent_median':expected_recent,'actual_recent_median':actual['recent_median'],
