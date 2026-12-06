@@ -13,9 +13,14 @@
     "observed": [
       "install and launch",
       "unconfigured Sync now reports Connect a source first",
-      "Grant read permission opens Health Connect onboarding"
+      "Grant read permission opens Health Connect onboarding",
+      "Health Connect onboarding and READ_STEPS consent granted",
+      "synthetic connection saved with no plaintext token in encrypted file",
+      "force-stop/relaunch restores configured URL and source without displaying token",
+      "periodic sync rejected without background permission",
+      "disconnect deletes saved connection file"
     ],
-    "scope": "UI observations from b42d4dc; follow-up connection-save scheduling guard compile-verified, not rerun on emulator"
+    "scope": "Local APK built from bc7cd7a; isolated API 35 emulator, synthetic connection only; no upload invoked"
   },
   "not_validated": [
     "physical-device permission grant",
