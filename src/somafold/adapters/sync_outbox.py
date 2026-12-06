@@ -50,6 +50,9 @@ class SyncOutbox:
             db.execute(
                 "CREATE TABLE IF NOT EXISTS batches (seq INTEGER PRIMARY KEY, id TEXT UNIQUE, payload TEXT, fingerprint TEXT, state TEXT, attempts INTEGER DEFAULT 0, due REAL DEFAULT 0, error TEXT)"
             )
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS collected (key TEXT PRIMARY KEY, fingerprint TEXT NOT NULL, batch_id TEXT NOT NULL)"
+            )
             for key, value in (("url", self.base), ("source_id", source_id)):
                 saved = db.execute("SELECT value FROM meta WHERE key=?", (key,)).fetchone()
                 if saved and saved[0] != value:
@@ -71,7 +74,7 @@ class SyncOutbox:
         finally:
             db.close()
 
-    def enqueue(self, changes):
+    def _payload(self, changes, batch_id):
         from ..api import SyncWrite
 
         if (
@@ -80,20 +83,67 @@ class SyncOutbox:
             or "next_cursor" not in changes
         ):
             raise ValueError("changes require next_cursor and optional upserts/deletions")
-        body = SyncWrite(batch_id=uuid4().hex, source_id=self.source_id, **changes).model_dump(mode="json")
+        body = SyncWrite(batch_id=batch_id, source_id=self.source_id, **changes).model_dump(mode="json")
         if any(u["observation"]["source_id"] != self.source_id for u in body["upserts"]):
             raise ValueError("upserts must belong to the bound source")
         body.pop("previous_cursor")  # pinned and persisted before first delivery
         payload = json.dumps(body, sort_keys=True, allow_nan=False)
         if len(payload.encode()) > 1900000:
             raise ValueError("batch exceeds private outbox payload limit")
-        fingerprint = hashlib.sha256(payload.encode()).hexdigest()
+        return body, payload, hashlib.sha256(payload.encode()).hexdigest()
+
+    def enqueue(self, changes):
+        body, payload, fingerprint = self._payload(changes, uuid4().hex)
         with self.db() as db:
             db.execute(
                 "INSERT INTO batches (id,payload,fingerprint,state) VALUES (?,?,?,'pending')",
                 (body["batch_id"], payload, fingerprint),
             )
         return {"batch_id": body["batch_id"], "status": "queued"}
+
+    def collection_cursor(self):
+        """Resume collection from the last atomically enqueued page, not delivery progress."""
+        with self.db() as db:
+            row = db.execute("SELECT value FROM meta WHERE key='collection_cursor'").fetchone()
+        return json.loads(row[0]) if row else None
+
+    def enqueue_collected(self, changes, *, key, previous_cursor):
+        """CAS the collector checkpoint and enqueue in one durable transaction.
+
+        A lost return can be retried with the same key/body even after delivery.
+        The collector must use this database as its authoritative checkpoint.
+        """
+        if not isinstance(key, str) or not 1 <= len(key) <= 200:
+            raise ValueError("collection key must contain 1..200 characters")
+        if previous_cursor is not None and (
+            not isinstance(previous_cursor, str) or len(previous_cursor) > 1000
+        ):
+            raise ValueError("invalid previous collection cursor")
+        batch_id = hashlib.sha256((self.source_id + "\0" + key).encode()).hexdigest()
+        body, payload, _ = self._payload(changes, batch_id)
+        fingerprint = hashlib.sha256(json.dumps([previous_cursor, body], sort_keys=True).encode()).hexdigest()
+        if body["next_cursor"] == previous_cursor:
+            raise ValueError("collection page must advance the cursor")
+        with self.db() as db:
+            old = db.execute("SELECT * FROM collected WHERE key=?", (key,)).fetchone()
+            if old:
+                if old["fingerprint"] != fingerprint:
+                    raise ValueError("collection key reused for different content")
+                return {"batch_id": old["batch_id"], "status": "already_queued"}
+            row = db.execute("SELECT value FROM meta WHERE key='collection_cursor'").fetchone()
+            current = json.loads(row[0]) if row else None
+            if current != previous_cursor:
+                raise ValueError("collection cursor conflict; reload checkpoint before collecting")
+            db.execute(
+                "INSERT INTO batches (id,payload,fingerprint,state) VALUES (?,?,?,'pending')",
+                (batch_id, payload, fingerprint),
+            )
+            db.execute("INSERT INTO collected VALUES (?,?,?)", (key, fingerprint, batch_id))
+            db.execute(
+                "INSERT OR REPLACE INTO meta VALUES ('collection_cursor',?)",
+                (json.dumps(body["next_cursor"]),),
+            )
+        return {"batch_id": batch_id, "status": "queued"}
 
     def status(self):
         with self.db() as db:

@@ -101,3 +101,63 @@ def test_queue_delivers_tombstone_and_respects_retry_delay(env, tmp_path):
     with service.repository.transaction("owner") as tx:
         assert not tx.list("observations")
         assert len(tx.list("tombstones")) == 1
+
+
+def test_collection_checkpoint_and_replay_after_delivery(env, tmp_path):
+    client, _, _ = env
+    sid = source(client)
+    path = tmp_path / "outbox.db"
+    q = SyncOutbox(path, "http://localhost", sid)
+    changes = {"next_cursor": "page1", "upserts": [{"observation": row(sid)}]}
+    first = q.enqueue_collected(changes, key="page-1", previous_cursor=None)
+    assert q.collection_cursor() == "page1"
+    assert q.step(transport(client))["status"] == "acknowledged"
+    q = SyncOutbox(path, "http://localhost", sid)
+    replay = q.enqueue_collected(changes, key="page-1", previous_cursor=None)
+    assert replay == {"batch_id": first["batch_id"], "status": "already_queued"}
+    assert q.status()["counts"] == {"acknowledged": 1}
+    with pytest.raises(ValueError, match="different content"):
+        q.enqueue_collected({**changes, "next_cursor": "changed"}, key="page-1", previous_cursor=None)
+    with pytest.raises(ValueError, match="cursor conflict"):
+        q.enqueue_collected({**changes, "next_cursor": "page2"}, key="page-2", previous_cursor=None)
+
+
+def test_collection_enqueue_failure_rolls_back_checkpoint(env, tmp_path):
+    import sqlite3
+
+    client, _, _ = env
+    sid = source(client)
+    q = SyncOutbox(tmp_path / "queue.db", "http://localhost", sid)
+    with q.db() as db:
+        db.execute(
+            "CREATE TRIGGER fail_cursor BEFORE INSERT ON meta WHEN NEW.key='collection_cursor' BEGIN SELECT RAISE(ABORT,'injected crash boundary'); END"
+        )
+    with pytest.raises(sqlite3.IntegrityError):
+        q.enqueue_collected(
+            {"next_cursor": "one", "upserts": [{"observation": row(sid)}]}, key="one", previous_cursor=None
+        )
+    assert q.collection_cursor() is None
+    assert q.status()["counts"] == {}
+    with q.db() as db:
+        assert db.execute("SELECT count(*) FROM collected").fetchone()[0] == 0
+
+
+def test_concurrent_collectors_cannot_advance_same_checkpoint_twice(env, tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+
+    client, _, _ = env
+    sid = source(client)
+    q = SyncOutbox(tmp_path / "outbox.db", "http://localhost", sid)
+
+    def collect(key):
+        try:
+            return q.enqueue_collected(
+                {"next_cursor": key, "upserts": [{"observation": row(sid)}]}, key=key, previous_cursor=None
+            )["status"]
+        except ValueError:
+            return "conflict"
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(collect, ["a", "b"]))
+    assert sorted(results) == ["conflict", "queued"]
+    assert q.status()["counts"] == {"pending": 1}

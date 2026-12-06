@@ -68,6 +68,14 @@ def main():
         sync.add_argument("--source-id", required=True)
         if command == "sync-enqueue":
             sync.add_argument("changes", help="JSON next_cursor/upserts/deletions")
+            sync.add_argument(
+                "--collection-key", help="stable page ID; atomically advance the collection checkpoint"
+            )
+            sync.add_argument(
+                "--previous-cursor",
+                default="null",
+                help="JSON prior collection cursor; requires --collection-key",
+            )
         if command == "sync-worker":
             sync.add_argument("--once", action="store_true")
     browser = commands.add_parser("open", help="Open a one-time browser sign-in link")
@@ -100,12 +108,20 @@ def main():
                     raw = stream.read(1900001)
                 if len(raw) > 1900000:
                     parser.error("Changes file exceeds 1.9 MB")
-                result = queue.enqueue(json.loads(raw))
+                if args.previous_cursor != "null" and not args.collection_key:
+                    parser.error("--previous-cursor requires --collection-key")
+                changes = json.loads(raw)
+                if args.collection_key:
+                    result = queue.enqueue_collected(
+                        changes, key=args.collection_key, previous_cursor=json.loads(args.previous_cursor)
+                    )
+                else:
+                    result = queue.enqueue(changes)
             elif args.command == "sync-resume":
                 queue.resume()
                 result = queue.status()
             elif args.command == "sync-status":
-                result = queue.status()
+                result = {**queue.status(), "collection_cursor": queue.collection_cursor()}
             else:
                 send = SyncHTTP(args.url, os.environ.get("SOMAFOLD_CONNECTOR_TOKEN", ""))
                 stopped = threading.Event()

@@ -1,0 +1,28 @@
+{
+  "question": "Does atomic checkpoint+outbox avoid duplicate or lost collection pages across crash boundaries?",
+  "data": "Ten checksummed public Sleep-EDF recordings; same epoch expansion as previous study",
+  "arms": [
+    "old separate checkpoint and queue",
+    "new atomic collection",
+    "independent SQLite atomic outbox baseline"
+  ],
+  "faults": [
+    "crash after enqueue before checkpoint",
+    "crash after checkpoint before enqueue",
+    "rollback between writes",
+    "lost return after commit"
+  ],
+  "outcomes": [
+    "queue page duplication/missingness",
+    "checkpoint value",
+    "idempotent retry after acknowledgment",
+    "elapsed work"
+  ],
+  "limits": [
+    "SQLite provides atomicity; no new transaction algorithm",
+    "No real phone background claim",
+    "Collector must use outbox checkpoint as authoritative"
+  ],
+  "version": 1,
+  "fixed_before_execution": true
+}

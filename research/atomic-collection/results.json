@@ -1,0 +1,1166 @@
+{
+  "protocol_sha256": "e98350b8f45d6cb20ca89992b9f14df9c26ad817bacaf4bd18b7d8e57113fed0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "runs": [
+    {
+      "recording": "SC4001EC-Hypnogram.edf",
+      "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996",
+      "epochs": 2650,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1566871249815449
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13717066700337455
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3650,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1458404999866616
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1650,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.13196324999444187
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.17641149999690242
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14359262501238845
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1549299579928629
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16008987498935312
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1439831659954507
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13891704101115465
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14341824999428354
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2650,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.154416792007396
+        }
+      ]
+    },
+    {
+      "recording": "SC4002EC-Hypnogram.edf",
+      "sha256": "76e8457a67eaaaa62c7f6cc6e098fbe1c0a9c3fa02fa90ea01460aa481d71e82",
+      "epochs": 2829,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1676017080026213
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1604187920165714
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3829,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.16202720798901282
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1829,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.15140425000572577
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16060945802018978
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.155112292006379
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1554080000205431
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1595251249964349
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14505008299602196
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14000741700874642
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13810687500517815
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2829,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14834141699247994
+        }
+      ]
+    },
+    {
+      "recording": "SC4011EH-Hypnogram.edf",
+      "sha256": "5bbf7b4ed8a95c8d20e4347b08c2ded2ee21e2dac4680dedf629795adc2edc83",
+      "epochs": 2802,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14251075001084246
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13913670799229294
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3802,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1488117919943761
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1802,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1324337080004625
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15976837498601526
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1506757919851225
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1464843339927029
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15179445801186375
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14561616600258276
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13533949997508898
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13351024998701178
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2802,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13893375001498498
+        }
+      ]
+    },
+    {
+      "recording": "SC4012EC-Hypnogram.edf",
+      "sha256": "b6323df8b3867a5fdbd80f0cd8233b59659ac496fa48c8c7277f48bfbb1d9a0e",
+      "epochs": 2848,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13721020900993608
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13929050002479926
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3848,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.17566304199863225
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1848,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.15632666600868106
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15845650000846945
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15117987501434982
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15342300001066178
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16990208299830556
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1502697500109207
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14622308299294673
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13682549999793991
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2848,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13950500002829358
+        }
+      ]
+    },
+    {
+      "recording": "SC4021EH-Hypnogram.edf",
+      "sha256": "62b49b26bf08941cb0e974cfeeb0a820bf7dd43fb0c66dd89b4c3a6c0ee45dd8",
+      "epochs": 2804,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13737000001128763
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14255495800171047
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3804,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1487564589770045
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1804,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.13323016700451262
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15723633399466053
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14962345801177435
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1481379589822609
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15249691699864343
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14023774999077432
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13328100001672283
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14053520900779404
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2804,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14136241699452512
+        }
+      ]
+    },
+    {
+      "recording": "SC4022EJ-Hypnogram.edf",
+      "sha256": "5289ca8a9417307cbbf8b2a4e511909ac742c69d45c17aee7f1731a2a98c49ce",
+      "epochs": 2755,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13823562499601394
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13712195900734514
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3755,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.14454645800287835
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1755,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.13016516697825864
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15146745799575
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14499166700989008
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14678437501424924
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15273287499439903
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1404651670018211
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13462566598900594
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1343966250133235
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2755,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1400565420044586
+        }
+      ]
+    },
+    {
+      "recording": "SC4031EC-Hypnogram.edf",
+      "sha256": "7ec3d3c8d8f1a89d48df4cc85be374fbdf70d4b5ec5ec321c03d586dd2cc1617",
+      "epochs": 2820,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1471519159968011
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14303916599601507
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3820,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1469901250093244
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1820,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1336795829993207
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1545589169836603
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15312629198888317
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1473226250091102
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15371687500737607
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1429932079918217
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1342126660165377
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13638112499029376
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2820,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13932575000217184
+        }
+      ]
+    },
+    {
+      "recording": "SC4032EP-Hypnogram.edf",
+      "sha256": "0ef073c5cfba31459732be96cc51e7106d5650c1db1b9669f10c0482844c5641",
+      "epochs": 2732,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1377204169984907
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13686908400268294
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3732,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.1442392919852864
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1732,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.14345033399877138
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1514122920052614
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15141420799773186
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16040208298363723
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1582934159960132
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14703275001375005
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1404334580001887
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14307941601146013
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2732,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14866379197337665
+        }
+      ]
+    },
+    {
+      "recording": "SC4041EC-Hypnogram.edf",
+      "sha256": "da33d90216e031a6b04c9ebaddcdf7abc223f1e61fd5899093815c7aea65e39a",
+      "epochs": 2569,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13874241602024995
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.13550237502204254
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3569,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.14234349998878315
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1569,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.13003412500256673
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15028137501212768
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14597879099892452
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1474201249948237
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16674604199943133
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14502879200153984
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.136653124995064
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1382667500001844
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2569,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14521520800190046
+        }
+      ]
+    },
+    {
+      "recording": "SC4042EC-Hypnogram.edf",
+      "sha256": "28ece9383d5c49f375a34d63c1226cd0eb8c5a4bb9f887eb80c18caccd3bc544",
+      "epochs": 2788,
+      "expected_pages": 3,
+      "cases": [
+        {
+          "arm": "legacy_separate",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1432574999926146
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16667141701327637
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "queue_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 4,
+          "queued_observations": 3788,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.16780291599570774
+        },
+        {
+          "arm": "legacy_separate",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 2,
+          "queued_observations": 1788,
+          "exactly_one_copy": false,
+          "seconds_including_subprocess": 0.14886987500358373
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.16848654198111035
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1651274579926394
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1617944999889005
+        },
+        {
+          "arm": "atomic_collection",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1648609590192791
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "before_commit",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.1537644170166459
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "after_commit",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14591779100010172
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "queue_first_crash",
+          "resume_cursor": "1",
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.15113970800302923
+        },
+        {
+          "arm": "sqlite_atomic",
+          "fault": "checkpoint_first_crash",
+          "resume_cursor": null,
+          "queued_pages": 3,
+          "queued_observations": 2788,
+          "exactly_one_copy": true,
+          "seconds_including_subprocess": 0.14985462499316782
+        }
+      ]
+    }
+  ]
+}

@@ -20,6 +20,12 @@ a Somafold account or an external AI provider; source platforms may require thei
 [Explore the website](https://lab-ambient.github.io/somafold/) · [Try the demo](https://lab-ambient.github.io/somafold/demo.html) ·
 [Documentation](docs/README.md) · [Compatibility](docs/adapters.md) · [FAQ](docs/faq.md)
 
+## Atomic collection checkpoint
+
+The source adapter can now commit its collection checkpoint and queue page together, with stable-key retries after restart. Across ten real public recordings and four crash positions, recovery was correct in 40/40 cases, tied with an equivalent SQLite transaction; separate writes recovered correctly in 20/40. These count queued payloads, not clinical outcomes.
+
+[Use the feature, inspect the controls and all outcomes](docs/atomic-collection.md).
+
 ## Core improvement with real data
 
 New: **whole-file preflight, automatic batches and retry-safe imports** for CSV/Apple XML. All 27,597 epochs from ten public sleep recordings matched correct manual chunking, including after lost commit responses. This local run was 5.1% slower than manual batching; the benefit is the implemented import/recovery workflow, not raw speed.
