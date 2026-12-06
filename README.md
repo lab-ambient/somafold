@@ -154,3 +154,7 @@ or contribute an adapter through the public observation contract.
 
 Built by **[Lab Ambient](https://github.com/lab-ambient)**. Code is [Apache-2.0](LICENSE).
 Third-party datasets, platform artwork and bundled fonts retain their own licenses; see [NOTICE](NOTICE).
+
+## Integration improvements
+
+[Persistent source delivery with restart/retry](docs/sync-outbox.md). Includes reproducible checks, current limitations and an external comparison protocol that has not yet been run.

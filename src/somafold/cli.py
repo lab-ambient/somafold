@@ -61,6 +61,15 @@ def main():
     ingest.add_argument("--url", default="http://127.0.0.1:8765")
     ingest.add_argument("--batch-size", type=int, default=1000)
     ingest.add_argument("--commit", action="store_true")
+    for command in ("sync-enqueue", "sync-worker", "sync-status", "sync-resume"):
+        sync = commands.add_parser(command, help="Persistent source-scoped delivery queue")
+        sync.add_argument("--outbox", required=True)
+        sync.add_argument("--url", default="http://127.0.0.1:8765")
+        sync.add_argument("--source-id", required=True)
+        if command == "sync-enqueue":
+            sync.add_argument("changes", help="JSON next_cursor/upserts/deletions")
+        if command == "sync-worker":
+            sync.add_argument("--once", action="store_true")
     browser = commands.add_parser("open", help="Open a one-time browser sign-in link")
     browser.add_argument("--url", default="http://127.0.0.1:8765")
     backup = commands.add_parser("backup")
@@ -81,6 +90,45 @@ def main():
         print("Created .env (0600). Use its SOMAFOLD_TOKEN to sign into the local UI.")
         return
     load_env()
+    if args.command.startswith("sync-"):
+        from .adapters.sync_outbox import SyncHTTP, SyncOutbox
+
+        try:
+            queue = SyncOutbox(args.outbox, args.url, args.source_id)
+            if args.command == "sync-enqueue":
+                with open(args.changes, "rb") as stream:
+                    raw = stream.read(1900001)
+                if len(raw) > 1900000:
+                    parser.error("Changes file exceeds 1.9 MB")
+                result = queue.enqueue(json.loads(raw))
+            elif args.command == "sync-resume":
+                queue.resume()
+                result = queue.status()
+            elif args.command == "sync-status":
+                result = queue.status()
+            else:
+                send = SyncHTTP(args.url, os.environ.get("SOMAFOLD_CONNECTOR_TOKEN", ""))
+                stopped = threading.Event()
+                signal.signal(signal.SIGTERM, lambda *_: stopped.set())
+                signal.signal(signal.SIGINT, lambda *_: stopped.set())
+                while not stopped.is_set():
+                    result = queue.step(send)
+                    if args.once or result["status"] == "blocked":
+                        break
+                    if result["status"] == "acknowledged":
+                        print(json.dumps(result), flush=True)
+                    else:
+                        stopped.wait(1)
+                else:
+                    result = {"status": "stopped"}
+            print(json.dumps(result))
+            if result.get("status") == "blocked":
+                raise SystemExit(2)
+        except (OSError, ValueError):
+            parser.error(
+                "Sync operation failed; check source, URL, credential and input format. Private details suppressed."
+            )
+        return
     if args.command == "import-file":
         from .adapters.file_import import HTTPImporter, prepare_file
         from .core.domain import DomainError

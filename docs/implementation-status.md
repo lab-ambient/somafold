@@ -1,6 +1,6 @@
 # Implementation status — 0.2.0
 
-Implemented: independent API and persistent worker; provenance-aware observation store; atomic preview/commit; versioned sync, tombstones and cursor acknowledgment; revision-safe corrections; source/device-aware baselines; evidence summaries; actions/reflections; export and deletion; English website and responsive workspace; optional HTTP-only Personal product; five file mappers; native HealthKit sync and Health Connect paginated export packages.
+Implemented: independent API and persistent worker; source-bound durable Python sync outbox with retry and explicit conflict blocking; provenance-aware observation store; atomic preview/commit; versioned sync, tombstones and cursor acknowledgment; revision-safe corrections; source/device-aware baselines; evidence summaries; actions/reflections; export and deletion; English website and responsive workspace; optional HTTP-only Personal product; five file mappers; native HealthKit sync and Health Connect paginated export packages.
 
 Verification uses synthetic fixtures, HTTP acceptance, browser journeys and native compilation. Native authorization, background delivery and real device fidelity still require signed host apps and physical-device testing. Android incremental sync is implemented and compiled; expiry requires explicit reconnect and host scheduling remains an integration responsibility. Public Sleep-EDF pipeline evaluation is recorded in research/sleep-edf/results.json. No private health data or pretrained model weights are bundled.
 
@@ -14,4 +14,4 @@ Potential future differentiation: within-person experiments with preregistered o
 
 The Apache-2.0 edition owns the complete data lifecycle, protocols, evidence engine, local UI, adapters and self-hosting. Keep these independently useful. The private Personal product currently adds guided priorities and quick self-reported check-ins through HTTP. Future paid value can include managed operation, richer longitudinal workflows and independently validated models, without restricting access to a user's own records or making private packages core dependencies.
 
-Not implemented: consumer mobile apps, billing, public multi-user hosting, clinical diagnosis, medical device validation, trained AI inference, automatic Android change synchronization, OS notifications, or sensor firmware. The project does not claim commercial launch readiness or validated superiority.
+Not implemented: consumer mobile apps, billing, public multi-user hosting, clinical diagnosis, medical device validation, trained AI inference, a signed consumer Android app with verified background scheduling, OS notifications, or sensor firmware. The project does not claim commercial launch readiness or validated superiority.

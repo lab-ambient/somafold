@@ -51,7 +51,7 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def run(path, checksum):
+def read_recording(path, checksum):
     assert sha(path) == checksum
     rows = []
     expert_sleep = 0
@@ -88,6 +88,11 @@ def run(path, checksum):
                 )
             )
             elapsed += span
+    return rows, expert_sleep
+
+
+def run(path, checksum):
+    rows, expert_sleep = read_recording(path, checksum)
     record = {
         "source": path.name,
         "sha256": checksum,

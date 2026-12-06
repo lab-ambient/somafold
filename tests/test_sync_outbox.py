@@ -1,0 +1,103 @@
+import fcntl
+import os
+
+import pytest
+from conftest import row, source
+
+from somafold.adapters.sync_outbox import SyncOutbox
+
+
+def transport(client):
+    def send(method, path, body=None):
+        response = client.request(
+            method, path, json=body, headers={"Idempotency-Key": body["batch_id"]} if body else {}
+        )
+        return response.status_code, response.json()
+
+    return send
+
+
+def test_lost_response_restart_cursor_chain_and_payload_cleanup(env, tmp_path):
+    client, service, _ = env
+    sid = source(client)
+    path = tmp_path / "outbox.db"
+    queue = SyncOutbox(path, "http://localhost:8765", sid)
+    queue.enqueue({"next_cursor": "page-1", "upserts": [{"observation": row(sid)}]})
+    queue.enqueue({"next_cursor": "page-2", "upserts": [{"observation": row(sid, day=2)}]})
+    sent = []
+
+    def lose(method, route, body=None):
+        response = transport(client)(method, route, body)
+        if method == "POST":
+            sent.append(body)
+            assert response[0] < 300, response
+            raise OSError("response lost after commit")
+        return response
+
+    assert queue.step(lose, now=0)["status"] == "retry"
+    queue = SyncOutbox(path, "http://localhost:8765", sid)
+
+    def recover(method, route, body=None):
+        assert method == "POST"  # no rebasing from current remote cursor
+        assert body == sent[0]
+        return transport(client)(method, route, body)
+
+    assert queue.step(recover, now=10)["status"] == "acknowledged"
+    assert queue.step(transport(client), now=11)["status"] == "acknowledged"
+    assert client.get("/v1/sync/status", params={"source_id": sid}).json()["cursor"] == "page-2"
+    assert queue.status()["counts"] == {"acknowledged": 2}
+    with queue.db() as db:
+        assert all(r[0] is None for r in db.execute("SELECT payload FROM batches"))
+    assert os.stat(path).st_mode & 0o777 == 0o600
+    assert queue.step(transport(client))["status"] == "idle"
+
+
+@pytest.mark.parametrize("code", [401, 403, 409, 422])
+def test_terminal_errors_do_not_drop_or_rebase(env, tmp_path, code):
+    client, _, _ = env
+    sid = source(client)
+    q = SyncOutbox(tmp_path / "outbox.db", "http://localhost", sid)
+    q.enqueue({"next_cursor": "next", "upserts": [{"observation": row(sid)}]})
+    bodies = []
+
+    def blocked(method, path, body=None):
+        if method == "GET":
+            return 200, {"cursor": "original"}
+        bodies.append(body)
+        return code, {}
+
+    assert q.step(blocked)["status"] == "blocked"
+    assert q.step(lambda *a: pytest.fail("blocked queue made request"))["status"] == "blocked"
+    q.resume()
+    assert q.step(blocked)["status"] == "blocked"
+    assert len(bodies) == 2 and bodies[0] == bodies[1]
+
+
+def test_binding_and_worker_lock(env, tmp_path):
+    client, _, _ = env
+    sid = source(client)
+    path = tmp_path / "queue.db"
+    q = SyncOutbox(path, "http://localhost", sid)
+    with pytest.raises(ValueError, match="bound"):
+        SyncOutbox(path, "https://example.com", sid)
+    with pytest.raises(ValueError):
+        q.enqueue({"next_cursor": "x", "upserts": [{"observation": row("different")}]})
+    with open(str(path) + ".lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        assert q.step(lambda *a: pytest.fail("concurrent send"))["status"] == "busy"
+
+
+def test_queue_delivers_tombstone_and_respects_retry_delay(env, tmp_path):
+    client, service, _ = env
+    sid = source(client)
+    q = SyncOutbox(tmp_path / "outbox.db", "http://localhost", sid)
+    item = row(sid)
+    q.enqueue({"next_cursor": "one", "upserts": [{"observation": item}]})
+    assert q.step(lambda *args: (429, {}), now=0)["status"] == "retry"
+    assert q.step(lambda *args: pytest.fail("retry too early"), now=1)["status"] == "waiting"
+    assert q.step(transport(client), now=10)["status"] == "acknowledged"
+    q.enqueue({"next_cursor": "two", "deletions": [item["external_id"]]})
+    assert q.step(transport(client), now=11)["status"] == "acknowledged"
+    with service.repository.transaction("owner") as tx:
+        assert not tx.list("observations")
+        assert len(tx.list("tombstones")) == 1

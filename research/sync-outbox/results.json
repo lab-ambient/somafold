@@ -1,0 +1,206 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "scope": "Delivery equivalence, not health benefit or physical mobile background validation",
+  "runs": [
+    {
+      "recording": "SC4001EC-Hypnogram.edf",
+      "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996",
+      "epochs": 2650,
+      "arms": {
+        "direct_sync": {
+          "records": 2650,
+          "batches": 3,
+          "seconds": 0.07607345798169263,
+          "content_sha256": "998d7268c2a56cee050defae160f4c5d1bc25c20e7ac9fb74adc60d36bc5e02b"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2650,
+          "batches": 3,
+          "seconds": 0.1644634580006823,
+          "content_sha256": "998d7268c2a56cee050defae160f4c5d1bc25c20e7ac9fb74adc60d36bc5e02b"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4002EC-Hypnogram.edf",
+      "sha256": "76e8457a67eaaaa62c7f6cc6e098fbe1c0a9c3fa02fa90ea01460aa481d71e82",
+      "epochs": 2829,
+      "arms": {
+        "direct_sync": {
+          "records": 2829,
+          "batches": 3,
+          "seconds": 0.07588166699861176,
+          "content_sha256": "edcefdc6a71a402d0449940e7f2dd4313c716ef97b22c1cb270d479a9094265a"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2829,
+          "batches": 3,
+          "seconds": 0.179938791989116,
+          "content_sha256": "edcefdc6a71a402d0449940e7f2dd4313c716ef97b22c1cb270d479a9094265a"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4011EH-Hypnogram.edf",
+      "sha256": "5bbf7b4ed8a95c8d20e4347b08c2ded2ee21e2dac4680dedf629795adc2edc83",
+      "epochs": 2802,
+      "arms": {
+        "direct_sync": {
+          "records": 2802,
+          "batches": 3,
+          "seconds": 0.08561341700260527,
+          "content_sha256": "ec53ce1fe891275d65e40366b232919d917a18979f056502935b451d731f47a8"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2802,
+          "batches": 3,
+          "seconds": 0.1755851669877302,
+          "content_sha256": "ec53ce1fe891275d65e40366b232919d917a18979f056502935b451d731f47a8"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4012EC-Hypnogram.edf",
+      "sha256": "b6323df8b3867a5fdbd80f0cd8233b59659ac496fa48c8c7277f48bfbb1d9a0e",
+      "epochs": 2848,
+      "arms": {
+        "direct_sync": {
+          "records": 2848,
+          "batches": 3,
+          "seconds": 0.07596899999771267,
+          "content_sha256": "192e42709a0bcca0f137325d9ba25440f758ac5efe52fcacd64de45cfa9b3517"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2848,
+          "batches": 3,
+          "seconds": 0.19021483301185071,
+          "content_sha256": "192e42709a0bcca0f137325d9ba25440f758ac5efe52fcacd64de45cfa9b3517"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4021EH-Hypnogram.edf",
+      "sha256": "62b49b26bf08941cb0e974cfeeb0a820bf7dd43fb0c66dd89b4c3a6c0ee45dd8",
+      "epochs": 2804,
+      "arms": {
+        "direct_sync": {
+          "records": 2804,
+          "batches": 3,
+          "seconds": 0.08470391601440497,
+          "content_sha256": "32b23880ea52c5bd0f7398cf5c330285441af964385ebb282e24cce33e699fab"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2804,
+          "batches": 3,
+          "seconds": 0.2085269580129534,
+          "content_sha256": "32b23880ea52c5bd0f7398cf5c330285441af964385ebb282e24cce33e699fab"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4022EJ-Hypnogram.edf",
+      "sha256": "5289ca8a9417307cbbf8b2a4e511909ac742c69d45c17aee7f1731a2a98c49ce",
+      "epochs": 2755,
+      "arms": {
+        "direct_sync": {
+          "records": 2755,
+          "batches": 3,
+          "seconds": 0.08707725000567734,
+          "content_sha256": "6f2b1fec54d11c66ba4ac18e751208cdf6b87b30bc1486f73902f6e65e3c89d2"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2755,
+          "batches": 3,
+          "seconds": 0.19224733399460092,
+          "content_sha256": "6f2b1fec54d11c66ba4ac18e751208cdf6b87b30bc1486f73902f6e65e3c89d2"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4031EC-Hypnogram.edf",
+      "sha256": "7ec3d3c8d8f1a89d48df4cc85be374fbdf70d4b5ec5ec321c03d586dd2cc1617",
+      "epochs": 2820,
+      "arms": {
+        "direct_sync": {
+          "records": 2820,
+          "batches": 3,
+          "seconds": 0.08022375000291504,
+          "content_sha256": "e63f458434de7f2c8c0c6b940ea313823455ebb4d49af6c473fa773a8832dd69"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2820,
+          "batches": 3,
+          "seconds": 0.18590487499022856,
+          "content_sha256": "e63f458434de7f2c8c0c6b940ea313823455ebb4d49af6c473fa773a8832dd69"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4032EP-Hypnogram.edf",
+      "sha256": "0ef073c5cfba31459732be96cc51e7106d5650c1db1b9669f10c0482844c5641",
+      "epochs": 2732,
+      "arms": {
+        "direct_sync": {
+          "records": 2732,
+          "batches": 3,
+          "seconds": 0.09806766599649563,
+          "content_sha256": "5d4d2166f58889536aea830a3895bc8e212199d1c0d7d345fc2ff1bb4a02d455"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2732,
+          "batches": 3,
+          "seconds": 0.1797742499911692,
+          "content_sha256": "5d4d2166f58889536aea830a3895bc8e212199d1c0d7d345fc2ff1bb4a02d455"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4041EC-Hypnogram.edf",
+      "sha256": "da33d90216e031a6b04c9ebaddcdf7abc223f1e61fd5899093815c7aea65e39a",
+      "epochs": 2569,
+      "arms": {
+        "direct_sync": {
+          "records": 2569,
+          "batches": 3,
+          "seconds": 0.07568437501322478,
+          "content_sha256": "871b1eb54d79fab9900ed4ea29c317246db31c3fa5614e5c8fdf61c4ef3a9b77"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2569,
+          "batches": 3,
+          "seconds": 0.1903418749861885,
+          "content_sha256": "871b1eb54d79fab9900ed4ea29c317246db31c3fa5614e5c8fdf61c4ef3a9b77"
+        }
+      },
+      "identical": true
+    },
+    {
+      "recording": "SC4042EC-Hypnogram.edf",
+      "sha256": "28ece9383d5c49f375a34d63c1226cd0eb8c5a4bb9f887eb80c18caccd3bc544",
+      "epochs": 2788,
+      "arms": {
+        "direct_sync": {
+          "records": 2788,
+          "batches": 3,
+          "seconds": 0.08118808301514946,
+          "content_sha256": "33cf7e7260ac7b61f8bd886e44c0add55fdea892c5cb52d250a9fe6a9318fab5"
+        },
+        "durable_restart_after_lost_response": {
+          "records": 2788,
+          "batches": 3,
+          "seconds": 0.19589675002498552,
+          "content_sha256": "33cf7e7260ac7b61f8bd886e44c0add55fdea892c5cb52d250a9fe6a9318fab5"
+        }
+      },
+      "identical": true
+    }
+  ]
+}

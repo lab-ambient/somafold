@@ -1,0 +1,26 @@
+{
+  "python": "3.12.13",
+  "packages": {
+    "fastapi": "0.165.1",
+    "httpx": "0.29.0",
+    "pyedflib": "0.1.42"
+  },
+  "base_commit": "d6b51fbba00ff5d4b78a3c3d1c10896483112604",
+  "implementation_sha256": {
+    "src/somafold/__init__.py": "63cb78d84f02eca19269fb5f069e8cfb0ea7d5811a0cf36551801758569bfa56",
+    "src/somafold/api.py": "f345efecb39d6968389de63677e351645094af30aeecaa9a5b444a90257fbb68",
+    "src/somafold/cli.py": "64c418777d6a0a60bac06daeab08911d6421dae2771bd2e7e34e59a5d7a852ff",
+    "src/somafold/core/service.py": "e4d44f5a7484465eebba6863540e39da4bd6fe2618e9a35e89409c2a7e6df4bf",
+    "src/somafold/core/analysis.py": "86a1d6e352accbfaec0177ce65d8fb58db5ba2cebfb4b50c89a60c527b1d36ce",
+    "src/somafold/core/domain.py": "da4bc7480292467970d1ed4706f6589866fb30f711d1c42254a4106af9dbb197",
+    "src/somafold/core/ports.py": "6be5b048d5b028e51370c15d27d5b038401251776a03a75004571e6598a125d3",
+    "src/somafold/core/__init__.py": "2e12b2301534e0e7b4cd40a7650d75d8956a072b20551ff7e5c9b6c7b570f6f1",
+    "src/somafold/adapters/platform_sync.py": "212e318474e67f239bcd65efa4ca122a67c7be8f5b28c712a6f93654cf246827",
+    "src/somafold/adapters/ingest.py": "e07e6a505d02c7dac23b4daaad88735446914a965ccbc7aae220425ae6454653",
+    "src/somafold/adapters/access.py": "891a0600033eb6435d2ed075015d062650fbfe8e756ac0b0d86e86e3694d340c",
+    "src/somafold/adapters/__init__.py": "3ce74ad330aa3c6b3010a1f1b04a8d3b04bd386752e1105fb2282611fb546feb",
+    "src/somafold/adapters/sync_outbox.py": "316e674dbd6ee2fdae6a1d4aabe7921eb4c874b6d8c119da41d05fc48b4968d0",
+    "src/somafold/adapters/sqlite.py": "496c6cd6bb6da38f8a8e3d2c56addff28b00d588079379cded5c10f65444b1e4",
+    "src/somafold/adapters/file_import.py": "aefa0278b2dd9f5d6c0de2ad4e407b06badc1af7449d777973ff83920408154d"
+  }
+}
