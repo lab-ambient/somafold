@@ -36,7 +36,7 @@ class MainActivity: ComponentActivity() {
         type=Spinner(this).apply { adapter=ArrayAdapter(this@MainActivity,android.R.layout.simple_spinner_dropdown_item,Connection.types.keys.toList());layout.addView(this) }
         status=TextView(this);layout.addView(status);status.text=Connection.status(this)
         button("Save connection") { action {
-            WorkManager.getInstance(this@MainActivity).cancelUniqueWork("somafold-sync")
+            stopScheduling()
             Connection.mutex.withLock { Connection.save(this@MainActivity,JSONObject().put("url",url.text.toString().trim()).put("source",source.text.toString().trim()).put("token",token.text.toString().trim()).put("type",type.selectedItem.toString())) }
             token.text.clear();status.text="Saved in private encrypted storage; periodic scheduling stopped. Grant read permission, then sync or explicitly enable scheduling."
         } }
@@ -58,13 +58,16 @@ class MainActivity: ComponentActivity() {
         } }
         button("Refresh status") { status.text=Connection.status(this) }
         button("Stop and disconnect") { action {
-            WorkManager.getInstance(this@MainActivity).cancelUniqueWork("somafold-sync")
+            stopScheduling()
             Connection.mutex.withLock { Connection.disconnect(this@MainActivity) }
             status.text="Scheduling stopped and saved credentials removed. Existing server records and local pending state remain. Clear app storage to erase local pending state. An already sent request may complete."
         } }
         button("Privacy and recovery") { startActivity(android.content.Intent(this,PrivacyActivity::class.java)) }
         setContentView(ScrollView(this).apply { addView(layout) })
         action { Connection.read(this@MainActivity)?.let { url.setText(it.getString("url"));source.setText(it.getString("source"));type.setSelection(Connection.types.keys.indexOf(it.getString("type"))) } }
+    }
+    private suspend fun stopScheduling() {
+        WorkManager.getInstance(this@MainActivity).cancelUniqueWork("somafold-sync").await()
     }
     private fun available() { require(HealthConnectClient.getSdkStatus(this)==HealthConnectClient.SDK_AVAILABLE) { "Health Connect unavailable or needs updating on this device." } }
 }

@@ -5,7 +5,7 @@
     "gradle": "8.11.1",
     "compile_sdk": 36,
     "result": "success",
-    "apk_sha256": "0bac250f8adde7340565ac4e11049b4909247fd3d92959b14001c296b5f370bf"
+    "apk_sha256": "ddf58aba6edc1b177085fe7a6970fe3f05562492d744339330fb2ae9937ecc15"
   },
   "emulator": {
     "api": 35,
@@ -18,9 +18,10 @@
       "synthetic connection saved with no plaintext token in encrypted file",
       "force-stop/relaunch restores configured URL and source without displaying token",
       "periodic sync rejected without background permission",
-      "disconnect deletes saved connection file"
+      "disconnect deletes saved connection file",
+      "save/disconnect await WorkManager cancellation before mutating configuration; UI completion and deletion checked"
     ],
-    "scope": "Local APK built from bc7cd7a; isolated API 35 emulator, synthetic connection only; no upload invoked"
+    "scope": "Consent/persistence checks on bc7cd7a; updated APK hash above additionally exercised awaited scheduling cancellation during synthetic save/disconnect; no upload invoked"
   },
   "not_validated": [
     "physical-device permission grant",
