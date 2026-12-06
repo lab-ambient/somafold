@@ -20,7 +20,13 @@ a Somafold account or an external AI provider; source platforms may require thei
 [Explore the website](https://lab-ambient.github.io/somafold/) · [Try the demo](https://lab-ambient.github.io/somafold/demo.html) ·
 [Documentation](docs/README.md) · [Compatibility](docs/adapters.md) · [FAQ](docs/faq.md)
 
-## Workflow experiment
+## Core improvement with real data
+
+New: **whole-file preflight, automatic batches and retry-safe imports** for CSV/Apple XML. All 27,597 epochs from ten public sleep recordings matched correct manual chunking, including after lost commit responses. This local run was 5.1% slower than manual batching; the benefit is the implemented import/recovery workflow, not raw speed.
+
+[Implementation, fair controls, full results and reproduction](docs/streaming-import.md).
+
+## Earlier workflow experiment
 
 36/36 controlled corrections invalidated the old summary, preserved the original observation and produced the independently expected daily values and recent median after the worker ran. All 36 stale-revision writes were rejected; all nine repeated imports inserted zero additional records.
 

@@ -1,5 +1,7 @@
 # Somafold documentation
 
+New: [Large-file preflight and resumable import](streaming-import.md), with real-data comparisons and explicit limitations.
+
 [Website](https://lab-ambient.github.io/somafold/) · [Interactive demo](https://lab-ambient.github.io/somafold/demo.html) · [Setup guide](https://lab-ambient.github.io/somafold/guide.html)
 
 ## Start here

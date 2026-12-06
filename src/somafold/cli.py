@@ -51,6 +51,16 @@ def main():
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--with-worker", action="store_true")
     commands.add_parser("worker")
+    ingest = commands.add_parser(
+        "import-file", help="Preflight a CSV/XML export; --commit sends resumable batches"
+    )
+    ingest.add_argument("path")
+    ingest.add_argument("--adapter", required=True, choices=["canonical-csv", "apple-health-xml"])
+    ingest.add_argument("--source-id", required=True)
+    ingest.add_argument("--timezone", default="UTC")
+    ingest.add_argument("--url", default="http://127.0.0.1:8765")
+    ingest.add_argument("--batch-size", type=int, default=1000)
+    ingest.add_argument("--commit", action="store_true")
     browser = commands.add_parser("open", help="Open a one-time browser sign-in link")
     browser.add_argument("--url", default="http://127.0.0.1:8765")
     backup = commands.add_parser("backup")
@@ -71,6 +81,31 @@ def main():
         print("Created .env (0600). Use its SOMAFOLD_TOKEN to sign into the local UI.")
         return
     load_env()
+    if args.command == "import-file":
+        from .adapters.file_import import HTTPImporter, prepare_file
+        from .core.domain import DomainError
+
+        if not 1 <= args.batch_size <= 1000:
+            parser.error("Batch size must be between 1 and 1000")
+        try:
+            with prepare_file(args.path, args.adapter, args.source_id, args.timezone) as prepared:
+                if args.commit:
+                    result = prepared.commit(
+                        HTTPImporter(args.url, os.environ.get("SOMAFOLD_TOKEN", "")),
+                        args.batch_size,
+                        lambda item: print(json.dumps(item), flush=True),
+                    )
+                else:
+                    result = {**prepared.counts, "input_sha256": prepared.checksum, "committed": False}
+                print(json.dumps(result))
+        except DomainError as exc:
+            parser.error(exc.message)
+        except Exception:
+            parser.error(
+                "Import interrupted. Earlier batches may be committed. Repeat the same command "
+                "to replay receipts and continue; private error details are suppressed."
+            )
+        return
     if args.command == "restore":
         destination = Path(args.destination).resolve()
         if destination.exists():

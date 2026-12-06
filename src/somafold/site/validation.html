@@ -46,6 +46,12 @@
             calculation agreement, not sensor or prediction accuracy.
           </p>
         </div>
+        <section class="proof-overview" aria-labelledby="streaming-import-title">
+          <h2 id="streaming-import-title">Complete files. Recoverable imports.</h2>
+          <p>The new CSV/XML command validates the whole file, sends bounded batches and replays receipts after interrupted commits. All 27,597 epochs from ten separate public Sleep-EDF recordings matched correct manual chunking, with identical content and sleep duration. Restart after a lost commit response added no duplicate observations.</p>
+          <p>Manual batching took 1.116 seconds in total; streaming took 1.173 seconds (5.1% slower). This is an import/recovery improvement, not a speed or health-outcome claim. Expert annotations were converted into consecutive intervals without changing their duration; they are inputs, not model predictions.</p>
+          <p><a href="https://github.com/lab-ambient/somafold/blob/main/docs/streaming-import.md">Use the command and inspect the matched comparison ↗</a></p>
+        </section>
         <section class="proof-overview" aria-labelledby="correction-audit-title">
           <h2 id="correction-audit-title">A correction should change the record, not erase its history.</h2>
           <p>36/36 controlled corrections invalidated the old summary, preserved the original observation and produced the independently expected daily values and recent median after the worker ran. All 36 stale-revision writes were rejected; all nine repeated imports inserted zero additional records.</p>

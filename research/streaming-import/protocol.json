@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "frozen_before_execution": true,
+  "question": "Can one command import complete public sleep recordings, resume after lost commit responses, and preserve the existing import results?",
+  "data": "First10 lexicographically sorted Sleep-EDF cached hypnograms, checksum verified against published SHA256SUMS; expert intervals expanded into consecutive <=30second epochs with identical covered durations (format conversion, not generated measurements). One recording per isolated account/database.",
+  "arms": [
+    "existing converter with correctly manually chunked CSV and existing stage/commit API",
+    "new preflighted streaming importer using the same stage/commit API"
+  ],
+  "batch_size": 1000,
+  "metrics": [
+    "record count/content equivalence",
+    "expert sleep duration vs imported duration",
+    "lost first commit response then retry duplicate count",
+    "existing whole-file rejection",
+    "end-to-end seconds including preflight",
+    "source hashes"
+  ],
+  "limitations": [
+    "This deterministic health importer has no trained model; reference is real expert annotations",
+    "No clinical interpretation or improved diagnostic accuracy claim",
+    "Expansion preserves annotation intervals but does not create new independent observations",
+    "Disk-spooled not zero-storage; no whole-file atomic server transaction",
+    "Timing descriptive with one run per recording/arm"
+  ]
+}

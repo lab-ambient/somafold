@@ -6,7 +6,7 @@ Adapters translate at the boundary; the domain accepts canonical observations on
 
 Create a source in Connections, choose a format, preview, inspect errors and unsupported types, then confirm. The REST equivalent is `POST /v1/adapters/{adapter_id}/preview` with `source_id`, `content`, `timezone` and an `Idempotency-Key`. Commit a validated preview through `/v1/imports/{id}/commit`. Invalid previews never partially import. The authenticated catalog is `/v1/adapters`.
 
-Each request is limited to 2 MiB; file content to 1.5 million characters; conversion to 10,000 input records and 1,000 supported observations. Large Apple exports must be split into well-formed XML batches. The current browser importer is not a streaming archive processor and does not accept ZIP files.
+Each request is limited to 2 MiB; file content to 1.5 million characters; conversion to 10,000 input records and 1,000 supported observations. For large CSV or Apple XML exports, use [the preflighted, resumable CLI importer](streaming-import.md), which batches through the same API. Browser uploads still require small, well-formed files. The current browser importer is not a streaming archive processor and does not accept ZIP files.
 
 Supported IDs: `canonical-json`, `canonical-csv`, `apple-health-xml`, `healthkit-json`, `health-connect-json`. Canonical records follow [the protocol](protocol.md). CSV uses the same field names and explicit numeric units. JSON accepts an array or an object with `records` or `observations`.
 
