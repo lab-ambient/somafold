@@ -5,7 +5,7 @@
     "gradle": "8.11.1",
     "compile_sdk": 36,
     "result": "success",
-    "apk_sha256": "c7c8eb655881bcd3ea34bbc53f4b0a684ab2a6ecc243e2c079d6538a68255b32"
+    "apk_sha256": "0bac250f8adde7340565ac4e11049b4909247fd3d92959b14001c296b5f370bf"
   },
   "emulator": {
     "api": 35,
@@ -14,7 +14,8 @@
       "install and launch",
       "unconfigured Sync now reports Connect a source first",
       "Grant read permission opens Health Connect onboarding"
-    ]
+    ],
+    "scope": "UI observations from b42d4dc; follow-up connection-save scheduling guard compile-verified, not rerun on emulator"
   },
   "not_validated": [
     "physical-device permission grant",

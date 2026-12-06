@@ -36,8 +36,9 @@ class MainActivity: ComponentActivity() {
         type=Spinner(this).apply { adapter=ArrayAdapter(this@MainActivity,android.R.layout.simple_spinner_dropdown_item,Connection.types.keys.toList());layout.addView(this) }
         status=TextView(this);layout.addView(status);status.text=Connection.status(this)
         button("Save connection") { action {
+            WorkManager.getInstance(this@MainActivity).cancelUniqueWork("somafold-sync")
             Connection.mutex.withLock { Connection.save(this@MainActivity,JSONObject().put("url",url.text.toString().trim()).put("source",source.text.toString().trim()).put("token",token.text.toString().trim()).put("type",type.selectedItem.toString())) }
-            token.text.clear();status.text="Saved in private encrypted storage. Grant read permission, then sync."
+            token.text.clear();status.text="Saved in private encrypted storage; periodic scheduling stopped. Grant read permission, then sync or explicitly enable scheduling."
         } }
         button("Grant read permission") { action { available();permission.launch(setOf(HealthPermission.getReadPermission(Connection.types.getValue(type.selectedItem.toString())))) } }
         button("Sync now") { action { available();Connection.sync(this@MainActivity,false);status.text=Connection.status(this@MainActivity) } }
@@ -47,9 +48,10 @@ class MainActivity: ComponentActivity() {
             permission.launch(setOf(HealthPermission.PERMISSION_READ_HEALTH_DATA_IN_BACKGROUND))
         } }
         button("Enable periodic sync") { action {
-            available();require(Connection.read(this@MainActivity)!=null) { "Save a connection first." }
+            available();val saved=Connection.read(this@MainActivity) ?: error("Save a connection first.")
             val grants=HealthConnectClient.getOrCreate(this@MainActivity).permissionController.getGrantedPermissions()
             require(HealthPermission.PERMISSION_READ_HEALTH_DATA_IN_BACKGROUND in grants) { "Grant background access first." }
+            require(HealthPermission.getReadPermission(Connection.types.getValue(saved.getString("type"))) in grants) { "Grant read permission for the saved record type first." }
             val job=PeriodicWorkRequestBuilder<SyncWorker>(15,TimeUnit.MINUTES).setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()).setBackoffCriteria(BackoffPolicy.EXPONENTIAL,30,TimeUnit.SECONDS).build()
             WorkManager.getInstance(this@MainActivity).enqueueUniquePeriodicWork("somafold-sync",ExistingPeriodicWorkPolicy.UPDATE,job)
             status.text="Periodic sync enabled. Android controls timing; 15 minutes is a minimum interval, not a delivery guarantee."

@@ -14,7 +14,7 @@ Seven selectors cover sleep duration, steps, resting heart rate, SDNN, RMSSD, se
 
 The plot samples the first 40 comparisons in report order; aggregate counts and maximum errors use the complete report. These are independent cases, not a person's time series. The selected case exposes source, reference and service values. Pointer, focus, arrow keys, Home/End and the range control support inspection. Replay is explicitly started, can be paused and stops when the document is hidden; reduced motion removes point transitions and slows replay. Journal checks do not invent numeric points. Loading failure offers refresh and a research-report fallback.
 
-The compatibility gallery identifies Apple Health, Health Connect and open JSON/CSV inputs. Separate controls explain actual adapter scope. Native host apps, permission consent and device validation remain required; no sponsorship or wearable partnership is implied. Artwork provenance and license boundaries are recorded in `src/somafold/site/logos/README.md`.
+The compatibility gallery identifies Apple Health, Health Connect and open JSON/CSV inputs. Separate controls explain actual adapter scope. An experimental Android host is included; Apple hosts, permission consent and physical-device validation remain required; no sponsorship or wearable partnership is implied. Artwork provenance and license boundaries are recorded in `src/somafold/site/logos/README.md`.
 
 ## Verification evidence
 

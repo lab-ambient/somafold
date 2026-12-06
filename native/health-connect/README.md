@@ -38,6 +38,8 @@ Run `gradle :host:assembleDebug`, then install `host/build/outputs/apk/debug/hos
 
 Create a source for one supported record type in your Somafold workspace. Enter your HTTPS service URL, source ID and source-scoped upload token, save, grant read access, and select **Sync now**. The host supplies permission rationale/privacy UI and Android Keystore encryption for saved credentials. Pending records remain in private no-backup storage, not separately encrypted.
 
+Saving a connection cancels existing periodic scheduling; explicitly enable it again after reviewing the new source.
+
 Optional periodic sync requires supported background access and a separate grant. WorkManager's 15-minute minimum is not a delivery guarantee. Network errors, HTTP 408/429 and server errors are retried with backoff. Permission and recovery failures require operator attention; inspect status and use manual sync to diagnose. Stop and disconnect cancels scheduling and removes credentials, but retains queued records and existing server data. An in-flight request may finish.
 
 Build and launch were checked on an API 35 emulator. This does not establish physical-device collection, end-to-end health-record upload, or long-running background reliability. The first host build exposed incompatible library/SDK metadata; AGP 8.10.1, Gradle 8.11.1 and compile SDK 36 resolved it.
