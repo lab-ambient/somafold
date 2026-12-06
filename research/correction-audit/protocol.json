@@ -1,0 +1,26 @@
+{
+  "protocol_version": 1,
+  "status": "frozen before first execution",
+  "date": "2026-12-06",
+  "question": "Do record corrections invalidate summaries, preserve originals and produce the independently expected daily values?",
+  "metrics": [
+    "sleep.interval",
+    "activity.steps",
+    "heart.resting_rate"
+  ],
+  "seeds": [
+    7,
+    19,
+    43
+  ],
+  "days": 28,
+  "correction_days": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "control": "A frozen pre-correction daily summary, representing a cache without invalidation; not another product.",
+  "primary": "Stale state before worker, changed daily values after worker, originals preserved, stale revision refused, duplicate import count.",
+  "limitations": "Synthetic histories with deliberately injected record errors; no human behavior, sensor accuracy, clinical outcome or long-term retention evidence."
+}
