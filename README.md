@@ -44,7 +44,7 @@ People comfortable self-hosting who want to inspect and correct their own health
 
 Use it when record provenance, corrections and self-hosting matter to your workflow. An existing device app may be simpler for automatic daily tracking; Somafold requires setup and supported imports or an integrated bridge.
 
-**Current scope:** Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+**Current scope:** Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. An experimental Android Health Connect host is included; Apple integration still requires a host app. Platform consent and physical-device validation remain required. No production consumer mobile release is included.
 
 [Positioning and reusable public copy](docs/positioning.md)
 
@@ -71,7 +71,7 @@ You can also [try the public research demo](https://lab-ambient.github.io/somafo
 **Output:** personal baselines, traceable comparisons, correctable records and exports.
 
 > Experimental alpha. Summaries are deterministic statistical explanations, not a trained health model.
-> Native bridges require a host app and platform consent. [Current status and research gates](docs/implementation-status.md).
+> The experimental Android host supplies consent and scheduling UI; Apple integration requires a host app. [Current status and research gates](docs/implementation-status.md).
 
 ## Why Somafold?
 

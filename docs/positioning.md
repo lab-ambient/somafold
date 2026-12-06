@@ -20,7 +20,7 @@ Use it when record provenance, corrections and self-hosting matter to your workf
 
 ## Current boundary
 
-Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. An experimental Android Health Connect host is included; Apple integration still requires a host app. Platform consent and physical-device validation remain required. No production consumer mobile release is included.
 
 ## Evidence behind the claim
 
@@ -36,7 +36,7 @@ Repository description:
 
 Directory or launch introduction:
 
-> Keep the original record, its source, your correction and the resulting comparison connected. Source-aware summaries make missing data and device changes visible; export and deletion remain under the operator’s control. Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+> Keep the original record, its source, your correction and the resulting comparison connected. Source-aware summaries make missing data and device changes visible; export and deletion remain under the operator’s control. Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. An experimental Android Health Connect host is included; Apple integration still requires a host app. Platform consent and physical-device validation remain required. No production consumer mobile release is included.
 
 Feedback request:
 

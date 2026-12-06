@@ -80,7 +80,7 @@
               </div>
             </div>
           </div>
-          <p class="hero-note">Start with files. Native HealthKit and Health Connect bridges require your own host app, permissions and device testing.</p>
+          <p class="hero-note">Start with files. An experimental Android Health Connect host is included. Apple integration needs a host app; physical-device behavior remains unverified.</p>
 
           <div class="hero-actions">
             <a class="primary-link" href="/demo"
@@ -211,7 +211,7 @@
 
       <section class="editorial-section">
         <p><strong>Atomic collection checkpoint.</strong> Commit a collected page and its checkpoint together, then retry with the same page key after a crash. Across ten public recordings and four process-exit positions, 40/40 recoveries retained the correct queued payload, tied with an equivalent SQLite transaction; separate writes recovered correctly in 20/40. This measures queue recovery, not health outcomes or mobile background behavior. <a href="https://github.com/lab-ambient/somafold/blob/main/docs/atomic-collection.md">Use the adapter and inspect the controls →</a></p>
-        <p>New for host integrations: a persistent sync queue keeps batch IDs and cursors across restarts, retries interrupted requests and blocks conflicts for review. Ten public recordings matched direct sync after lost responses. Mobile collection and background scheduling still need a host app. <a href="https://github.com/lab-ambient/somafold/blob/main/docs/sync-outbox.md">Delivery setup, results and limits →</a></p>
+        <p>New for host integrations: a persistent sync queue keeps batch IDs and cursors across restarts, retries interrupted requests and blocks conflicts for review. Ten public recordings matched direct sync after lost responses. The experimental Android host adds consent, manual sync and optional background scheduling. Physical-device collection and long-running background delivery remain unverified. <a href="https://github.com/lab-ambient/somafold/blob/main/docs/sync-outbox.md">Delivery setup, results and limits →</a></p>
         <p>New: import a complete CSV or Apple XML file with preflight, automatic batches and retry-safe recovery. Ten public recordings preserved identical content after interrupted commits. <a href="/validation#streaming-import-title">See the implementation and measured tradeoff →</a></p>
         <div class="section-intro"><h2>Corrections, checked<br />through the workflow.</h2><p>In nine synthetic histories, all 36 corrections marked old summaries stale, preserved original observations and recalculated the expected daily values. This is an engineering check, not a health-outcome study. <a href="/validation#correction-audit-title">Inspect the experiment →</a></p></div>
       </section>

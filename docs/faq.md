@@ -14,7 +14,7 @@ No. The public website includes the product overview, interactive research demo,
 
 ## Do I need Apple Health or Health Connect?
 
-No. Device synchronization and file imports work independently. Apple and Android bridges are optional; native integration requires your own host app, permission consent and on-device validation. See [adapter scope](adapters.md).
+No. Device synchronization and file imports work independently. Apple and Android bridges are optional; an experimental Android host is included, while Apple integration requires your own host app. Permission consent and physical-device validation remain required. See [adapter scope](adapters.md).
 
 ## Can I import records from any device?
 

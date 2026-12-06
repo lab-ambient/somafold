@@ -2,7 +2,7 @@
 
 Optional Android library (API 26+, Health Connect availability required). The host owns consent and scheduling; the core has no Android dependency.
 
-Use JDK 17+, Android SDK 35 and Gradle 8.10. Run `gradle assembleDebug`. Include the module in your host project. The manifest declares four read permissions and provider visibility. Your host must also implement the platform-required permission rationale/privacy policy activities and check `HealthConnectClient.getSdkStatus` before requesting access.
+Use JDK 17+, Android SDK 36 and Gradle 8.11.1. Run `gradle assembleDebug`. Include the module in your host project. The manifest declares four read permissions and provider visibility. Your host must also implement the platform-required permission rationale/privacy policy activities and check `HealthConnectClient.getSdkStatus` before requesting access.
 
 Request `HealthConnectReader.permissions` with the Health Connect permission contract. Then:
 
@@ -15,7 +15,7 @@ val page = reader.readPage(StepsRecord::class, start, end)
 
 The reader checks the relevant grant before every page and supports steps, resting heart rate, RMSSD and sleep sessions/stages. Read windows are bounded by platform permissions and user consent; an empty page is not a zero measurement. Pages may still exceed the server observation limit if a sleep session contains many stages; split such envelopes before importing.
 
-No Android app, store listing, real-device permission validation or hardware accuracy claim is included.
+An experimental installable host is included in `host/`. No store listing, physical-device permission validation or hardware accuracy claim is included.
 
 ## Incremental synchronization
 
@@ -31,3 +31,13 @@ The manifest includes INTERNET. The host still owns permission UI, rationale act
 A Changes token is obtained before the bounded 29-day snapshot. Pending requests are persisted before upload; exact batches are retried after interruption, with checkpoints advanced only after acknowledgement. Quantity edits and sleep-stage replacements are versioned atomically on the server. Deletes create tombstones; late records cannot resurrect deleted data. Permissions are rechecked before each page and pending upload.
 
 Expired tokens, lost local state against an existing server cursor and conflicts raise `RecoveryRequired`. Stop scheduling that source, disconnect it, explicitly remove its old records if replacing the history, then create a fresh source and scoped token before resnapshotting. Do not silently reset a cursor or infer deletions from a partial read window. Data outside the platform read window cannot be recovered by this library. Device behavior remains unverified until a signed host app is exercised on hardware.
+
+## Installable experimental host
+
+Run `gradle :host:assembleDebug`, then install `host/build/outputs/apk/debug/host-debug.apk` with `adb install -r`. CI also uploads this debug APK; it is not a production release signing identity.
+
+Create a source for one supported record type in your Somafold workspace. Enter your HTTPS service URL, source ID and source-scoped upload token, save, grant read access, and select **Sync now**. The host supplies permission rationale/privacy UI and Android Keystore encryption for saved credentials. Pending records remain in private no-backup storage, not separately encrypted.
+
+Optional periodic sync requires supported background access and a separate grant. WorkManager's 15-minute minimum is not a delivery guarantee. Network errors, HTTP 408/429 and server errors are retried with backoff. Permission and recovery failures require operator attention; inspect status and use manual sync to diagnose. Stop and disconnect cancels scheduling and removes credentials, but retains queued records and existing server data. An in-flight request may finish.
+
+Build and launch were checked on an API 35 emulator. This does not establish physical-device collection, end-to-end health-record upload, or long-running background reliability. The first host build exposed incompatible library/SDK metadata; AGP 8.10.1, Gradle 8.11.1 and compile SDK 36 resolved it.

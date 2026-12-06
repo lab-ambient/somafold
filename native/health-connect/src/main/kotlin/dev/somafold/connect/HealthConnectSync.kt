@@ -149,6 +149,8 @@ class HealthConnectSync(private val client: HealthConnectClient, private val sta
                 connection.setRequestProperty("Idempotency-Key", body.getString("batch_id"))
                 connection.outputStream.use { it.write(body.toString().toByteArray()) }
             }
+            if (connection.responseCode == 408 || connection.responseCode == 429 || connection.responseCode >= 500)
+                throw java.io.IOException("Service temporarily unavailable; pending data has been retained.")
             if (connection.responseCode == 409) throw RecoveryRequired("The service rejected a cursor or source-version conflict. Pending data has been retained.")
             check(connection.responseCode == 200) { "Sync failed with HTTP ${connection.responseCode}; pending data has been retained." }
             JSONObject(connection.inputStream.use { it.readBytes().toString(Charsets.UTF_8) })

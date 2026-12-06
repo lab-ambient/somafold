@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "build": {
+    "agp": "8.10.1",
+    "gradle": "8.11.1",
+    "compile_sdk": 36,
+    "result": "success",
+    "apk_sha256": "c7c8eb655881bcd3ea34bbc53f4b0a684ab2a6ecc243e2c079d6538a68255b32"
+  },
+  "emulator": {
+    "api": 35,
+    "abi": "arm64-v8a",
+    "observed": [
+      "install and launch",
+      "unconfigured Sync now reports Connect a source first",
+      "Grant read permission opens Health Connect onboarding"
+    ]
+  },
+  "not_validated": [
+    "physical-device permission grant",
+    "actual health-record upload from this host",
+    "long-running periodic sync",
+    "clinical usefulness"
+  ],
+  "initial_build_failure": "Health Connect 1.1.0 metadata required newer AGP/compile SDK; retained in local android-build.log; build dependencies upgraded."
+}
