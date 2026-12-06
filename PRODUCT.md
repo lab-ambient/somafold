@@ -38,6 +38,6 @@ Primary audience: People comfortable self-hosting who want to inspect and correc
 
 Lead with this user value: Keep the original record, its source, your correction and the resulting comparison connected. Source-aware summaries make missing data and device changes visible; export and deletion remain under the operator’s control.
 
-Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. An experimental Android Health Connect host is included; Apple integration still requires a host app. Platform consent and physical-device validation remain required. No production consumer mobile release is included.
 
 The maintained [positioning and public copy](docs/positioning.md) defines supported claims, fit, evidence and the next external validation priority. User time savings and adoption advantages remain hypotheses until measured.

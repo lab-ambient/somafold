@@ -1,5 +1,13 @@
 # Release verification
 
+## Current Android host follow-up — 2026-12-06
+
+The experimental host builds with compile SDK 36, AGP 8.10.1 and Gradle 8.11.1. An isolated API 35 emulator exercised step-read consent, synthetic encrypted connection storage/restart, refusal without background permission, and removal of saved credentials on disconnect. No health upload was invoked. Physical-device collection and long-running background reliability remain unverified. [Exact observations and APK hash](../native/health-connect/host/validation.json).
+
+The sections below retain earlier release checks, including their historical SDK versions and test counts; they are not the current mobile verification status.
+
+## Earlier 0.2.0 baseline
+
 Verification uses synthetic browser fixtures and isolated public Sleep-EDF expert annotations. Commands were run locally for the 0.2.0 source; GitHub-hosted verification runs are available in the public repository Actions tab.
 
 | Check | Result |
