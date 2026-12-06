@@ -1,21 +1,34 @@
 <a href="https://lab-ambient.github.io/somafold/">
-  <img src="assets/readme-banner.svg" alt="Somafold — your health, on your terms. Connected records, personal insights, independent by design." width="100%">
+  <img src="assets/readme-banner.svg" alt="Somafold — self-hosted personal health records and traceable corrections." width="100%">
 </a>
 
 # Somafold
 
-**Your health. A clearer picture. Your data, still yours.**
+**Your health records. Traceable and correctable.**
 
 [![Checks](https://github.com/lab-ambient/somafold/actions/workflows/ci.yaml/badge.svg)](https://github.com/lab-ambient/somafold/actions/workflows/ci.yaml)
 [![Website](https://github.com/lab-ambient/somafold/actions/workflows/pages.yaml/badge.svg)](https://github.com/lab-ambient/somafold/actions/workflows/pages.yaml)
 [Apache-2.0](LICENSE) · [Experimental alpha](docs/implementation-status.md)
 
-Somafold brings **health records, personal comparisons and user corrections** into one independent service.
-Connect your sources, understand changes against your own history, and keep control of every record.
-**Self-hosted. No vendor account or external AI provider required.**
+Somafold is a **self-hosted workspace for personal health records**. Import supported
+records, compare them with your own history, and correct observations while preserving
+the original source. Related summaries are recalculated when records change.
+
+Its focus is inspectable records and deterministic comparisons. The core runs without
+a Somafold account or an external AI provider; source platforms may require their own accounts and permissions.
 
 [Explore the website](https://lab-ambient.github.io/somafold/) · [Try the demo](https://lab-ambient.github.io/somafold/demo.html) ·
 [Documentation](docs/README.md) · [Compatibility](docs/adapters.md) · [FAQ](docs/faq.md)
+
+## Who this is for
+
+People comfortable self-hosting who want to inspect and correct their own health records, and developers building on a versioned observation API.
+
+Use it when record provenance, corrections and self-hosting matter to your workflow. An existing device app may be simpler for automatic daily tracking; Somafold requires setup and supported imports or an integrated bridge.
+
+**Current scope:** Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+
+[Positioning and reusable public copy](docs/positioning.md)
 
 ## Quick start
 

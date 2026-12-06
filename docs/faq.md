@@ -1,5 +1,13 @@
 # Frequently asked questions
 
+## Why use Somafold alongside a device app?
+
+Use Somafold when you want to inspect record provenance, correct an observation and recalculate comparisons on infrastructure you control. An existing device app may be simpler for automatic daily tracking. Somafold does not yet have evidence of better health outcomes or sustained user adoption.
+
+## What does a comparison tell me?
+
+It describes differences in recorded values under explicit coverage and source rules. It does not establish why a value changed, diagnose a condition or recommend treatment. Missing days remain missing; changing devices can require separate baselines.
+
 ## Is the website a hosted health account?
 
 No. The public website includes the product overview, interactive research demo, evaluation and setup guide. Run the service locally or on infrastructure you control to store your own health records. The public demo does not upload personal data.
@@ -8,9 +16,9 @@ No. The public website includes the product overview, interactive research demo,
 
 No. Device synchronization and file imports work independently. Apple and Android bridges are optional; native integration requires your own host app, permission consent and on-device validation. See [adapter scope](adapters.md).
 
-## Does “Any source” mean every device already has an integration?
+## Can I import records from any device?
 
-It describes an extensible input boundary. Existing formats and bridges are listed in [Supported today](../README.md#supported-today). Other sources need an adapter to the canonical observation contract; unsupported fields are not silently reinterpreted.
+Only supported formats work out of the box. Existing formats and bridges are listed in [Supported today](../README.md#supported-today). Other sources need an adapter to the canonical observation contract; unsupported fields are not silently reinterpreted.
 
 ## Does Somafold use an AI health model?
 

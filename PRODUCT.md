@@ -9,7 +9,7 @@ web
 The owner using a personal health product, and developers building independent health applications. These audiences and the open-source/private-product split are confirmed by the project brief.
 
 ## Product Purpose
-Turn health observations into traceable comparisons, explanations and user-controlled actions. Keep records correctable, exportable and removable.
+Provide a self-hosted workspace for health records, deterministic personal comparisons and traceable corrections. Keep records exportable and removable.
 
 ## Capabilities and Constraints
 An independent Python service, worker, web app and optional private product. Standard observations form the core contract. HealthKit and other health platforms are optional adapters, not required infrastructure. A linked daily health journey provides a compact home preview and full Demo/Workspace inspection, with independent metric scales and two adjacent seven-day medians. Changes require seven recorded days in both weeks. Public journey examples are deterministic synthetic fixtures, separate from Sleep-EDF research; Workspace uses its own daily aggregates. Statistical summaries are implemented; clinical outcomes and proprietary model superiority are not established.
@@ -29,3 +29,15 @@ Existing running code, synthetic-data browser captures, automated tests and repr
 
 ## Open Decisions
 Public domain, future model provider, and native application distribution.
+
+## Public positioning contract
+
+A self-hosted workspace for personal health records and comparisons.
+
+Primary audience: People comfortable self-hosting who want to inspect and correct their own health records, and developers building on a versioned observation API.
+
+Lead with this user value: Keep the original record, its source, your correction and the resulting comparison connected. Source-aware summaries make missing data and device changes visible; export and deletion remain under the operator’s control.
+
+Experimental alpha. Statistical comparisons do not explain causes or establish improved health outcomes. Native bridges require a host app, platform consent and real-device validation. No ready-to-install consumer mobile app is included.
+
+The maintained [positioning and public copy](docs/positioning.md) defines supported claims, fit, evidence and the next external validation priority. User time savings and adoption advantages remain hypotheses until measured.

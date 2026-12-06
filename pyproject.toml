@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "somafold"
 version = "0.2.0"
-description = "Independent, source-neutral personal health evidence service"
+description = "A self-hosted workspace for personal health records and comparisons."
 license = "Apache-2.0"
 requires-python = ">=3.12"
 dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.34,<1", "defusedxml>=0.7.1,<1"]

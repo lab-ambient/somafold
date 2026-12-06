@@ -27,3 +27,5 @@
 ## Contribute
 
 [Contributing](../CONTRIBUTING.md) · [Support](../SUPPORT.md) · [Security](../SECURITY.md) · [License](../LICENSE)
+
+- [Positioning, audience and reusable public copy](positioning.md)

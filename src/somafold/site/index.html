@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="An independent health evidence service. Connect records, understand personal patterns, and keep control of your data."
+      content="Import health records, compare them with your own history, and correct observations while preserving their source. Self-hosted, with deterministic summaries."
     />
     <meta name="theme-color" content="#f8f8f5" />
-    <meta property="og:title" content="Somafold — Health, in context." />
+    <meta property="og:title" content="Somafold — Traceable personal health records" />
     <meta
       property="og:description"
-      content="Your records, connected. Your patterns, explained. Your data, still yours."
+      content="Self-hosted health records, personal comparisons and traceable corrections. Experimental alpha."
     />
-    <title>Somafold — Health, in context.</title>
+    <title>Somafold — Traceable personal health records</title>
     <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/assets/style.css" />
     <link rel="stylesheet" href="/site-assets/site.css" />
@@ -40,10 +40,11 @@
     <main id="content">
       <section class="hero">
         <div class="hero-copy">
-          <h1>Your health.<br /><em>A clearer picture.</em></h1>
+          <h1>Your health records.<br /><em>Traceable. Correctable.</em></h1>
           <p>
-            An independent health evidence service. Bring your records together,
-            understand what changed, and keep control of your data.
+            Import supported health records into your own workspace. Compare
+            them with your history, correct observations, and trace each
+            summary back to its source.
           </p>
           <div class="compatibility-gallery hero-integrations">
             <div class="compatibility-provider">
@@ -75,10 +76,12 @@
                 />
               </svg>
               <div>
-                <strong>Any source</strong>
+                <strong>JSON / CSV imports</strong>
               </div>
             </div>
           </div>
+          <p class="hero-note">Start with files. Native HealthKit and Health Connect bridges require your own host app, permissions and device testing.</p>
+
           <div class="hero-actions">
             <a class="primary-link" href="/demo"
               >Try the interactive demo
@@ -87,7 +90,7 @@
             ><a class="text-link" href="#how-it-works">See how it works</a>
           </div>
           <p class="hero-note">
-            Open core · Self-hosted · Independent of your device
+            Experimental alpha · Self-hosted · Deterministic summaries
           </p>
         </div>
         <figure class="source-figure">
@@ -172,8 +175,9 @@
           <article>
             <h3>Connect on your terms.</h3>
             <p>
-              Start with your own device or a simple file. Add platform adapters
-              when they are useful. Your core service runs independently.
+              Start with supported JSON, CSV or Apple Health XML files. Preview
+              records before importing. Custom devices need an adapter to
+              the observation API.
             </p>
             <a href="/compatibility">See supported inputs →</a>
           </article>
@@ -198,6 +202,13 @@
         </div>
       </section>
 
+      <section class="editorial-section">
+        <div class="section-intro"><h2>For records you want<br />to inspect yourself.</h2>
+          <p>Somafold suits people comfortable self-hosting and developers building personal record tools. Import a supported file, inspect its source, correct an observation and review the recalculated comparison.</p>
+        </div>
+        <p>If automatic daily tracking is your main need, your existing device app may be simpler. Somafold currently requires setup and imports or an integrated bridge. Its statistical comparisons describe recorded changes; they do not establish their cause.</p>
+      </section>
+
       <section class="open-section" id="open-source">
         <h2>Useful in the open.<br />Ready to make your own.</h2>
         <div>
@@ -207,8 +218,9 @@
             focus and quick check-ins through the same public API.
           </p>
           <p>
-            No external AI service is required for evidence summaries. Model
-            quality and health outcomes still need their own validation.
+            Summaries use deterministic statistics. Public studies check record
+            preservation and calculation agreement; they do not establish
+            causes, predictive accuracy or improved health outcomes.
           </p>
           <div class="button-row">
             <a class="primary-link" href="/guide">Set up Somafold →</a
@@ -236,7 +248,7 @@
         ><a href="/compatibility">Compatibility</a
         ><a href="/guide">Documentation</a>
       </div>
-      <small>A personal health evidence tool. Not a medical device.</small>
+      <small>Personal records and statistical comparisons. Not a medical device.</small>
     </footer>
     <!-- site-footer:end -->
     <script type="module" src="/site-assets/site.js"></script>
