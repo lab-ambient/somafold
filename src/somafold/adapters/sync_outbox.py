@@ -92,9 +92,21 @@ class SyncOutbox:
             raise ValueError("batch exceeds private outbox payload limit")
         return body, payload, hashlib.sha256(payload.encode()).hexdigest()
 
+    @staticmethod
+    def _require_collection_mode(db, atomic):
+        # Infer the mode inside the same write transaction, including for legacy queues.
+        checkpoint = db.execute("SELECT 1 FROM meta WHERE key='collection_cursor'").fetchone()
+        if checkpoint and not atomic:
+            raise ValueError("atomic collection active; use enqueue_collected with the saved cursor")
+        if atomic and not checkpoint and db.execute("SELECT 1 FROM batches LIMIT 1").fetchone():
+            raise ValueError(
+                "manual outbox already used; reconcile delivery before starting a separate queue"
+            )
+
     def enqueue(self, changes):
         body, payload, fingerprint = self._payload(changes, uuid4().hex)
         with self.db() as db:
+            self._require_collection_mode(db, False)
             db.execute(
                 "INSERT INTO batches (id,payload,fingerprint,state) VALUES (?,?,?,'pending')",
                 (body["batch_id"], payload, fingerprint),
@@ -125,6 +137,7 @@ class SyncOutbox:
         if body["next_cursor"] == previous_cursor:
             raise ValueError("collection page must advance the cursor")
         with self.db() as db:
+            self._require_collection_mode(db, True)
             old = db.execute("SELECT * FROM collected WHERE key=?", (key,)).fetchone()
             if old:
                 if old["fingerprint"] != fingerprint:

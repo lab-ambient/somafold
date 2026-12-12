@@ -161,3 +161,26 @@ def test_concurrent_collectors_cannot_advance_same_checkpoint_twice(env, tmp_pat
         results = list(pool.map(collect, ["a", "b"]))
     assert sorted(results) == ["conflict", "queued"]
     assert q.status()["counts"] == {"pending": 1}
+
+
+@pytest.mark.parametrize("atomic", [True, False])
+def test_no_mixed_collection_modes_after_restart(env, tmp_path, atomic):
+    client, _, _ = env
+    sid = source(client)
+    path = tmp_path / "queue.db"
+    q = SyncOutbox(path, "http://localhost", sid)
+    page = {"next_cursor": "one", "upserts": [{"observation": row(sid)}]}
+    if atomic:
+        q.enqueue_collected(page, key="one", previous_cursor=None)
+    else:
+        q.enqueue(page)
+    assert q.step(transport(client))["status"] == "acknowledged"
+    q = SyncOutbox(path, "http://localhost", sid)
+    next_page = {**page, "next_cursor": "two"}
+    with pytest.raises(ValueError, match="atomic collection|manual outbox"):
+        if atomic:
+            q.enqueue(next_page)
+        else:
+            q.enqueue_collected(next_page, key="two", previous_cursor=None)
+    assert q.status()["head"] is None
+    assert q.collection_cursor() == ("one" if atomic else None)
